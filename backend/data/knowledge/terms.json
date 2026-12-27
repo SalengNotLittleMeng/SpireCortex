@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "ETERNAL",
+    "kind": "keywords",
+    "name": "永恒",
+    "description": "无法从你的牌组中移除或变化。"
+  },
+  {
+    "id": "ETHEREAL",
+    "kind": "keywords",
+    "name": "虚无",
+    "description": "如果这张牌在这个回合结束时留在你的手牌中，则将其消耗。"
+  },
+  {
+    "id": "EXHAUST",
+    "kind": "keywords",
+    "name": "消耗",
+    "description": "在战斗结束前移除。"
+  },
+  {
+    "id": "INNATE",
+    "kind": "keywords",
+    "name": "固有",
+    "description": "每场战斗开始时这张牌会出现在你的手牌。"
+  },
+  {
+    "id": "RETAIN",
+    "kind": "keywords",
+    "name": "保留",
+    "description": "保留的牌不会在回合结束时被弃掉。"
+  },
+  {
+    "id": "SLY",
+    "kind": "keywords",
+    "name": "奇巧",
+    "description": "如果这张牌在你的回合结束前从你的手牌中被丢弃，则免费将其打出。"
+  },
+  {
+    "id": "UNPLAYABLE",
+    "kind": "keywords",
+    "name": "不能被打出",
+    "description": "不能被打出的牌无法被打出。"
+  },
+  {
+    "id": "BLOCK",
+    "kind": "glossary",
+    "name": "格挡",
+    "description": "在下个回合前，阻挡伤害。"
+  },
+  {
+    "id": "CARD_REWARD",
+    "kind": "glossary",
+    "name": "卡牌奖励",
+    "description": "3张随机牌的卡牌包，你可以从中选择1张加入你的牌组。"
+  },
+  {
+    "id": "CHANNELING",
+    "kind": "glossary",
+    "name": "生成",
+    "description": "生成充能球会将其放入你的第一个空着的充能球栏位。如果栏位已满，则你的第一个充能球将会被自动激发，腾出栏位。"
+  },
+  {
+    "id": "COOK",
+    "kind": "glossary",
+    "name": "烹饪",
+    "description": "在休息处从你的牌组中移除2张牌并获得5点最大生命。"
+  },
+  {
+    "id": "DECK",
+    "kind": "glossary",
+    "name": "牌组",
+    "description": "查看你牌组中的所有卡牌。"
+  },
+  {
+    "id": "DISCARD_PILE",
+    "kind": "glossary",
+    "name": "弃牌堆",
+    "description": "如果你的抽牌堆为空，则弃牌堆会被洗入抽牌堆。\n\n点击查看你弃牌堆中的卡牌。"
+  },
+  {
+    "id": "DRAW_PILE",
+    "kind": "glossary",
+    "name": "抽牌堆",
+    "description": "在每回合开始时，\n你会从这里抽取5张卡牌。\n\n点击这里查看你抽牌堆中的卡牌（顺序打乱）。"
+  },
+  {
+    "id": "ENERGY",
+    "kind": "glossary",
+    "name": "能量",
+    "description": "能量用于打出你手牌中的卡牌。"
+  },
+  {
+    "id": "EVOKE",
+    "kind": "glossary",
+    "name": "激发",
+    "description": "消耗你最右侧的充能球并使用其激发效果。"
+  },
+  {
+    "id": "EXHAUST_PILE",
+    "kind": "glossary",
+    "name": "消耗牌堆",
+    "description": "点击查看在本场战斗中被消耗的卡牌。"
+  },
+  {
+    "id": "FATAL",
+    "kind": "glossary",
+    "name": "斩杀",
+    "description": "当这张牌杀死一名非爪牙敌人时触发。"
+  },
+  {
+    "id": "FORGE",
+    "kind": "glossary",
+    "name": "铸造",
+    "description": "每场战斗你第一次铸造时，将君王之剑加入你的手牌。为君王之剑增加额外伤害。"
+  },
+  {
+    "id": "HIT_POINTS",
+    "kind": "glossary",
+    "name": "生命值（HP）",
+    "description": "当你耗尽生命时，你就会死亡。"
+  },
+  {
+    "id": "LINKED_REWARDS",
+    "kind": "glossary",
+    "name": "相连奖励",
+    "description": "同组重你只能选择1项奖励。"
+  },
+  {
+    "id": "MONEY_POUCH",
+    "kind": "glossary",
+    "name": "金币",
+    "description": "你所拥有的金币数。它是高塔中的货币。"
+  },
+  {
+    "id": "POTION_SLOT",
+    "kind": "glossary",
+    "name": "药水栏位",
+    "description": "在战斗中使用药水可以获得强化或阻碍敌人。"
+  },
+  {
+    "id": "REPLAY",
+    "kind": "glossary",
+    "name": "重放",
+    "description": "将这张牌额外打出一次。"
+  },
+  {
+    "id": "ROOM_ANCIENT",
+    "kind": "glossary",
+    "name": "先古之民",
+    "description": "先古之民居住在这些房间中。\n\n他们会赐予你惊人的奖励、财宝与知识。"
+  },
+  {
+    "id": "ROOM_BOSS",
+    "kind": "glossary",
+    "name": "Boss",
+    "description": "整个地区最强大的敌人。\n\n将其击败就可以进入下一阶段。"
+  },
+  {
+    "id": "ROOM_ELITE",
+    "kind": "glossary",
+    "name": "精英",
+    "description": "这些房间中有强大的敌人。\n\n击败他们将会获得遗物奖励。"
+  },
+  {
+    "id": "ROOM_ENEMY",
+    "kind": "glossary",
+    "name": "敌人",
+    "description": "这些房间里有好战的敌人们。"
+  },
+  {
+    "id": "ROOM_EVENT",
+    "kind": "glossary",
+    "name": "事件",
+    "description": "这些房间里会发生不同寻常的事情……"
+  },
+  {
+    "id": "ROOM_MERCHANT",
+    "kind": "glossary",
+    "name": "商店",
+    "description": "神秘的商人会在这些房间中出售他的货物。\n\n辛苦赚到的金币就用在这里吧！"
+  },
+  {
+    "id": "ROOM_REST",
+    "kind": "glossary",
+    "name": "休息处",
+    "description": "在这些房间可以回复一些生命或是升级一张卡牌。"
+  },
+  {
+    "id": "ROOM_TREASURE",
+    "kind": "glossary",
+    "name": "宝箱房",
+    "description": "这些房间中有着众人觊觎的遗物与金币。"
+  },
+  {
+    "id": "STUN",
+    "kind": "glossary",
+    "name": "击晕",
+    "description": "这个敌人在其下一回合无法行动。"
+  },
+  {
+    "id": "SUMMON",
+    "kind": "glossary",
+    "name": "召唤",
+    "description": "召唤奥斯提。\n如果已经召唤，则在本场战斗提升其最大生命值。"
+  },
+  {
+    "id": "TRANSFORM",
+    "kind": "glossary",
+    "name": "变化",
+    "description": "卡牌被变化时会变成任意稀有度的随机牌。"
+  },
+  {
+    "id": "ACCELERANT",
+    "kind": "powers",
+    "name": "触媒",
+    "description": "中毒会多触发一次。"
+  },
+  {
+    "id": "ACCURACY",
+    "kind": "powers",
+    "name": "精准",
+    "description": "小刀造成额外伤害。"
+  },
+  {
+    "id": "ADAPTABLE",
+    "kind": "powers",
+    "name": "适者生存",
+    "description": "当this creature将要被击败时，它会复活变得更加强大。"
+  },
+  {
+    "id": "AFTERIMAGE",
+    "kind": "powers",
+    "name": "余像",
+    "description": "你每打出一张牌，都获得1点格挡。"
+  },
+  {
+    "id": "AGGRESSION",
+    "kind": "powers",
+    "name": "好勇斗狠",
+    "description": "在你的回合开始时，将你弃牌堆的一张随机攻击牌放入你的手牌并将其在本场战斗中升级。"
+  },
+  {
+    "id": "AMBERGRIS",
+    "kind": "powers",
+    "name": "龙涎香",
+    "description": "在本回合后，额外进行一个回合。"
+  },
+  {
+    "id": "ANTICIPATE",
+    "kind": "powers",
+    "name": "Temporary Dexterity",
+    "description": "在本回合结束前获得敏捷。"
+  },
+  {
+    "id": "ARSENAL",
+    "kind": "powers",
+    "name": "武器库",
+    "description": "每当你生成一张牌，就获得1点力量。"
+  },
+  {
+    "id": "ARTIFACT",
+    "kind": "powers",
+    "name": "人工制品",
+    "description": "免疫负面效果。"
+  },
+  {
+    "id": "ASLEEP",
+    "kind": "powers",
+    "name": "沉睡",
+    "description": "在失去生命时或在[Amount]回合后苏醒。"
+  },
+  {
+    "id": "AUTOMATION",
+    "kind": "powers",
+    "name": "自动化",
+    "description": "你每抽10张牌时，获得[energy:1]。"
+  },
+  {
+    "id": "BACK_ATTACK_LEFT",
+    "kind": "powers",
+    "name": "后方攻击",
+    "description": "从后方对你攻击时，造成的伤害增加50%。"
+  },
+  {
+    "id": "BACK_ATTACK_RIGHT",
+    "kind": "powers",
+    "name": "后方攻击",
+    "description": "从后方对你攻击时，造成的伤害增加50%。"
+  },
+  {
+    "id": "BARRICADE",
+    "kind": "powers",
+    "name": "壁垒",
+    "description": "格挡不会在你的回合开始时被移除。"
+  },
+  {
+    "id": "BATTLEWORN_DUMMY_TIME_LIMIT",
+    "kind": "powers",
+    "name": "时间限制",
+    "description": "你还有3个回合来击败战斗好伙伴。"
+  },
+  {
+    "id": "BEACON_OF_HOPE",
+    "kind": "powers",
+    "name": "希望灯塔",
+    "description": "每当你在你的回合获得格挡时，其他玩家获得相应一半的格挡。"
+  },
+  {
+    "id": "BIASED_COGNITION",
+    "kind": "powers",
+    "name": "偏差认知",
+    "description": "在你的回合开始时，失去1点集中。"
+  },
+  {
+    "id": "BLACK_HOLE",
+    "kind": "powers",
+    "name": "黑洞",
+    "description": "每当你花费或获得[star:1]时，对所有敌人造成3点伤害。"
+  },
+  {
+    "id": "BLOCK_NEXT_TURN",
+    "kind": "powers",
+    "name": "下回合格挡",
+    "description": "在你的下个回合开始时，获得4点格挡。"
+  },
+  {
+    "id": "BLUR",
+    "kind": "powers",
+    "name": "残影",
+    "description": "你的下一回合开始时格挡不会消失。"
+  },
+  {
+    "id": "BORROWED_TIME",
+    "kind": "powers",
+    "name": "预借时间",
+    "description": "卡牌在本回合耗能增加[energy:1]。"
+  },
+  {
+    "id": "BUFFER",
+    "kind": "powers",
+    "name": "缓冲",
+    "description": "阻止下一次你受到的生命值损伤。"
+  },
+  {
+    "id": "BURROWED",
+    "kind": "powers",
+    "name": "埋地",
+    "description": "格挡不会在this creature的回合开始时移除。如果所有格挡被移除，则将其击晕。"
+  },
+  {
+    "id": "BURST",
+    "kind": "powers",
+    "name": "爆发",
+    "description": "本回合，你的下一张技能牌会多打出一次。"
+  },
+  {
+    "id": "CACOPHONY",
+    "kind": "powers",
+    "name": "不谐合曲",
+    "description": "所有玩家再抽33张牌，就能对随机一名敌人造成[Amount]点伤害。"
+  },
+  {
+    "id": "CALAMITY",
+    "kind": "powers",
+    "name": "劫难",
+    "description": "每当你打出一张攻击牌时，将一张随机攻击牌添加到你的手牌。"
+  },
+  {
+    "id": "CALCIFY",
+    "kind": "powers",
+    "name": "钙化",
+    "description": "奥斯提的攻击造成额外伤害。"
+  },
+  {
+    "id": "CALL_OF_THE_VOID",
+    "kind": "powers",
+    "name": "虚空之唤",
+    "description": "在你的回合开始时，将1张随机牌添加到你的手牌并给予其虚无。"
+  },
+  {
+    "id": "CHAINS_OF_BINDING",
+    "kind": "powers",
+    "name": "魂缚锁链",
+    "description": "每回合抽到的前3张牌将会被侵蚀为魂缚。"
+  },
+  {
+    "id": "CHILD_OF_THE_STARS",
+    "kind": "powers",
+    "name": "群星之子",
+    "description": "每花费一点[star:1]，获得2点格挡。"
+  },
+  {
+    "id": "CLARITY",
+    "kind": "powers",
+    "name": "明晰",
+    "description": "在你的下一个回合开始时，额外抽1张牌。"
+  },
+  {
+    "id": "COLOSSUS",
+    "kind": "powers",
+    "name": "巨像",
+    "description": "[Amount]回合内，你从易伤敌人处受到的伤害减少50%。"
+  },
+  {
+    "id": "CONCOCT",
+    "kind": "powers",
+    "name": "调制",
+    "description": "每当你在本回合造成未被格挡的攻击伤害时，给予3层中毒。"
+  },
+  {
+    "id": "CONFUSED",
+    "kind": "powers",
+    "name": "混乱",
+    "description": "你的卡牌耗能会在抽取时变化，范围为0到3。"
+  },
+  {
+    "id": "CONQUEROR",
+    "kind": "powers",
+    "name": "征服者",
+    "description": "君王之剑在[Amount]回合内对this creature造成双倍伤害。"
+  },
+  {
+    "id": "CONSTRICT",
+    "kind": "powers",
+    "name": "紧缠",
+    "description": "蛇行扼杀者存活时，在你的回合结束时受到1点伤害。"
+  },
+  {
+    "id": "CONSUMING_SHADOW",
+    "kind": "powers",
+    "name": "吞噬暗影",
+    "description": "在你的回合结束时，激发你最左侧的充能球。"
+  },
+  {
+    "id": "COOLANT",
+    "kind": "powers",
+    "name": "冷却剂",
+    "description": "在你的回合开始时，每有一种不同的充能球获得3点格挡。"
+  },
+  {
+    "id": "COORDINATE",
+    "kind": "powers",
+    "name": "Temporary Strength",
+    "description": "在本回合结束前获得力量。"
+  },
+  {
+    "id": "CORROSIVE_WAVE",
+    "kind": "powers",
+    "name": "腐蚀波",
+    "description": "你在本回合每抽到一张牌，就给予所有敌人2点中毒。"
+  },
+  {
+    "id": "CORRUPTION",
+    "kind": "powers",
+    "name": "腐化",
+    "description": "所有技能牌耗能变为0。\n所有技能牌在打出时被消耗。"
+  },
+  {
+    "id": "COUNTDOWN",
+    "kind": "powers",
+    "name": "倒数计时",
+    "description": "在你的回合开始时，给予随机敌人6层灾厄。"
+  },
+  {
+    "id": "COVERED",
+    "kind": "powers",
+    "name": "掩护",
+    "description": "有盟友在掩护你。所有朝向你的攻击会被改为瞄准对方。"
+  },
+  {
+    "id": "CRAB_RAGE",
+    "kind": "powers",
+    "name": "蟹之怒",
+    "description": "当有盟友死亡时，this creature获得6点力量和99点格挡。"
+  },
+  {
+    "id": "CREATIVE_AI",
+    "kind": "powers",
+    "name": "创造性AI",
+    "description": "在你的回合开始时，将一张随机能力牌添加到你的手牌。"
+  },
+  {
+    "id": "CRIMSON_MANTLE",
+    "kind": "powers",
+    "name": "绯红披风",
+    "description": "在你的回合开始时，失去生命并获得格挡。"
+  },
+  {
+    "id": "CRUELTY",
+    "kind": "powers",
+    "name": "残酷",
+    "description": "以上敌人受到额外伤害。"
+  },
+  {
+    "id": "CRUSH_UNDER",
+    "kind": "powers",
+    "name": "Temporary Strength Down",
+    "description": "在本回合结束前失去力量。"
+  },
+  {
+    "id": "CURIOUS",
+    "kind": "powers",
+    "name": "好奇",
+    "description": "能力牌的耗能减少1[energy:1]。"
+  },
+  {
+    "id": "CURL_UP",
+    "kind": "powers",
+    "name": "蜷身",
+    "description": "受到伤害时，蜷起身子并获得格挡。（每场战斗一次）"
+  },
+  {
+    "id": "DAMPEN",
+    "kind": "powers",
+    "name": "抑制",
+    "description": "魔法骑士存活时，你的所有卡牌被降级。"
+  },
+  {
+    "id": "DANSE_MACABRE",
+    "kind": "powers",
+    "name": "死亡之舞",
+    "description": "每当你打出一张耗能为[energy:2]或更高的牌时，获得[Amount]点格挡。"
+  },
+  {
+    "id": "DARK_EMBRACE",
+    "kind": "powers",
+    "name": "黑暗之拥",
+    "description": "每当有一张牌被消耗时，抽1张牌。"
+  },
+  {
+    "id": "DARK_SHACKLES",
+    "kind": "powers",
+    "name": "Temporary Strength Down",
+    "description": "在本回合结束前失去力量。"
+  },
+  {
+    "id": "DEBILITATE",
+    "kind": "powers",
+    "name": "摧残",
+    "description": "2回合内，易伤和虚弱的效果变为两倍。"
+  },
+  {
+    "id": "DEMESNE",
+    "kind": "powers",
+    "name": "领域",
+    "description": "在你的回合开始时，获得1点能量并额外抽1张牌。"
+  },
+  {
+    "id": "DEMISE",
+    "kind": "powers",
+    "name": "消亡",
+    "description": "This creature的回合结束时，this creature失去[Amount]点生命。"
+  },
+  {
+    "id": "DEMON_FORM",
+    "kind": "powers",
+    "name": "恶魔形态",
+    "description": "在你的回合开始时，获得3点力量。"
+  },
+  {
+    "id": "DEVOUR_LIFE",
+    "kind": "powers",
+    "name": "吞噬生命",
+    "description": "每当你打出一张灵魂时，召唤1。"
+  },
+  {
+    "id": "DEXTERITY",
+    "kind": "powers",
+    "name": "敏捷",
+    "description": "增加从卡牌中获得的格挡值点。"
+  },
+  {
+    "id": "DIE_FOR_YOU",
+    "kind": "powers",
+    "name": "为你而死",
+    "description": "奥斯提会吸收所有未被格挡的攻击伤害。"
+  },
+  {
+    "id": "DISINTEGRATION",
+    "kind": "powers",
+    "name": "瓦解",
+    "description": "在你的回合结束时，受到5点伤害。"
+  },
+  {
+    "id": "DOOM",
+    "kind": "powers",
+    "name": "灾厄",
+    "description": "在敌人的回合结束时，如果this creature的生命值不高于[Amount]，则this creature立即死亡。"
+  },
+  {
+    "id": "DOUBLE_DAMAGE",
+    "kind": "powers",
+    "name": "双倍伤害",
+    "description": "本回合，攻击造成双倍伤害。"
+  },
+  {
+    "id": "DRAW_CARDS_NEXT_TURN",
+    "kind": "powers",
+    "name": "下回合抽牌",
+    "description": "在你的下回合开始时，额外抽1张牌。"
+  },
+  {
+    "id": "DUPLICATION",
+    "kind": "powers",
+    "name": "复制",
+    "description": "你下一张打出的牌会多打出一次。"
+  },
+  {
+    "id": "DYING_STAR",
+    "kind": "powers",
+    "name": "Temporary Strength Down",
+    "description": "在本回合结束前失去力量。"
+  },
+  {
+    "id": "ECHO_FORM",
+    "kind": "powers",
+    "name": "回响形态",
+    "description": "你每回合打出的第一张牌会多打出一次。"
+  },
+  {
+    "id": "ENERGY_NEXT_TURN",
+    "kind": "powers",
+    "name": "下回合能量",
+    "description": "在下回合额外获得能量。"
+  },
+  {
+    "id": "ENFEEBLING_TOUCH",
+    "kind": "powers",
+    "name": "Temporary Strength Down",
+    "description": "在本回合结束前失去力量。"
+  },
+  {
+    "id": "ENRAGE",
+    "kind": "powers",
+    "name": "激怒",
+    "description": "每当你打出一张技能牌时，获得2点力量。"
+  },
+  {
+    "id": "ENTROPY",
+    "kind": "powers",
+    "name": "熵",
+    "description": "在你的回合开始时，变化你手牌中的1张牌。"
+  },
+  {
+    "id": "ENVENOM",
+    "kind": "powers",
+    "name": "涂毒",
+    "description": "每当你造成未被格挡的伤害时，给予1层中毒。"
+  },
+  {
+    "id": "ESCAPE_ARTIST",
+    "kind": "powers",
+    "name": "逃脱大师",
+    "description": "在4回合后离开战斗。"
+  },
+  {
+    "id": "FADE",
+    "kind": "powers",
+    "name": "Temporary Dexterity",
+    "description": "在本回合结束前获得敏捷。"
+  },
+  {
+    "id": "FAN_OF_KNIVES",
+    "kind": "powers",
+    "name": "刀扇",
+    "description": "小刀会命中所有敌人。"
+  },
+  {
+    "id": "FASTEN",
+    "kind": "powers",
+    "name": "勒紧",
+    "description": "从“防御”牌中额外获得4点格挡。"
+  },
+  {
+    "id": "FEEDING_FRENZY",
+    "kind": "powers",
+    "name": "Temporary Strength",
+    "description": "在本回合结束前获得力量。"
+  },
+  {
+    "id": "FEEL_NO_PAIN",
+    "kind": "powers",
+    "name": "无惧疼痛",
+    "description": "每当有一张牌被消耗时，获得3点格挡。"
+  },
+  {
+    "id": "FERAL",
+    "kind": "powers",
+    "name": "野性",
+    "description": "每回合你第一次打出0[energy:1]攻击牌时，将其放回你的手牌中。"
+  },
+  {
+    "id": "FLAME_BARRIER",
+    "kind": "powers",
+    "name": "火焰屏障",
+    "description": "本回合你每次受到攻击时，反击造成4点伤害。"
+  },
+  {
+    "id": "FLANKING",
+    "kind": "powers",
+    "name": "夹击",
+    "description": "其他盟友在本回合对这名敌人造成2倍攻击伤害。"
+  },
+  {
+    "id": "FLEX_POTION",
+    "kind": "powers",
+    "name": "Temporary Strength",
+    "description": "在本回合结束前获得力量。"
+  },
+  {
+    "id": "FLUTTER",
+    "kind": "powers",
+    "name": "振翅",
+    "description": "从攻击牌中受到的伤害减少50%。对其造成[Amount]次攻击伤害可以将其击晕。"
+  },
+  {
+    "id": "FOCUS",
+    "kind": "powers",
+    "name": "集中",
+    "description": "提升充能球的效力点。"
+  },
+  {
+    "id": "FOCUSED_STRIKE",
+    "kind": "powers",
+    "name": "Temporary Focus",
+    "description": "在本回合结束前获得集中。"
+  },
+  {
+    "id": "FORBIDDEN_GRIMOIRE",
+    "kind": "powers",
+    "name": "禁忌魔典",
+    "description": "在战斗结束时，从你的牌组中移除一张牌。"
+  },
+  {
+    "id": "FOREGONE_CONCLUSION",
+    "kind": "powers",
+    "name": "既定事项",
+    "description": "下回合，将你抽牌堆中的3张牌放入你的手牌。"
+  },
+  {
+    "id": "FRAIL",
+    "kind": "powers",
+    "name": "脆弱",
+    "description": "脆弱时，从卡牌中获得的格挡值减少25%。"
+  },
+  {
+    "id": "FREE_ATTACK",
+    "kind": "powers",
+    "name": "免费攻击",
+    "description": "你的下一张攻击牌耗能为0[energy:1]。"
+  },
+  {
+    "id": "FREE_POWER",
+    "kind": "powers",
+    "name": "免费能力",
+    "description": "你的下一张能力牌耗能为0 [energy:1]。"
+  },
+  {
+    "id": "FREE_SKILL",
+    "kind": "powers",
+    "name": "免费技能",
+    "description": "你的下一张技能牌耗能为0[energy:1]。"
+  },
+  {
+    "id": "FRIENDSHIP",
+    "kind": "powers",
+    "name": "友谊",
+    "description": "每回合开始时获得[energy:1]。"
+  },
+  {
+    "id": "FURNACE",
+    "kind": "powers",
+    "name": "熔炉",
+    "description": "在你的回合开始时，铸造5。"
+  },
+  {
+    "id": "GALVANIC",
+    "kind": "powers",
+    "name": "流电",
+    "description": "能力牌被侵蚀为流电。"
+  },
+  {
+    "id": "GENESIS",
+    "kind": "powers",
+    "name": "创世纪",
+    "description": "在你的回合开始时，获得[star:1]。"
+  },
+  {
+    "id": "GIGANTIFICATION",
+    "kind": "powers",
+    "name": "超巨化",
+    "description": "你打出的下一张攻击牌造成三倍伤害。"
+  },
+  {
+    "id": "GRAVITY",
+    "kind": "powers",
+    "name": "引力",
+    "description": "本回合，你每打出一张牌，对所有敌人造成2点伤害。"
+  },
+  {
+    "id": "GUARDED",
+    "kind": "powers",
+    "name": "护卫",
+    "description": "从敌人处受到的伤害减少50%。如果[Applier.StringValue]死亡，则移除。"
+  },
+  {
+    "id": "HAILSTORM",
+    "kind": "powers",
+    "name": "冰雹风暴",
+    "description": "在你的回合结束时，如果你有冰霜充能球，则对所有敌人造成6点伤害。"
+  },
+  {
+    "id": "HAMMER_TIME",
+    "kind": "powers",
+    "name": "锤子时间",
+    "description": "每当你铸造时，所有盟友也铸造相同数值。"
+  },
+  {
+    "id": "HANG",
+    "kind": "powers",
+    "name": "吊杀",
+    "description": "所有吊杀牌对这名敌人造成2倍伤害。"
+  },
+  {
+    "id": "HARD_TO_KILL",
+    "kind": "powers",
+    "name": "难以杀灭",
+    "description": "This creature受到的所有伤害和生命减少效果不会超过[Amount]点。"
+  },
+  {
+    "id": "HARDENED_SHELL",
+    "kind": "powers",
+    "name": "硬化外壳",
+    "description": "This creature每回合失去的生命值不会超过[Amount]点。"
+  },
+  {
+    "id": "HATCH",
+    "kind": "powers",
+    "name": "孵化",
+    "description": "X回合后孵化。"
+  },
+  {
+    "id": "HAUNT",
+    "kind": "powers",
+    "name": "纠缠",
+    "description": "每当你打出一张灵魂时，一个随机敌人失去3点生命。"
+  },
+  {
+    "id": "HEIST",
+    "kind": "powers",
+    "name": "盗窃",
+    "description": "被击杀时，返还所有偷走的金币。"
+  },
+  {
+    "id": "HELICAL_DART",
+    "kind": "powers",
+    "name": "Temporary Dexterity",
+    "description": "在本回合结束前获得敏捷。"
+  },
+  {
+    "id": "HELLO_WORLD",
+    "kind": "powers",
+    "name": "你好世界",
+    "description": "在你的回合开始时，将1张随机普通牌加入你的手牌。"
+  },
+  {
+    "id": "HELLRAISER",
+    "kind": "powers",
+    "name": "地狱狂徒",
+    "description": "每当你抽到名字中有“打击”的牌时，对一名随机敌人打出这张牌。"
+  },
+  {
+    "id": "HEX",
+    "kind": "powers",
+    "name": "恶咒",
+    "description": "幽灵骑士存活时，你的所有卡牌都拥有虚无。"
+  },
+  {
+    "id": "HIBERNATE",
+    "kind": "powers",
+    "name": "休眠",
+    "description": "本回合，你的冰霜充能球将会为所有盟友施加格挡。"
+  },
+  {
+    "id": "HIGH_VOLTAGE",
+    "kind": "powers",
+    "name": "高电压",
+    "description": "This creature的回合结束时，会获得[Amount]点力量。"
+  },
+  {
+    "id": "HOTFIX",
+    "kind": "powers",
+    "name": "Temporary Focus",
+    "description": "在本回合结束前获得集中。"
+  },
+  {
+    "id": "HYPERBEAM_FOCUS_DOWN",
+    "kind": "powers",
+    "name": "Temporary Focus Down",
+    "description": "在本回合结束前失去集中。"
+  },
+  {
+    "id": "ILLUSION",
+    "kind": "powers",
+    "name": "幻象",
+    "description": "死亡时，下回合会以完整生命值复活。"
+  },
+  {
+    "id": "IMBALANCED",
+    "kind": "powers",
+    "name": "失衡",
+    "description": "如果this creature的攻击被完全格挡，则它将被击晕。"
+  },
+  {
+    "id": "IMITATION_LEARNING",
+    "kind": "powers",
+    "name": "模仿学习",
+    "description": "当另一名玩家打出能力牌时，你打出一张该牌的复制品。"
+  },
+  {
+    "id": "IMPROVEMENT",
+    "kind": "powers",
+    "name": "改善",
+    "description": "在战斗结束时，随机升级一张牌。"
+  },
+  {
+    "id": "INFERNO",
+    "kind": "powers",
+    "name": "狱火",
+    "description": "在你的回合开始时，失去1点生命。每当你在自己的回合中失去生命时，对所有敌人造成4点伤害。"
+  },
+  {
+    "id": "INFESTED",
+    "kind": "powers",
+    "name": "寄生物",
+    "description": "死亡时，召唤……某种东西。"
+  },
+  {
+    "id": "INFINITE_BLADES",
+    "kind": "powers",
+    "name": "无尽刀刃",
+    "description": "在你的回合开始时，在你的手牌中加入一张小刀。"
+  },
+  {
+    "id": "INTANGIBLE",
+    "kind": "powers",
+    "name": "无实体",
+    "description": "将本回合受到的所有伤害和生命减少效果降低为1。"
+  },
+  {
+    "id": "INTERCEPT",
+    "kind": "powers",
+    "name": "拦截",
+    "description": "你正在掩护另一名玩家。本回合所有对其发起的攻击都会转移到你的身上。"
+  },
+  {
+    "id": "ITERATION",
+    "kind": "powers",
+    "name": "迭代",
+    "description": "每回合你第一次抽到状态牌时，抽更多牌。"
+  },
+  {
+    "id": "JUGGERNAUT",
+    "kind": "powers",
+    "name": "势不可当",
+    "description": "每当你获得格挡时，对随机敌人造成6点伤害。"
+  },
+  {
+    "id": "JUGGLING",
+    "kind": "powers",
+    "name": "杂耍",
+    "description": "将你在每回合打出的第三张攻击牌的复制品加入你的手牌。"
+  },
+  {
+    "id": "KNOCKDOWN",
+    "kind": "powers",
+    "name": "击倒",
+    "description": "该敌人在本回合受到的来自其他玩家的伤害变为[Amount]倍。"
+  },
+  {
+    "id": "LEADERSHIP",
+    "kind": "powers",
+    "name": "领袖气质",
+    "description": "所有其他盟友造成1点额外伤害。"
+  },
+  {
+    "id": "LETHALITY",
+    "kind": "powers",
+    "name": "致死性",
+    "description": "每回合的第一张攻击牌会造成50%额外伤害。"
+  },
+  {
+    "id": "LIGHTNING_ROD",
+    "kind": "powers",
+    "name": "引雷针",
+    "description": "在下2个回合开始时，生成1个闪电充能球。"
+  },
+  {
+    "id": "LOOP",
+    "kind": "powers",
+    "name": "循环",
+    "description": "在你的回合开始时，触发你最右侧充能球的被动能力。"
+  },
+  {
+    "id": "MACHINE_LEARNING",
+    "kind": "powers",
+    "name": "机器学习",
+    "description": "在你的回合开始时，额外抽1张牌。"
+  },
+  {
+    "id": "MAGIC_BOMB",
+    "kind": "powers",
+    "name": "魔法炸弹",
+    "description": "在你的回合结束时受到20点伤害。如果魔法骑士死亡，消除这一效果。"
+  },
+  {
+    "id": "MANGLE",
+    "kind": "powers",
+    "name": "Temporary Strength Down",
+    "description": "在本回合结束前失去力量。"
+  },
+  {
+    "id": "MASTER_PLANNER",
+    "kind": "powers",
+    "name": "谋划专家",
+    "description": "当你打出技能牌时，该牌获得奇巧。"
+  },
+  {
+    "id": "MAYHEM",
+    "kind": "powers",
+    "name": "乱战",
+    "description": "在你的回合开始时，打出你抽牌堆顶部的牌。"
+  },
+  {
+    "id": "MIND_ROT",
+    "kind": "powers",
+    "name": "心灵腐化",
+    "description": "每回合少抽1张牌。"
+  },
+  {
+    "id": "MINION",
+    "kind": "powers",
+    "name": "爪牙",
+    "description": "爪牙会在他们的领导者死亡时放弃战斗。"
+  },
+  {
+    "id": "MONARCHS_GAZE",
+    "kind": "powers",
+    "name": "王之凝视",
+    "description": "每当你攻击敌人时，这名敌人在本回合失去1点力量。"
+  },
+  {
+    "id": "MONARCHS_GAZE_STRENGTH_DOWN",
+    "kind": "powers",
+    "name": "Temporary Strength Down",
+    "description": "在本回合结束前失去力量。"
+  },
+  {
+    "id": "MONOLOGUE",
+    "kind": "powers",
+    "name": "独白",
+    "description": "每当你在本回合打出卡牌时，在本回合获得1点力量。"
+  },
+  {
+    "id": "NECRO_MASTERY",
+    "kind": "powers",
+    "name": "亡灵精通",
+    "description": "每当奥斯提失去生命值时，所有敌人失去等量生命值。"
+  },
+  {
+    "id": "NEMESIS",
+    "kind": "powers",
+    "name": "天罚",
+    "description": "每两个回合结束时，获得1层无实体。"
+  },
+  {
+    "id": "NEUROSURGE",
+    "kind": "powers",
+    "name": "精神过载",
+    "description": "在你的回合开始时，给予自身3层灾厄。"
+  },
+  {
+    "id": "NIGHTMARE",
+    "kind": "powers",
+    "name": "夜魇",
+    "description": "在下个回合，将所选牌的3张复制品加入你的手牌。"
+  },
+  {
+    "id": "NO_BLOCK",
+    "kind": "powers",
+    "name": "不可格挡",
+    "description": "你无法从卡牌中获得格挡。"
+  },
+  {
+    "id": "NO_DRAW",
+    "kind": "powers",
+    "name": "不可抽牌",
+    "description": "你在本回合无法再抽更多牌。"
+  },
+  {
+    "id": "NO_ENERGY_GAIN",
+    "kind": "powers",
+    "name": "无法获得能量",
+    "description": "你在本回合无法再获得更多[energy:1]。"
+  },
+  {
+    "id": "NOSTALGIA",
+    "kind": "powers",
+    "name": "怀旧",
+    "description": "每回合被打出第一张攻击或技能牌，将其放置于你的抽牌堆顶端。"
+  },
+  {
+    "id": "NOXIOUS_FUMES",
+    "kind": "powers",
+    "name": "毒雾",
+    "description": "在你的回合开始时，给予所有敌人2层中毒。"
+  },
+  {
+    "id": "OBLIVION",
+    "kind": "powers",
+    "name": "湮灭",
+    "description": "你在本回合内每打出一张牌，就给予该敌人1层灾厄。"
+  },
+  {
+    "id": "ONE_FOR_ALL",
+    "kind": "powers",
+    "name": "一心化万",
+    "description": "你的0[energy:1]攻击牌造成更多伤害。"
+  },
+  {
+    "id": "ONE_TWO_PUNCH",
+    "kind": "powers",
+    "name": "连环拳",
+    "description": "本回合，你的下一张攻击牌会多打出一次。"
+  },
+  {
+    "id": "ORBIT",
+    "kind": "powers",
+    "name": "环绕轨道",
+    "description": "你每花费[energy:4]，获得[energy:1]。"
+  },
+  {
+    "id": "PAGESTORM",
+    "kind": "powers",
+    "name": "书页风暴",
+    "description": "每当你抽到一张虚无牌时，抽1张牌。"
+  },
+  {
+    "id": "PAINFUL_STABS",
+    "kind": "powers",
+    "name": "疼痛戳刺",
+    "description": "每次你受到未被格挡的伤害时，将1张伤口洗入你的弃牌堆。"
+  },
+  {
+    "id": "PALE_BLUE_DOT",
+    "kind": "powers",
+    "name": "暗淡蓝点",
+    "description": "如果你在一回合内打出至少5张牌，则在你的下一回合开始时额外抽[Amount]张牌。"
+  },
+  {
+    "id": "PANACHE",
+    "kind": "powers",
+    "name": "神气制胜",
+    "description": "如果你在本回合再打出5张牌，就对所有敌人造成[Amount]点伤害。"
+  },
+  {
+    "id": "PAPER_CUTS",
+    "kind": "powers",
+    "name": "纸伤难愈",
+    "description": "每当this creature对你造成未被格挡的伤害时，你失去[Amount]点最大生命。"
+  },
+  {
+    "id": "PARRY",
+    "kind": "powers",
+    "name": "招架",
+    "description": "君王之剑现在能让你获得格挡。"
+  },
+  {
+    "id": "PERSONAL_HIVE",
+    "kind": "powers",
+    "name": "人体蜂房",
+    "description": "每当这个敌人被攻击命中时，在你的抽牌堆中加入晕眩。"
+  },
+  {
+    "id": "PHANTOM_BLADES",
+    "kind": "powers",
+    "name": "幻影之刃",
+    "description": "小刀获得保留。\n你每回合打出的第一张小刀伤害增加9。"
+  },
+  {
+    "id": "PIERCING_WAIL",
+    "kind": "powers",
+    "name": "Temporary Strength Down",
+    "description": "在本回合结束前失去力量。"
+  },
+  {
+    "id": "PILLAR_OF_CREATION",
+    "kind": "powers",
+    "name": "创世之柱",
+    "description": "每当你生成卡牌时，获得[Amount]点格挡。"
+  },
+  {
+    "id": "PLATING",
+    "kind": "powers",
+    "name": "覆甲",
+    "description": "在你的回合结束时获得[Amount]点格挡。覆甲会在你的回合开始时减少1层。"
+  },
+  {
+    "id": "PLOW",
+    "kind": "powers",
+    "name": "横冲直撞",
+    "description": "This creature的生命值第一次下降到[Amount]或更低时，将其击晕并使其失去所有力量。"
+  },
+  {
+    "id": "POISON",
+    "kind": "powers",
+    "name": "中毒",
+    "description": "中毒的生物会在自身回合开始时失去生命。中毒层数每回合减少1。"
+  },
+  {
+    "id": "POSSESS_SPEED",
+    "kind": "powers",
+    "name": "抢夺速度",
+    "description": "被击杀时，将偷窃的所有敏捷返还给玩家。"
+  },
+  {
+    "id": "POSSESS_STRENGTH",
+    "kind": "powers",
+    "name": "抢夺力量",
+    "description": "被击杀时，将偷窃的所有力量返还给玩家。"
+  },
+  {
+    "id": "PREP_TIME",
+    "kind": "powers",
+    "name": "准备时间",
+    "description": "在你的回合开始时，获得4点活力。"
+  },
+  {
+    "id": "PYRE",
+    "kind": "powers",
+    "name": "薪火之源",
+    "description": "在每回合开始时获得[energy:1]。"
+  },
+  {
+    "id": "RADIANCE",
+    "kind": "powers",
+    "name": "明耀",
+    "description": "在下[Amount]个回合额外获得[energy:1]。"
+  },
+  {
+    "id": "RAGE",
+    "kind": "powers",
+    "name": "狂怒",
+    "description": "本回合，你每打出一张攻击牌就获得3点格挡。"
+  },
+  {
+    "id": "RAMPART",
+    "kind": "powers",
+    "name": "盾墙",
+    "description": "在玩家回合开始时，高塔炮手获得25点格挡。"
+  },
+  {
+    "id": "RAVENOUS",
+    "kind": "powers",
+    "name": "饥饿",
+    "description": "当有敌人死亡时，噬尸蛞蝓会立即吃下尸体，在本回合被击晕然后获得1点力量。"
+  },
+  {
+    "id": "REAPER_FORM",
+    "kind": "powers",
+    "name": "死神形态",
+    "description": "每当你的攻击造成伤害时，同时给予等量的灾厄。"
+  },
+  {
+    "id": "REATTACH",
+    "kind": "powers",
+    "name": "接续",
+    "description": "如果身体还有存活的其他部分，则在2回合后以25点生命复活。"
+  },
+  {
+    "id": "REBOUND",
+    "kind": "powers",
+    "name": "弹回",
+    "description": "将你在本回合打出的下一张牌放置到你的抽牌堆顶部。"
+  },
+  {
+    "id": "REFLECT",
+    "kind": "powers",
+    "name": "倒映",
+    "description": "被格挡的伤害会反弹到攻击者身上。"
+  },
+  {
+    "id": "REGEN",
+    "kind": "powers",
+    "name": "再生",
+    "description": "再生会在你的回合结束时回复相应生命。每回合再生的数值会减少1。"
+  },
+  {
+    "id": "REPTILE_TRINKET",
+    "kind": "powers",
+    "name": "Temporary Strength",
+    "description": "在本回合结束前获得力量。"
+  },
+  {
+    "id": "RETAIN_HAND",
+    "kind": "powers",
+    "name": "保留手牌",
+    "description": "在2回合内保留你的手牌。"
+  },
+  {
+    "id": "RINGING",
+    "kind": "powers",
+    "name": "昏眩",
+    "description": "本回合你只能打出1张牌。"
+  },
+  {
+    "id": "RITUAL",
+    "kind": "powers",
+    "name": "仪式",
+    "description": "在你的回合结束时获得力量。"
+  },
+  {
+    "id": "ROLLING_BOULDER",
+    "kind": "powers",
+    "name": "滚石",
+    "description": "在你的回合开始时，对所有敌人造成[Amount]点伤害，然后将此伤害增加5。"
+  },
+  {
+    "id": "ROYALTIES",
+    "kind": "powers",
+    "name": "王国资产",
+    "description": "在战斗结束时，获得25金币。"
+  },
+  {
+    "id": "RUPTURE",
+    "kind": "powers",
+    "name": "撕裂",
+    "description": "每当你在自身回合失去生命时，获得1点力量。"
+  },
+  {
+    "id": "SANDPIT",
+    "kind": "powers",
+    "name": "沙坑",
+    "description": "无厌沙虫的能力。"
+  },
+  {
+    "id": "SEEKING_EDGE",
+    "kind": "powers",
+    "name": "追踪之刃",
+    "description": "君王之剑现在会对所有敌人造成伤害。"
+  },
+  {
+    "id": "SELF_FORMING_CLAY",
+    "kind": "powers",
+    "name": "自成型黏土",
+    "description": "在下回合获得3点格挡。"
+  },
+  {
+    "id": "SENTRY_MODE",
+    "kind": "powers",
+    "name": "哨卫模式",
+    "description": "在你的回合开始时，将1张扫荡凝视加入你的手牌。"
+  },
+  {
+    "id": "SERPENT_FORM",
+    "kind": "powers",
+    "name": "群蛇形态",
+    "description": "你每打出一张牌，就对随机一名敌人造成4点伤害。"
+  },
+  {
+    "id": "SETUP_STRIKE",
+    "kind": "powers",
+    "name": "Temporary Strength",
+    "description": "在本回合结束前获得力量。"
+  },
+  {
+    "id": "SHACKLING_POTION",
+    "kind": "powers",
+    "name": "Temporary Strength Down",
+    "description": "在本回合结束前失去力量。"
+  },
+  {
+    "id": "SHADOW_STEP",
+    "kind": "powers",
+    "name": "暗影步",
+    "description": "在下个回合，攻击造成双倍伤害。"
+  },
+  {
+    "id": "SHADOWMELD",
+    "kind": "powers",
+    "name": "融入暗影",
+    "description": "本回合你获得的格挡值翻倍。"
+  },
+  {
+    "id": "SHRIEK",
+    "kind": "powers",
+    "name": "尖叫",
+    "description": "This creature的生命值第一次降到[Amount]或以下时，会被击晕。"
+  },
+  {
+    "id": "SHRINK",
+    "kind": "powers",
+    "name": "缩小",
+    "description": "This creature的攻击伤害减少30%。"
+  },
+  {
+    "id": "SHROUD",
+    "kind": "powers",
+    "name": "厄运之衣",
+    "description": "你每次给予灾厄时，获得3点格挡。"
+  },
+  {
+    "id": "SIC_EM",
+    "kind": "powers",
+    "name": "紧追不放",
+    "description": "本回合，每当奥斯提命中这个敌人时，召唤3。"
+  },
+  {
+    "id": "SIGNAL_BOOST",
+    "kind": "powers",
+    "name": "信号增强",
+    "description": "你的下一张能力牌会额外打出一次。"
+  },
+  {
+    "id": "SKITTISH",
+    "kind": "powers",
+    "name": "胆小",
+    "description": "This creature每回合第一次被命中时，获得[Amount]点格挡。"
+  },
+  {
+    "id": "SLEIGHT_OF_FLESH",
+    "kind": "powers",
+    "name": "血肉戏法",
+    "description": "每当你给予一个敌人负面状态时，使其受到13点伤害。"
+  },
+  {
+    "id": "SLIPPERY",
+    "kind": "powers",
+    "name": "滑溜",
+    "description": "This creature下[Amount]次要失去生命值时，只会失去1点生命。"
+  },
+  {
+    "id": "SLOTH",
+    "kind": "powers",
+    "name": "懒惰",
+    "description": "你在每个回合不能打出超过3张牌。"
+  },
+  {
+    "id": "SLOW",
+    "kind": "powers",
+    "name": "缓慢",
+    "description": "你在本回合内每打出一张牌，该敌人本回合从攻击牌中受到的伤害增加10%。"
+  },
+  {
+    "id": "SLUMBER",
+    "kind": "powers",
+    "name": "熟睡",
+    "description": "在一定回合经过后或失去生命3次后苏醒。"
+  },
+  {
+    "id": "SMOGGY",
+    "kind": "powers",
+    "name": "烟雾弥漫",
+    "description": "每回合你只能打出1张技能牌。"
+  },
+  {
+    "id": "SMOKESTACK",
+    "kind": "powers",
+    "name": "烟囱",
+    "description": "每当你生成一张状态牌时，对所有敌人造成伤害。"
+  },
+  {
+    "id": "SNEAKY",
+    "kind": "powers",
+    "name": "鬼祟",
+    "description": "每当另一名玩家攻击敌人时，获得格挡。"
+  },
+  {
+    "id": "SOAR",
+    "kind": "powers",
+    "name": "翱翔",
+    "description": "在落地之前受到的伤害减少50%。"
+  },
+  {
+    "id": "SOULBOUND",
+    "kind": "powers",
+    "name": "灵魂绑定",
+    "description": "每当[ApplierName]生成一张灵魂时，将一张灵魂添加至你的抽牌堆。"
+  },
+  {
+    "id": "SPECTRUM_SHIFT",
+    "kind": "powers",
+    "name": "光谱偏移",
+    "description": "在你的回合开始时，将1张随机无色牌添加到你的手牌中。"
+  },
+  {
+    "id": "SPEED_POTION",
+    "kind": "powers",
+    "name": "Temporary Dexterity",
+    "description": "在本回合结束前获得敏捷。"
+  },
+  {
+    "id": "SPEEDSTER",
+    "kind": "powers",
+    "name": "速行者",
+    "description": "每当你在回合中抽到一张牌时，对所有敌人造成1点伤害。"
+  },
+  {
+    "id": "SPINNER",
+    "kind": "powers",
+    "name": "旋转工艺",
+    "description": "在你的回合开始时，生成1个玻璃充能球。"
+  },
+  {
+    "id": "SPIRIT_OF_ASH",
+    "kind": "powers",
+    "name": "灰烬之灵",
+    "description": "每当你打出一张虚无牌时，获得4点格挡。"
+  },
+  {
+    "id": "STAMPEDE",
+    "kind": "powers",
+    "name": "惊逃",
+    "description": "在你的回合结束时，随机打出你手牌中的1张攻击牌攻击随机敌人。"
+  },
+  {
+    "id": "STAR_NEXT_TURN",
+    "kind": "powers",
+    "name": "下回合辉星",
+    "description": "在下回合获得1[star:1]。"
+  },
+  {
+    "id": "STEAM_ERUPTION",
+    "kind": "powers",
+    "name": "蒸汽喷发",
+    "description": "被击杀时，在你的下一回合结束时造成伤害。"
+  },
+  {
+    "id": "STOCK",
+    "kind": "powers",
+    "name": "库存",
+    "description": "被击杀时，召唤一个全新的巨斧机器人。"
+  },
+  {
+    "id": "STORM",
+    "kind": "powers",
+    "name": "雷暴",
+    "description": "你每打出一张能力牌，就生成1个闪电充能球。"
+  },
+  {
+    "id": "STRANGLE",
+    "kind": "powers",
+    "name": "紧勒",
+    "description": "本回合，你每次打出牌时，这名敌人失去2点生命。"
+  },
+  {
+    "id": "STRATAGEM",
+    "kind": "powers",
+    "name": "计策",
+    "description": "你每次洗牌抽牌堆时，从中选择1张牌放入你的手牌。"
+  },
+  {
+    "id": "STRENGTH",
+    "kind": "powers",
+    "name": "力量",
+    "description": "增加攻击牌造成的伤害值点。"
+  },
+  {
+    "id": "SUBROUTINE",
+    "kind": "powers",
+    "name": "子程序",
+    "description": "你每次打出能力牌时，都获得[energy:1]。"
+  },
+  {
+    "id": "SUCK",
+    "kind": "powers",
+    "name": "吮吸",
+    "description": "This creature每次造成未被格挡的伤害时，都会获得[Amount]点力量。"
+  },
+  {
+    "id": "SUMMON_NEXT_TURN",
+    "kind": "powers",
+    "name": "下回合召唤",
+    "description": "在你的下回合开始时，召唤2。"
+  },
+  {
+    "id": "SURPRISE",
+    "kind": "powers",
+    "name": "意外",
+    "description": "这个生物有点不太对劲……"
+  },
+  {
+    "id": "SURROUNDED",
+    "kind": "powers",
+    "name": "遭到包围",
+    "description": "被从后方攻击时受到的伤害增加50%。使用有目标的卡牌或药水来改变你的朝向。"
+  },
+  {
+    "id": "SWIPE",
+    "kind": "powers",
+    "name": "顺走",
+    "description": "击杀这名敌人时，会取回被偷走的卡牌。"
+  },
+  {
+    "id": "SWORD_SAGE",
+    "kind": "powers",
+    "name": "剑圣",
+    "description": "君王之剑获得重放1。"
+  },
+  {
+    "id": "SYNCHRONIZE",
+    "kind": "powers",
+    "name": "Temporary Focus",
+    "description": "在本回合结束前获得集中。"
+  },
+  {
+    "id": "TAG_TEAM",
+    "kind": "powers",
+    "name": "多人组队",
+    "description": "另一名玩家对该敌人的下一张攻击牌会多打出一次。"
+  },
+  {
+    "id": "TAINTED",
+    "kind": "powers",
+    "name": "污染",
+    "description": "在本回合受到额外的攻击伤害。"
+  },
+  {
+    "id": "TANGLED",
+    "kind": "powers",
+    "name": "缠结",
+    "description": "本回合，攻击牌的能量费用增加1。"
+  },
+  {
+    "id": "TANK",
+    "kind": "powers",
+    "name": "肉盾",
+    "description": "自身受到敌人伤害增加50%。盟友受到敌人伤害减少50%。"
+  },
+  {
+    "id": "TENDER",
+    "kind": "powers",
+    "name": "柔嫩",
+    "description": "本回合，你每打出一张牌，就失去1点力量和1点敏捷。"
+  },
+  {
+    "id": "TERRITORIAL",
+    "kind": "powers",
+    "name": "领地意识",
+    "description": "在this creature的回合结束时，获得[Amount]点力量。"
+  },
+  {
+    "id": "THE_BOMB",
+    "kind": "powers",
+    "name": "炸弹",
+    "description": "在第3回合结束时，对所有敌人造成40点伤害。"
+  },
+  {
+    "id": "THE_GAMBIT",
+    "kind": "powers",
+    "name": "孤注一掷",
+    "description": "如果你在这场战斗中受到未被格挡的攻击伤害，则立即死亡。"
+  },
+  {
+    "id": "THE_HUNT",
+    "kind": "powers",
+    "name": "狩猎",
+    "description": "在战斗结束时额外获得1份卡牌奖励。"
+  },
+  {
+    "id": "THE_SEALED_THRONE",
+    "kind": "powers",
+    "name": "封印王座",
+    "description": "你每打出一张牌，获得[star:1]。"
+  },
+  {
+    "id": "THIEVERY",
+    "kind": "powers",
+    "name": "偷窃",
+    "description": "攻击时偷走金币。"
+  },
+  {
+    "id": "THORNS",
+    "kind": "powers",
+    "name": "荆棘",
+    "description": "当被攻击命中时，反击造成伤害。"
+  },
+  {
+    "id": "THUNDER",
+    "kind": "powers",
+    "name": "雷霆",
+    "description": "每当你激发闪电充能球时，对命中的敌人造成8点伤害。"
+  },
+  {
+    "id": "TOOLS_OF_THE_TRADE",
+    "kind": "powers",
+    "name": "必备工具",
+    "description": "在你的回合开始时，抽1张牌并丢弃1张牌。"
+  },
+  {
+    "id": "TORIC_TOUGHNESS",
+    "kind": "powers",
+    "name": "坚韧之环",
+    "description": "在下2个回合开始时获得5点格挡。"
+  },
+  {
+    "id": "TRACKING",
+    "kind": "powers",
+    "name": "跟踪",
+    "description": "虚弱的敌人从攻击牌中额外受到50%伤害。"
+  },
+  {
+    "id": "TRASH_TO_TREASURE",
+    "kind": "powers",
+    "name": "化废为宝",
+    "description": "每当你生成状态牌的时候，随机生成1个充能球。"
+  },
+  {
+    "id": "TYRANNY",
+    "kind": "powers",
+    "name": "暴政",
+    "description": "在你的回合开始时，抽一张牌然后消耗你的一张手牌。"
+  },
+  {
+    "id": "UNDERWORLD",
+    "kind": "powers",
+    "name": "幽冥之界",
+    "description": "每当其他玩家在本回合造成攻击伤害时，给予等量的灾厄。"
+  },
+  {
+    "id": "UNMOVABLE",
+    "kind": "powers",
+    "name": "不动",
+    "description": "每个回合你第一次从卡牌中获得格挡时，将数值翻倍。"
+  },
+  {
+    "id": "VEILPIERCER",
+    "kind": "powers",
+    "name": "刺破帷幕",
+    "description": "你打出的下一张虚无牌耗能为0。"
+  },
+  {
+    "id": "VICIOUS",
+    "kind": "powers",
+    "name": "凶恶",
+    "description": "每当你给予易伤, 抽1张牌。"
+  },
+  {
+    "id": "VIGOR",
+    "kind": "powers",
+    "name": "活力",
+    "description": "This creature的下一张攻击牌伤害增加造成[Amount]。"
+  },
+  {
+    "id": "VITAL_SPARK",
+    "kind": "powers",
+    "name": "活力火花",
+    "description": "所有技能牌都拥有污染2。"
+  },
+  {
+    "id": "VOID_FORM",
+    "kind": "powers",
+    "name": "虚空形态",
+    "description": "每回合你打出的前2张牌会免费打出。"
+  },
+  {
+    "id": "VULNERABLE",
+    "kind": "powers",
+    "name": "易伤",
+    "description": "[Amount]回合内，受到的攻击伤害增加50%。"
+  },
+  {
+    "id": "WASTE_AWAY",
+    "kind": "powers",
+    "name": "衰朽",
+    "description": "每回合获得的能量减少1点。"
+  },
+  {
+    "id": "WEAK",
+    "kind": "powers",
+    "name": "虚弱",
+    "description": "虚弱的生物造成的攻击伤害减少25%。"
+  },
+  {
+    "id": "WELL_LAID_PLANS",
+    "kind": "powers",
+    "name": "计划妥当",
+    "description": "在你的回合结束时，你不再丢弃你的手牌。"
+  },
+  {
+    "id": "WITHERING_PRESENCE",
+    "kind": "powers",
+    "name": "凋萎存在",
+    "description": "你每打出6张牌，将一张凋萎加入你的手牌。"
+  },
+  {
+    "id": "WRAITH_FORM",
+    "kind": "powers",
+    "name": "幽魂形态",
+    "description": "在你的回合开始时，失去1点敏捷。"
+  }
+]

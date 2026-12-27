@@ -1,0 +1,376 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #10181b;
+  color: #eff4ed;
+  font: 15px system-ui;
+  margin: 0;
+}
+main {
+  width: min(1140px, 94%);
+  margin: auto;
+}
+header,
+nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+header {
+  padding: 22px 0;
+  border-bottom: 1px solid #334145;
+}
+b,
+small {
+  letter-spacing: 2px;
+  color: #e6c289;
+}
+header span {
+  margin-left: auto;
+}
+span {
+  float: right;
+  color: #8fd7c0;
+}
+h1 {
+  margin-top: 42px;
+}
+button,
+select {
+  font: inherit;
+  background: #223035;
+  color: inherit;
+  border: 1px solid #405154;
+  padding: 10px 16px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+button:hover,
+.go {
+  background: #95e0c0;
+  color: #102b24;
+}
+button:disabled {
+  opacity: 0.45;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr 0.8fr;
+  gap: 16px;
+  margin: 24px 0;
+}
+section,
+details {
+  background: #192428;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #354449;
+}
+.focus {
+  background: linear-gradient(150deg, #22453e, #192428);
+}
+h2 {
+  font-size: 27px;
+}
+p {
+  color: #b2c5c6;
+  line-height: 1.8;
+}
+article {
+  padding: 16px 0;
+  border-top: 1px solid #ffffff20;
+}
+aside {
+  max-height: 270px;
+  overflow: auto;
+}
+aside button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin-bottom: 6px;
+}
+summary {
+  cursor: pointer;
+}
+pre {
+  overflow: auto;
+}
+@media (max-width: 800px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.telemetry {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+.telemetry article {
+  font: 13px/1.5 monospace;
+  padding: 8px 0;
+}
+.telemetry aside {
+  max-height: 212px;
+  margin-top: 14px;
+}
+.telemetry button {
+  margin: 4px 5px 0 0;
+}
+.telemetry p {
+  font-size: 13px;
+}
+.traceCenter {
+  margin: 24px 0;
+}
+.traceCenter strong,
+.traceCenter a {
+  color: #95e0c0;
+  font-size: 13px;
+}
+.traceGrid {
+  display: grid;
+  grid-template-columns: 1fr 2.5fr 1.35fr;
+  gap: 24px;
+  margin-top: 12px;
+}
+.traceGrid > div {
+  min-width: 0;
+}
+.traceGrid details {
+  padding: 14px;
+  margin: 6px 0;
+  background: #10181b;
+  border-radius: 9px;
+}
+.traceGrid aside {
+  max-height: 405px;
+  margin-top: 12px;
+}
+.traceGrid pre {
+  max-height: 320px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+}
+.traceGrid input {
+  width: 100%;
+  background: #10181b;
+  color: white;
+  border: 1px solid #405154;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+}
+@media (max-width: 860px) {
+  .traceGrid {
+    grid-template-columns: 1fr;
+  }
+  .traceGrid aside {
+    max-height: 130px;
+  }
+}
+
+/* Decision journal */
+.journal {
+  max-width: 1060px;
+  padding-bottom: 48px;
+}
+.journal button {
+  font-size: 14px;
+  padding: 8px 13px;
+}
+.journal header span {
+  font-size: 13px;
+}
+.logTitle,
+.nodeMeta,
+.rail button div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.logTitle h1 {
+  font-size: 25px;
+  margin: 26px auto 24px 0;
+}
+.logGrid {
+  display: grid;
+  grid-template-columns: 214px minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+.rail {
+  position: sticky;
+  top: 14px;
+  max-height: calc(100vh - 45px);
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.rail button {
+  display: block;
+  width: 100%;
+  margin: 0 0 7px;
+  text-align: left;
+  background: transparent;
+  border: 1px solid transparent;
+  border-left: 3px solid #354449;
+  padding: 13px 16px;
+  border-radius: 0 9px 9px 0;
+}
+.rail button:hover,
+.rail button[aria-pressed="true"] {
+  background: #203634;
+  color: #eff4ed;
+  border-left-color: #95e0c0;
+}
+.rail button div,
+.nodeMeta {
+  justify-content: space-between;
+}
+.rail button div {
+  margin-top: 8px;
+}
+.journal time,
+.journal em,
+.journal h3 small {
+  font: 12px system-ui;
+  color: #a9bcbb;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+}
+.journal [data-status="运行中"] {
+  color: #ffd38d;
+}
+.journal [data-status="失败"],
+.journal .warn,
+.journal [role="alert"] {
+  color: #ffab96;
+}
+.nodeDetail {
+  min-width: 0;
+  padding: 26px 30px;
+}
+.nodeMeta b {
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+.nodeDetail h2 {
+  margin: 18px 0 8px;
+  font-size: 23px;
+  color: #a1e8ce;
+}
+.why {
+  margin: 0 0 18px;
+  color: #d2e1df;
+  white-space: pre-wrap;
+}
+.nodeDetail h3 {
+  font-size: 16px;
+  margin-top: 28px;
+}
+.nodeDetail .step {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  border-top: 1px solid #314044;
+  padding: 0;
+}
+.step summary {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr) auto 10px;
+  gap: 12px;
+  align-items: baseline;
+  padding: 14px 0;
+  font-size: 14px;
+}
+.step summary::after {
+  content: "+";
+  color: #97b0ad;
+}
+.step[open] summary::after {
+  content: "−";
+}
+.step p {
+  margin: 4px 0 0;
+  line-height: 1.6;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.step pre {
+  max-height: 310px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #10181b;
+  padding: 14px;
+  font-size: 12px;
+  color: #afc8c2;
+}
+.waiting {
+  text-align: center;
+  padding: 10vh 18px;
+}
+.waiting div {
+  color: #95e0c0;
+  font-size: 45px;
+}
+.waiting h2 {
+  font-size: 21px;
+  margin-bottom: 0;
+}
+@media (max-width: 700px) {
+  .logGrid {
+    grid-template-columns: 100%;
+    gap: 10px;
+  }
+  .rail {
+    display: flex;
+    position: static;
+    overflow-x: auto;
+  }
+  .rail button {
+    min-width: 152px;
+    padding: 10px;
+  }
+  .nodeDetail {
+    padding: 17px;
+  }
+  .step summary {
+    gap: 6px;
+    grid-template-columns: 52px minmax(0, 1fr) auto 9px;
+  }
+  .journal header span {
+    margin-left: 0;
+  }
+}
+
+.modelBanner {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 12px 16px;
+  margin-top: 14px;
+  border: 1px solid #946534;
+  background: #302619;
+  color: #ffd197;
+  border-radius: 8px;
+}
+.modelBanner[data-ready="true"] {
+  border-color: #378474;
+  color: #93f2cb;
+  background: #142e2a;
+}
+.modelBanner span {
+  color: #d8dfdf;
+  font-size: 14px;
+}
+.modelBanner button {
+  margin-left: auto;
+}

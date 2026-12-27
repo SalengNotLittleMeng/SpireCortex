@@ -1,0 +1,43 @@
+{
+  "history": 5,
+  "reviews": 3,
+  "enter": [0.6, 0.35, 0.15],
+  "exit": [0.65, 0.45, 0.25],
+  "largeLoss": 0.2,
+  "maxLossStep": 0.25,
+  "remainingLossStep": 0.4,
+  "decay": {
+    "HEALTH": 0.6,
+    "POTION": 0.4,
+    "ECONOMY": 0.3,
+    "DECK": 1,
+    "RELIC": 1,
+    "ROUTE": 0.55
+  },
+  "combatSupply": ["WHITE_BEAST_STATUE", "DELICATE_FROND"],
+  "roles": {
+    "EMERGENCY": ["FAIRY_IN_A_BOTTLE"],
+    "DEFENSE": [
+      "BLOCK_POTION",
+      "GHOST_IN_A_JAR",
+      "WEAK_POTION",
+      "SPEED_POTION",
+      "SHACKLING_POTION"
+    ],
+    "RECOVERY": ["REGEN_POTION", "BLOOD_POTION"],
+    "BURST": [
+      "FIRE_POTION",
+      "EXPLOSIVE_AMPOULE",
+      "CUNNING_POTION",
+      "FLEX_POTION"
+    ],
+    "DRAW": ["SWIFT_POTION", "GAMBLERS_BREW"],
+    "ENERGY": ["ENERGY_POTION"],
+    "SCALING": [
+      "STRENGTH_POTION",
+      "DEXTERITY_POTION",
+      "POWER_POTION",
+      "FOCUS_POTION"
+    ]
+  }
+}

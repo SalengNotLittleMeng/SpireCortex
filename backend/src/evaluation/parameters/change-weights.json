@@ -1,0 +1,67 @@
+{
+  "deck": {
+    "basicRemoval": 0.05,
+    "modify": 0.1,
+    "ordinary": 0.15,
+    "synergy": 0.35,
+    "core": 0.65,
+    "engine": 0.85,
+    "accumulated": 0.5,
+    "additions": 3,
+    "engines": [
+      "AFTERIMAGE",
+      "ENVENOM",
+      "TOOLS_OF_THE_TRADE",
+      "SERPENT_FORM",
+      "WELL_LAID_PLANS",
+      "MASTER_PLANNER"
+    ],
+    "cores": [
+      "NOXIOUS_FUMES",
+      "BURST",
+      "CALCULATED_GAMBLE",
+      "NIGHTMARE",
+      "BULLET_TIME",
+      "ADRENALINE"
+    ]
+  },
+  "relic": {
+    "resource": 0.15,
+    "ordinary": 0.25,
+    "planning": 0.5,
+    "route": 0.65,
+    "engine": 0.85,
+    "risk": 0.9,
+    "resources": [
+      "STRAWBERRY",
+      "PEAR",
+      "MANGO",
+      "OLD_COIN",
+      "WAR_PAINT",
+      "WHETSTONE",
+      "POTION_BELT"
+    ],
+    "planningItems": [
+      "WHITE_BEAST_STATUE",
+      "TINY_MAILBOX",
+      "THE_COURIER",
+      "MEMBERSHIP_CARD",
+      "MEAL_TICKET"
+    ],
+    "routes": [
+      "JUZU_BRACELET",
+      "WINGED_BOOTS",
+      "WHITE_STAR",
+      "BLACK_STAR",
+      "ETERNAL_FEATHER"
+    ],
+    "engines": [
+      "SEAL_OF_GOLD",
+      "RUNIC_PYRAMID",
+      "SNECKO_EYE",
+      "PHILOSOPHERS_STONE",
+      "GAMBLING_CHIP"
+    ],
+    "risks": ["BIG_MUSHROOM", "SOZU", "VELVET_CHOKER"]
+  }
+}

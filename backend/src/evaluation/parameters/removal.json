@@ -1,0 +1,23 @@
+{
+  "positiveForcedEvents": [],
+  "forcedEvents": [],
+  "persistentCurses": [
+    "DEBT",
+    "NORMALITY",
+    "INJURY",
+    "REGRET",
+    "DOUBT",
+    "CLUMSY",
+    "SHAME",
+    "DECAY",
+    "WRITHE"
+  ],
+  "neverRemove": [
+    "ASCENDERS_BANE",
+    "CURSE_OF_THE_BELL",
+    "GREED",
+    "FOLLY",
+    "BAD_LUCK",
+    "ENTHRALLED"
+  ]
+}

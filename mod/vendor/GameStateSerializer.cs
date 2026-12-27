@@ -1,0 +1,326 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text.Encodings.Web;
+using System.Text.Json;
+using System.Text.Json.Serialization;
+using MegaCrit.Sts2.Core.Combat;
+using MegaCrit.Sts2.Core.Context;
+using MegaCrit.Sts2.Core.Entities.Players;
+using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Rooms;
+using MegaCrit.Sts2.Core.Runs;
+using Sts2Agent.Contexts;
+using Sts2Agent.Utilities;
+
+namespace Sts2Agent;
+
+public static class GameStateSerializer
+{
+    private static readonly JsonSerializerOptions JsonOptions = new()
+    {
+        WriteIndented = true,
+        DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull,
+        Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping
+    };
+
+    // Stable only while this card object is alive. Duplicate cards must not share an exception.
+    private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<CardModel, string> CardIds = new();
+    internal static string InstanceId(CardModel card) =>
+        CardIds.GetValue(card, _ => Guid.NewGuid().ToString("N"));
+
+    private static readonly Lazy<string> BuildVersion = new(() =>
+    {
+        try {
+            using var stream = System.IO.File.OpenRead(typeof(CardModel).Assembly.Location);
+            var hash = Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(stream));
+            if (hash == "62ECBE91093E1FA862DE4329AAC865209DCB297804CAF0F0520D92D8C0B4A9C3") return "v0.113.1";
+        } catch (Exception) { }
+        return "unknown";
+    });
+
+    public static string Serialize()
+    {
+        try
+        {
+            var ctx = GameContext.Resolve();
+            if (ctx == null)
+                return JsonSerializer.Serialize(new { error = "No active run" }, JsonOptions);
+
+            var state = new Dictionary<string, object>();
+
+            // Pre-run screens have no run state — handle separately
+            if (ctx.Type is ContextType.CharacterSelect or ContextType.MainMenu)
+            {
+                state["context"] = GetContextString(ctx.Type);
+                var preRunHandler = ActionExecutor.GetHandlers()
+                    .FirstOrDefault(h => h.Type == ctx.Type);
+                if (preRunHandler != null)
+                {
+                    var preRunState = preRunHandler.SerializeState(ctx);
+                    if (preRunState != null)
+                        state[GetStateKey(ctx.Type)] = preRunState;
+                    state["available_commands"] = preRunHandler.GetCommands(ctx);
+                }
+                // Drain any stale events on pre-run screens
+                EventLog.Clear();
+                return JsonSerializer.Serialize(state, JsonOptions);
+            }
+
+            // "context" reflects the underlying room type (preserving API format),
+            // while overlays are reported separately via the "overlay" key.
+            var isOverlay = ctx.Type is ContextType.CardSelection
+                or ContextType.Rewards or ContextType.HandSelection
+                or ContextType.BundleSelection;
+            state["context"] = isOverlay
+                ? GetRoomContext(ctx.RunState!.CurrentRoom)
+                : GetContextString(ctx.Type);
+
+            if (ctx.Type == ContextType.Map && ctx.RunState!.CurrentRoom is MerchantRoom &&
+                MegaCrit.Sts2.Core.Nodes.Screens.Map.NMapScreen.Instance is { IsTravelEnabled: false })
+                state["shopPreview"] = true;
+            state["act"] = ctx.RunState!.CurrentActIndex + 1;
+            if (ctx.EventRoom?.CanonicalEvent is EventModel evt)
+                state["eventId"] = evt.Id.Entry;
+            state["floor"] = ctx.RunState.TotalFloor;
+            state["seed"] = ctx.RunState.Rng.Seed;
+            state["floorHistory"] = ctx.RunState.MapPointHistory.SelectMany((act, chapter) => act.Select(point => new { chapter, room = point.MapPointType.ToString() })).ToArray();
+            state["ascension"] = ctx.RunState.AscensionLevel;
+            state["gameVersion"] = BuildVersion.Value;
+            state["playerCount"] = ctx.RunState.Players.Count();
+            var localPlayer = LocalContext.GetMe(ctx.RunState!.Players);
+            if (localPlayer != null)
+                state["player"] = SerializePlayer(localPlayer);
+
+            // Context-specific state from handler
+            var handler = ActionExecutor.GetHandlers()
+                .FirstOrDefault(h => h.Type == ctx.Type);
+
+            if (isOverlay)
+            {
+                // Serialize the overlay into the "overlay" key
+                if (handler != null)
+                {
+                    var overlayState = handler.SerializeState(ctx);
+                    if (overlayState != null)
+                        state["overlay"] = overlayState;
+                }
+
+                // Also serialize underlying room state (with event options suppressed)
+                SerializeUnderlyingRoom(ctx, state);
+            }
+            else
+            {
+                if (handler != null)
+                {
+                    var contextState = handler.SerializeState(ctx);
+                    if (contextState != null)
+                        state[GetStateKey(ctx.Type)] = contextState;
+                }
+
+                // Rest site also includes map data
+                if (ctx.Type == ContextType.RestSite && ctx.AvailableMapNodes != null)
+                {
+                    var mapHandler = ActionExecutor.GetHandlers()
+                        .FirstOrDefault(h => h.Type == ContextType.Map);
+                    if (mapHandler != null)
+                    {
+                        var mapCtx = new ContextInfo
+                        {
+                            Type = ContextType.Map,
+                            RunState = ctx.RunState,
+                            AvailableMapNodes = ctx.AvailableMapNodes
+                        };
+                        var mapState = mapHandler.SerializeState(mapCtx);
+                        if (mapState != null)
+                            state["map"] = mapState;
+                    }
+                }
+            }
+
+            // Send the observed room even on reward overlays. Never infer it from AI advice.
+            var observedCoord = ctx.RunState.CurrentMapCoord;
+            if (observedCoord.HasValue)
+                state["currentCoord"] = new { row = observedCoord.Value.row, col = observedCoord.Value.col };
+            // Read the generated act graph even while the opening event is visible.
+            // Keep map.availableNodes intact for legal action indices.
+            if (ctx.Type is ContextType.Event or ContextType.Map or ContextType.RestSite || state.ContainsKey("shop"))
+            {
+                var graph = JsonSerializer.Deserialize<JsonElement>(MapSerializer.Serialize());
+                if (graph.TryGetProperty("nodes", out _))
+                    state["actMap"] = graph;
+            }
+
+            // Available commands from handler
+            if (handler != null)
+                state["available_commands"] = handler.GetCommands(ctx);
+
+            // Drain accumulated events
+            var events = EventLog.DrainAll();
+            if (events.Count > 0)
+            {
+                state["events"] = events.Select(e =>
+                {
+                    var dict = new Dictionary<string, object>
+                    {
+                        ["type"] = e.Type,
+                        ["message"] = e.Message
+                    };
+                    if (e.Details != null)
+                        dict["details"] = e.Details;
+                    return dict;
+                }).ToList();
+            }
+
+            return JsonSerializer.Serialize(state, JsonOptions);
+        }
+        catch (Exception e)
+        {
+            return JsonSerializer.Serialize(new { error = e.Message }, JsonOptions);
+        }
+    }
+
+    private static string GetContextString(ContextType type) => type switch
+    {
+        ContextType.Map => "map",
+        ContextType.Combat => "combat",
+        ContextType.Event => "event",
+        ContextType.RestSite => "rest",
+        ContextType.Shop => "shop",
+        ContextType.Treasure => "treasure",
+        ContextType.GameOver => "game_over",
+        ContextType.CharacterSelect => "character_select",
+        ContextType.MainMenu => "main_menu",
+        _ => "unknown"
+    };
+
+    private static string GetRoomContext(AbstractRoom? room) => room switch
+    {
+        CombatRoom => "combat",
+        EventRoom => "event",
+        MerchantRoom => "shop",
+        RestSiteRoom => "rest",
+        TreasureRoom => "treasure",
+        _ => "unknown"
+    };
+
+    private static string GetStateKey(ContextType type) => type switch
+    {
+        ContextType.Map => "map",
+        ContextType.Combat => "combat",
+        ContextType.Event => "event",
+        ContextType.RestSite => "rest",
+        ContextType.Shop => "shop",
+        ContextType.Treasure => "treasure",
+        ContextType.GameOver => "game_over",
+        ContextType.CharacterSelect => "character_select",
+        ContextType.MainMenu => "main_menu",
+        _ => "state"
+    };
+
+    private static void SerializeUnderlyingRoom(ContextInfo ctx, Dictionary<string, object> state)
+    {
+        var room = ctx.RunState!.CurrentRoom;
+
+        if (room is CombatRoom)
+        {
+            var combatHandler = ActionExecutor.GetHandlers()
+                .FirstOrDefault(h => h.Type == ContextType.Combat);
+            if (combatHandler != null)
+            {
+                var combatCtx = new ContextInfo
+                {
+                    Type = ContextType.Combat,
+                    RunState = ctx.RunState,
+                    CombatState = CombatManager.Instance?.DebugOnlyGetState()
+                };
+                var combatState = combatHandler.SerializeState(combatCtx);
+                if (combatState != null)
+                    state["combat"] = combatState;
+            }
+        }
+        else if (room is EventRoom eventRoom)
+        {
+            var eventHandler = ActionExecutor.GetHandlers()
+                .FirstOrDefault(h => h.Type == ContextType.Event);
+            if (eventHandler != null)
+            {
+                var eventCtx = new ContextInfo
+                {
+                    Type = ContextType.Event,
+                    RunState = ctx.RunState,
+                    EventRoom = eventRoom
+                };
+                var eventState = eventHandler.SerializeState(eventCtx);
+                if (eventState is Dictionary<string, object> eventDict)
+                {
+                    eventDict["options"] = new List<object>();
+                    state["event"] = eventDict;
+                }
+            }
+        }
+    }
+
+    private static Dictionary<string, object> SerializePlayer(Player player)
+    {
+        var result = new Dictionary<string, object>
+        {
+            ["character"] = player.Character.Id.Entry,
+            ["hp"] = player.Creature.CurrentHp,
+            ["maxHp"] = player.Creature.MaxHp,
+            ["gold"] = player.Gold
+        };
+
+        result["relics"] = player.Relics.Select(r => new Dictionary<string, object>
+        {
+            ["id"] = r.Id.Entry, ["name"] = TextHelper.SafeLocString(() => r.Title),
+            ["counter"] = r.Id.Entry is "GIRYA" or "PUMPKIN_CANDLE" ? (object)r.DisplayAmount : null!,
+            ["description"] = TextHelper.GetRelicDescription(r)
+        }).ToList();
+
+        result["potionCapacity"] = player.PotionSlots.Count();
+        result["potions"] = player.PotionSlots
+            .Select((p, i) => p == null ? null : new Dictionary<string, object>
+            {
+                ["slot"] = i,
+                ["id"] = p.Id.Entry, ["name"] = TextHelper.SafeLocString(() => p.Title),
+                ["description"] = TextHelper.GetPotionDescription(p)
+            })
+            .Where(p => p != null)
+            .ToList();
+
+        result["deck"] = player.Deck.Cards.Select(SerializeCardBrief).ToList();
+
+        return result;
+    }
+
+    private static Dictionary<string, object> SerializeCardBrief(CardModel card)
+    {
+        var result = new Dictionary<string, object>
+        {
+            ["instanceId"] = GameStateSerializer.InstanceId(card),
+                ["removable"] = card.IsRemovable,
+            ["canUpgrade"] = card.CurrentUpgradeLevel < card.MaxUpgradeLevel,
+                ["id"] = card.Id.Entry,
+                ["upgradeLevel"] = card.CurrentUpgradeLevel,
+                ["enchantmentId"] = card.Enchantment?.Id.Entry ?? "",
+                ["name"] = card.Title,
+            ["type"] = card.Type.ToString(),
+            ["targetType"] = card.TargetType.ToString(),
+            ["keywords"] = card.Keywords.Select(k => k.ToString()).ToArray(),
+            ["variables"] = card.DynamicVars.ToDictionary(v => v.Key, v => v.Value.BaseValue),
+            ["description"] = TextHelper.GetCardDescription(card)
+        };
+
+        if (card.EnergyCost != null)
+        {
+            if (card.EnergyCost.CostsX)
+                result["cost"] = "X";
+            else
+                result["cost"] = card.EnergyCost.Canonical;
+        }
+
+        return result;
+    }
+}
+

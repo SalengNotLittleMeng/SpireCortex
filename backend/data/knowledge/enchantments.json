@@ -1,0 +1,182 @@
+{
+  "version": "v0.113.1",
+  "commit": "d09d48e5",
+  "items": [
+    {
+      "kind": "enchantment",
+      "id": "VIGOROUS",
+      "name": "活力",
+      "en": "Vigorous",
+      "description": "第一次打出这张牌时，造成N点额外伤害。",
+      "note": "活力可以多段生效。每场战斗首次打出此牌时，每段符合条件的攻击伤害都加 N，打出结束才失效。未计其他修正时，活力8给突然一拳+只多8伤害，虚弱不变。飞镖按手中技能牌数出段，0/1/2/3段分别多0/8/16/24伤害。比较首次打出时能实现的段数，不按最大段数估值。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "INSTINCT",
+      "name": "本能",
+      "en": "Instinct",
+      "description": "这张牌的攻击伤害翻倍。",
+      "note": "每次打出的有效攻击伤害乘2。无其他修正时，10×1和5×2都多10伤害。比较可实现的总伤害和打出频率，段数本身不额外提高倍率。虚弱等效果不翻倍。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "CORRUPTED",
+      "name": "腐化",
+      "en": "Corrupted",
+      "description": "造成的伤害增加50%，但会失去2生命。",
+      "note": "每段有效攻击伤害乘1.5，每次打出失去2生命，失血不按段数累加。无其他修正时，6×3变为9×3，多9伤害，失去2生命。比较多次打出的累计失血，逐段取整可能影响结果。与技能零费并消耗的同名能力不同。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "ADROIT",
+      "name": "伶俐",
+      "en": "Adroit",
+      "description": "获得N点格挡。",
+      "note": "额外获得格挡，按打出评估，不按攻击段数累加。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "CLONE",
+      "name": "克隆",
+      "en": "Clone",
+      "description": "这张牌能在休息处被复制。",
+      "note": "复制需要休息处机会，比较放弃回复或升级的代价。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "GLAM",
+      "name": "华彩",
+      "en": "Glam",
+      "description": "这张牌每场战斗能够重放一次。",
+      "note": "每战只有一次重放机会，按首次重放的实际效果估值。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "GOOPY",
+      "name": "黏糊",
+      "en": "Goopy",
+      "description": "这张牌获得消耗。当被打出时，这张牌的格挡值永久增加1点。",
+      "note": "成长跨战斗保留，但消耗限制同一战内的重复使用。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "IMBUED",
+      "name": "注能",
+      "en": "Imbued",
+      "description": "这张牌在每场战斗开始时自动打出。",
+      "note": "按开战时的目标和资源判断收益，依赖先铺垫的牌可能过早触发。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "INKY",
+      "name": "墨影",
+      "en": "Inky",
+      "description": "这张牌造成N层虚弱。",
+      "note": "评估虚弱覆盖敌人攻击回合的数量，避免把层数乘以伤害段数。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "MOMENTUM",
+      "name": "动量",
+      "en": "Momentum",
+      "description": "在本场战斗中，每次打出就增加这张牌的攻击伤害N点。",
+      "note": "按本场打出次数成长，不按命中次数成长。越早打出，后续多段攻击越有机会利用增量。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "NIMBLE",
+      "name": "灵巧",
+      "en": "Nimble",
+      "description": "这张牌获得的格挡值增加N点。",
+      "note": "提高牌的格挡值，比较实际获得格挡的次数。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "PERFECT_FIT",
+      "name": "完美契合",
+      "en": "Perfect Fit",
+      "description": "每当这张牌要被洗入抽牌堆时，将其放在抽牌堆顶。",
+      "note": "改变洗入时的位置，不会立即抽牌。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "ROYALLY_APPROVED",
+      "name": "王室认证",
+      "en": "Royally Approved",
+      "description": "这张牌拥有固有和保留。",
+      "note": "开局入手且可跨回合保留，注意占用起手位置。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "SHARP",
+      "name": "锋利",
+      "en": "Sharp",
+      "description": "这张牌上的伤害值增加N点。",
+      "note": "与活力的首次打出限制不同，重复打出仍可受益。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "SLITHER",
+      "name": "蛇行",
+      "en": "Slither",
+      "description": "当你抽到这张牌时，使其耗能在0到3之间随机变化。",
+      "note": "抽到时重新随机耗能，低费牌可能变贵，不能保证当回合打出。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "SLUMBERING_ESSENCE",
+      "name": "沉眠精华",
+      "en": "Slumbering Essence",
+      "description": "回合结束时，如果这张牌在你的手牌中，则将其耗能降低1点，直到其被打出。",
+      "note": "必须在回合结束时仍在手中，可与保留配合。打出后折扣结束。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "SOULS_POWER",
+      "name": "灵魂之力",
+      "en": "Soul's Power",
+      "description": "这张牌失去消耗。",
+      "note": "去掉消耗后有机会再次抽到，同时减少消耗协同。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "SOWN",
+      "name": "播种",
+      "en": "Sown",
+      "description": "你在每场战斗中第一次打出这张牌时，获得N。",
+      "note": "每战仅首次打出返还能量，仍需先满足打出条件。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "SPIRAL",
+      "name": "涡旋",
+      "en": "Spiral",
+      "description": "这张牌获得重放1。",
+      "note": "重放整张牌一次。多段攻击和整牌重放要分开计算，注意重复触发的代价。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "STEADY",
+      "name": "稳定",
+      "en": "Steady",
+      "description": "这张牌获得保留。",
+      "note": "回合结束可留在手中，便于等到合适时机，不保证起手抽到。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "SWIFT",
+      "name": "迅速",
+      "en": "Swift",
+      "description": "你第一次打出这张牌时，抽N张牌。",
+      "note": "首次打出抽牌，按一次抽牌收益计算，不能按段数相乘。"
+    },
+    {
+      "kind": "enchantment",
+      "id": "TEZCATARAS_EMBER",
+      "name": "特兹卡塔拉的余烬",
+      "en": "Tezcatara's Ember",
+      "description": "耗能为0，造成N点额外伤害，且获得永恒。",
+      "note": "同时考虑零费、额外伤害和永恒带来的无法删牌限制。"
+    }
+  ]
+}

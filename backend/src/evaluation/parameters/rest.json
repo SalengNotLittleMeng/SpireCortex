@@ -1,0 +1,13 @@
+{
+  "relics": {
+    "pillowHeal": 15,
+    "cookMaxHp": 5,
+    "cookCards": 2,
+    "liftLimit": 3,
+    "humidifierMaxHp": 5
+  },
+  "highRisk": 0.15,
+  "criticalRisk": 0.3,
+  "safeRisk": 0.05,
+  "minimumRiskReduction": 0.03
+}

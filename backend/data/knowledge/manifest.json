@@ -1,0 +1,15 @@
+{
+  "source": "https://spire-codex.com/api/",
+  "language": "zhs",
+  "localItems": 20,
+  "gameVersion": null,
+  "imported": "2026-12-26T18:59:56.463Z",
+  "counts": {
+    "cards": 232,
+    "upgrades": 195,
+    "silent": 91,
+    "relics": 315,
+    "potions": 67,
+    "terms": 300
+  }
+}

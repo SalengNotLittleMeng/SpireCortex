@@ -1,0 +1,11 @@
+{
+  "game": "v0.113.1",
+  "character": "SILENT",
+  "ascension": 10,
+  "policy": 58071,
+  "checkpoint": "69f340a96fdd69cb1b537f80cb00fcb5730ca19c29d90ed2ebb54fa0e5901f22",
+  "target": "first_decision_hp_minus_reward_hp_or_zero_on_death",
+  "dataset": "48752f0aa0ef709edcbe0a4bb5d73d4920aa09fd8bb94f6c3572fd73b78779c9",
+  "status": "candidate_only",
+  "best_iteration": 111
+}

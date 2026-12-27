@@ -1,0 +1,52 @@
+[
+  {
+    "name": "小刀",
+    "requires": ["ACCURACY", "PHANTOM_BLADES", "KNIFE_TRAP", "HELICAL_DART"],
+    "sources": [
+      "SHIV",
+      "LEADING_STRIKE",
+      "BLADE_DANCE",
+      "BLADE_SYMPHONY",
+      "FAN_OF_KNIVES",
+      "CLOAK_AND_DAGGER",
+      "INFINITE_BLADES",
+      "UP_MY_SLEEVE",
+      "STORM_OF_STEEL",
+      "HIDDEN_DAGGERS",
+      "NINJA_SCROLL"
+    ],
+    "temporary": ["CUNNING_POTION"]
+  },
+  {
+    "name": "中毒",
+    "requires": ["ACCELERANT", "BUBBLE_BUBBLE", "MIRAGE", "SNECKO_SKULL"],
+    "sources": [
+      "POISONED_STAB",
+      "BOUNCING_FLASK",
+      "OUTBREAK",
+      "NOXIOUS_FUMES",
+      "ENVENOM",
+      "CORROSIVE_WAVE",
+      "DEADLY_POISON",
+      "SNAKEBITE",
+      "HAZE",
+      "TWISTED_FUNNEL"
+    ],
+    "temporary": ["POISON_POTION"]
+  },
+  {
+    "name": "虚弱",
+    "requires": ["TRACKING"],
+    "sources": [
+      "NEUTRALIZE",
+      "SUPPRESS",
+      "LEG_SWEEP",
+      "SUCKER_PUNCH",
+      "MALAISE",
+      "HAZE",
+      "SHOCKWAVE",
+      "TORMENTOUS_COLLAR"
+    ],
+    "temporary": ["WEAK_POTION", "POTION_OF_BINDING"]
+  }
+]

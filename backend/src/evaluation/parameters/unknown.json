@@ -1,0 +1,1276 @@
+{
+  "gameVersion": "v0.113.1",
+  "runs": 777,
+  "acts": [
+    {
+      "rooms": {
+        "monster": 427,
+        "event": 1642,
+        "treasure": 100,
+        "shop": 122
+      },
+      "events": {
+        "ABYSSAL_BATHS:ABSTAIN": {
+          "n": 27,
+          "hp": 9.778
+        },
+        "ABYSSAL_BATHS:IMMERSE>LINGER>EXIT_BATHS": {
+          "n": 8,
+          "hp": -3,
+          "max": 4
+        },
+        "ABYSSAL_BATHS:IMMERSE>LINGER>LINGER>EXIT_BATHS": {
+          "n": 4,
+          "hp": -6,
+          "max": 6
+        },
+        "ABYSSAL_BATHS:IMMERSE>LINGER>LINGER>LINGER>EXIT_BATHS": {
+          "n": 7,
+          "hp": -10,
+          "max": 8
+        },
+        "ABYSSAL_BATHS:IMMERSE>LINGER>LINGER>LINGER>LINGER>EXIT_BATHS": {
+          "n": 4,
+          "hp": -15,
+          "max": 10
+        },
+        "ABYSSAL_BATHS:IMMERSE>LINGER>LINGER>LINGER>LINGER>LINGER>EXIT_BATHS": {
+          "n": 5,
+          "hp": -21,
+          "max": 12
+        },
+        "ABYSSAL_BATHS:IMMERSE>LINGER>LINGER>LINGER>LINGER>LINGER>LINGER>EXIT_BATHS": {
+          "n": 3,
+          "hp": -28,
+          "max": 14
+        },
+        "ABYSSAL_BATHS:IMMERSE>LINGER>LINGER>LINGER>LINGER>LINGER>LINGER>LINGER>LINGER>EXIT_BATHS": {
+          "n": 2,
+          "hp": -45,
+          "max": 18
+        },
+        "ABYSSAL_BATHS:IMMERSE>LINGER>LINGER>LINGER>LINGER>LINGER>LINGER>LINGER>LINGER>LINGER>EXIT_BATHS": {
+          "n": 1,
+          "hp": -55,
+          "max": 20
+        },
+        "AROMA_OF_CHAOS:LET_GO": {
+          "n": 38,
+          "transform": 1.026,
+          "hp": 0.658
+        },
+        "AROMA_OF_CHAOS:MAINTAIN_CONTROL": {
+          "n": 17,
+          "upgrade": 1
+        },
+        "BRAIN_LEECH:RIP": {
+          "n": 20,
+          "hp": -5,
+          "card": 0.95
+        },
+        "BRAIN_LEECH:SHARE_KNOWLEDGE": {
+          "n": 60,
+          "card": 1,
+          "transform": 0.05,
+          "gold": 0.25
+        },
+        "BYRDONIS_NEST:EAT": {
+          "n": 28,
+          "hp": 7,
+          "max": 7,
+          "transform": 0.036
+        },
+        "BYRDONIS_NEST:TAKE": {
+          "n": 20,
+          "card": 1,
+          "gold": 0.75
+        },
+        "DENSE_VEGETATION:REST>FIGHT#combat": {
+          "n": 7,
+          "hp": 14.429,
+          "gold": 13.429,
+          "card": 0.857,
+          "potion": 0.286,
+          "transform": 0.143
+        },
+        "DENSE_VEGETATION:TRUDGE_ON": {
+          "n": 27,
+          "hp": -7.815,
+          "gold": 77.37
+        },
+        "DOORS_OF_LIGHT_AND_DARK:DARK": {
+          "n": 16,
+          "remove": 1
+        },
+        "DOORS_OF_LIGHT_AND_DARK:LIGHT": {
+          "n": 33,
+          "upgrade": 1.03
+        },
+        "DROWNING_BEACON:BOTTLE": {
+          "n": 24,
+          "potion": 0.875,
+          "hp": 0.208
+        },
+        "DROWNING_BEACON:CLIMB": {
+          "n": 25,
+          "hp": -4.96,
+          "max": -13,
+          "relic": 1
+        },
+        "ENDLESS_CONVEYOR:CAVIAR>CLAM_ROLL>GOLDEN_FYSH>SPICY_SNAPPY>SEAPUNK_SALAD>CAVIAR>SPICY_SNAPPY>LEAVE": {
+          "n": 1,
+          "hp": 18,
+          "max": 8,
+          "gold": -165,
+          "upgrade": 2,
+          "card": 1
+        },
+        "ENDLESS_CONVEYOR:CAVIAR>JELLY_LIVER>CLAM_ROLL>LEAVE": {
+          "n": 1,
+          "hp": 14,
+          "max": 4,
+          "gold": -120,
+          "transform": 1
+        },
+        "ENDLESS_CONVEYOR:CAVIAR>SUSPICIOUS_CONDIMENT>FRIED_EEL>SPICY_SNAPPY>SEAPUNK_SALAD>CAVIAR>LEAVE": {
+          "n": 1,
+          "hp": 8,
+          "max": 8,
+          "gold": -240,
+          "upgrade": 1,
+          "card": 2,
+          "potion": 1
+        },
+        "ENDLESS_CONVEYOR:CLAM_ROLL>GOLDEN_FYSH>JELLY_LIVER>FRIED_EEL>SEAPUNK_SALAD>SPICY_SNAPPY>CAVIAR>FRIED_EEL>LEAVE": {
+          "n": 1,
+          "hp": 8,
+          "max": 4,
+          "gold": -205,
+          "upgrade": 1,
+          "card": 3,
+          "transform": 1
+        },
+        "ENDLESS_CONVEYOR:CLAM_ROLL>JELLY_LIVER>FRIED_EEL>LEAVE": {
+          "n": 1,
+          "hp": 1,
+          "gold": -120,
+          "card": 1,
+          "transform": 1
+        },
+        "ENDLESS_CONVEYOR:FRIED_EEL>CAVIAR>LEAVE": {
+          "n": 1,
+          "hp": 4,
+          "max": 4,
+          "gold": -80,
+          "card": 1
+        },
+        "ENDLESS_CONVEYOR:JELLY_LIVER>CAVIAR>CLAM_ROLL>GOLDEN_FYSH>SEAPUNK_SALAD>CAVIAR>SUSPICIOUS_CONDIMENT>JELLY_LIVER>CAVIAR>SEAPUNK_SALAD>CLAM_ROLL>LEAVE": {
+          "n": 1,
+          "hp": 32,
+          "max": 12,
+          "gold": -325,
+          "card": 2,
+          "transform": 2,
+          "potion": 1
+        },
+        "ENDLESS_CONVEYOR:OBSERVE_CHEF": {
+          "n": 12,
+          "upgrade": 1
+        },
+        "ENDLESS_CONVEYOR:SUSPICIOUS_CONDIMENT>CAVIAR>FRIED_EEL>CAVIAR>SEAPUNK_SALAD>CLAM_ROLL>SPICY_SNAPPY>LEAVE": {
+          "n": 1,
+          "hp": 18,
+          "max": 8,
+          "gold": -280,
+          "upgrade": 1,
+          "card": 2,
+          "potion": 1
+        },
+        "ENDLESS_CONVEYOR:SUSPICIOUS_CONDIMENT>CAVIAR>SPICY_SNAPPY>CAVIAR>SEAPUNK_SALAD>CLAM_ROLL>LEAVE": {
+          "n": 1,
+          "hp": 18,
+          "max": 8,
+          "gold": -240,
+          "upgrade": 1,
+          "card": 1,
+          "potion": 1
+        },
+        "ENDLESS_CONVEYOR:SUSPICIOUS_CONDIMENT>CLAM_ROLL>SPICY_SNAPPY>CAVIAR>SEAPUNK_SALAD>CAVIAR>SUSPICIOUS_CONDIMENT>CAVIAR>FRIED_EEL>SEAPUNK_SALAD>LEAVE": {
+          "n": 1,
+          "hp": 21,
+          "max": 12,
+          "gold": -400,
+          "upgrade": 1,
+          "card": 3,
+          "potion": 2
+        },
+        "ENDLESS_CONVEYOR:SUSPICIOUS_CONDIMENT>SPICY_SNAPPY>FRIED_EEL>LEAVE": {
+          "n": 1,
+          "gold": -120,
+          "upgrade": 1,
+          "card": 1,
+          "potion": 1
+        },
+        "ENDLESS_CONVEYOR:SUSPICIOUS_CONDIMENT>SPICY_SNAPPY>JELLY_LIVER>FRIED_EEL>LEAVE": {
+          "n": 1,
+          "gold": -160,
+          "upgrade": 1,
+          "card": 1,
+          "transform": 1,
+          "potion": 1
+        },
+        "JUNGLE_MAZE_ADVENTURE:JOIN_FORCES": {
+          "n": 29,
+          "gold": 50.517
+        },
+        "JUNGLE_MAZE_ADVENTURE:SOLO_QUEST": {
+          "n": 32,
+          "hp": -18,
+          "gold": 150.844
+        },
+        "LUMINOUS_CHOIR:OFFER_TRIBUTE": {
+          "n": 7,
+          "gold": -120.571,
+          "relic": 1
+        },
+        "LUMINOUS_CHOIR:REACH_INTO_THE_FLESH": {
+          "n": 2,
+          "curse": 1,
+          "remove": 2
+        },
+        "MORPHIC_GROVE:GROUP": {
+          "n": 17,
+          "gold": -132.353,
+          "transform": 2.059
+        },
+        "MORPHIC_GROVE:LONER": {
+          "n": 20,
+          "hp": 5,
+          "max": 5
+        },
+        "PATH_OF_ASCENSION_EVENT:CHOOSE_ENEMY_PATH>RUN_AWAY_ENEMY_STAGE_TWO": {
+          "n": 1,
+          "hp": 20,
+          "upgrade": 3,
+          "card": 1
+        },
+        "PUNCH_OFF:I_CAN_TAKE_THEM>FIGHT#combat": {
+          "n": 9,
+          "hp": -12.333,
+          "gold": 17.667,
+          "relic": 1,
+          "upgrade": 0.333,
+          "card": 0.778,
+          "transform": 0.111,
+          "max": 0.111,
+          "potion": 0.333
+        },
+        "PUNCH_OFF:NAB": {
+          "n": 10,
+          "relic": 1,
+          "curse": 1,
+          "upgrade": 0.2
+        },
+        "ROOM_FULL_OF_CHEESE:GORGE": {
+          "n": 56,
+          "card": 2,
+          "gold": 1.071,
+          "transform": 0.036
+        },
+        "ROOM_FULL_OF_CHEESE:SEARCH": {
+          "n": 35,
+          "hp": -14,
+          "relic": 1
+        },
+        "SAPPHIRE_SEED:EAT": {
+          "n": 24,
+          "hp": 6.5,
+          "upgrade": 1
+        },
+        "SAPPHIRE_SEED:PLANT": {
+          "n": 21,
+          "upgrade": 1
+        },
+        "SELF_HELP_BOOK:READ_ENTIRE_BOOK": {
+          "n": 15,
+          "upgrade": 1
+        },
+        "SELF_HELP_BOOK:READ_PASSAGE": {
+          "n": 30,
+          "upgrade": 1,
+          "transform": 0.067
+        },
+        "SELF_HELP_BOOK:READ_THE_BACK": {
+          "n": 56,
+          "upgrade": 1,
+          "gold": 0.214,
+          "hp": 0.089
+        },
+        "SLIPPERY_BRIDGE:HOLD_ON_0>HOLD_ON_1>HOLD_ON_2>OVERCOME": {
+          "n": 2,
+          "hp": -12,
+          "remove": 1
+        },
+        "SLIPPERY_BRIDGE:HOLD_ON_0>HOLD_ON_1>OVERCOME": {
+          "n": 6,
+          "hp": -6.167,
+          "remove": 1
+        },
+        "SLIPPERY_BRIDGE:HOLD_ON_0>OVERCOME": {
+          "n": 12,
+          "hp": -2.583,
+          "remove": 1,
+          "transform": 0.167
+        },
+        "SLIPPERY_BRIDGE:OVERCOME": {
+          "n": 7,
+          "remove": 1
+        },
+        "SPIRALING_WHIRLPOOL:DRINK": {
+          "n": 11,
+          "hp": 22.636
+        },
+        "SPIRALING_WHIRLPOOL:OBSERVE": {
+          "n": 44,
+          "upgrade": 1
+        },
+        "SUNKEN_STATUE:DIVE_INTO_WATER": {
+          "n": 52,
+          "hp": -6.904,
+          "gold": 110.481
+        },
+        "SUNKEN_STATUE:GRAB_SWORD": {
+          "n": 47,
+          "relic": 1,
+          "transform": 0.021
+        },
+        "SUNKEN_TREASURY:FIRST_CHEST": {
+          "n": 26,
+          "gold": 58.885,
+          "hp": 0.192
+        },
+        "SUNKEN_TREASURY:SECOND_CHEST": {
+          "n": 30,
+          "gold": 335.3,
+          "curse": 1,
+          "hp": 0.5
+        },
+        "TABLET_OF_TRUTH:DECIPHER_1>DECIPHER>DECIPHER>DECIPHER>DECIPHER": {
+          "n": 2,
+          "hp": -42.5,
+          "max": -69,
+          "upgrade": 13
+        },
+        "TABLET_OF_TRUTH:DECIPHER_1>DECIPHER>DECIPHER>GIVE_UP": {
+          "n": 3,
+          "hp": -14.333,
+          "max": -21,
+          "upgrade": 3
+        },
+        "TABLET_OF_TRUTH:DECIPHER_1>DECIPHER>GIVE_UP": {
+          "n": 10,
+          "hp": -3.6,
+          "max": -9,
+          "upgrade": 2
+        },
+        "TABLET_OF_TRUTH:DECIPHER_1>GIVE_UP": {
+          "n": 16,
+          "hp": -1.125,
+          "max": -3,
+          "upgrade": 1
+        },
+        "TABLET_OF_TRUTH:SMASH": {
+          "n": 15,
+          "hp": 16.267
+        },
+        "TEA_MASTER:BONE_TEA": {
+          "n": 10,
+          "gold": -50,
+          "relic": 1,
+          "transform": 0.1
+        },
+        "TEA_MASTER:EMBER_TEA": {
+          "n": 5,
+          "gold": -150,
+          "relic": 1
+        },
+        "TEA_MASTER:TEA_OF_DISCOURTESY": {
+          "n": 9,
+          "relic": 1,
+          "hp": 1.111,
+          "transform": 0.111
+        },
+        "THE_FUTURE_OF_POTIONS:POTION": {
+          "n": 26,
+          "card": 1,
+          "potion": -1,
+          "hp": 0.385
+        },
+        "THE_LEGENDS_WERE_TRUE:NAB_THE_MAP": {
+          "n": 83,
+          "card": 1,
+          "transform": 0.024
+        },
+        "THE_LEGENDS_WERE_TRUE:SLOWLY_FIND_AN_EXIT": {
+          "n": 9,
+          "hp": -8,
+          "potion": 0.889
+        },
+        "THIS_OR_THAT:ORNATE": {
+          "n": 70,
+          "relic": 1,
+          "curse": 1,
+          "upgrade": 0.057,
+          "hp": 0.571,
+          "max": 0.429,
+          "gold": 0.429,
+          "transform": 0.029
+        },
+        "THIS_OR_THAT:PLAIN": {
+          "n": 22,
+          "hp": -6,
+          "gold": 57.727
+        },
+        "TRASH_HEAP:DIVE_IN": {
+          "n": 16,
+          "hp": -8,
+          "relic": 1
+        },
+        "TRASH_HEAP:GRAB": {
+          "n": 19,
+          "gold": 100,
+          "card": 1
+        },
+        "UNREST_SITE:KILL": {
+          "n": 13,
+          "max": -6.923,
+          "relic": 1,
+          "hp": 1.077
+        },
+        "UNREST_SITE:REST": {
+          "n": 6,
+          "hp": 36.333,
+          "curse": 1
+        },
+        "WATERFALL_OF_OBVIOUS_SECRETS:ENTER>BE_NICE": {
+          "n": 18,
+          "card": 1
+        },
+        "WATERFALL_OF_OBVIOUS_SECRETS:ENTER>BEAT_UP": {
+          "n": 16,
+          "relic": 1,
+          "curse": 2,
+          "gold": 1.875
+        },
+        "WATERFALL_OF_OBVIOUS_SECRETS:ENTER>NEGOTIATE": {
+          "n": 19,
+          "gold": -70,
+          "card": 1,
+          "transform": 0.105,
+          "hp": 0.263
+        },
+        "WATERLOGGED_SCRIPTORIUM:BLOODY_INK": {
+          "n": 26,
+          "hp": 6,
+          "max": 6
+        },
+        "WATERLOGGED_SCRIPTORIUM:PRICKLY_SPONGE": {
+          "n": 7,
+          "gold": -120,
+          "upgrade": 2,
+          "transform": 0.143
+        },
+        "WATERLOGGED_SCRIPTORIUM:TENTACLE_QUILL": {
+          "n": 8,
+          "gold": -55,
+          "upgrade": 1
+        },
+        "WELLSPRING:BATHE": {
+          "n": 31,
+          "curse": 1,
+          "remove": 1
+        },
+        "WELLSPRING:BOTTLE": {
+          "n": 19,
+          "potion": 0.842
+        },
+        "WHISPERING_HOLLOW:GOLD": {
+          "n": 8,
+          "gold": -33.5,
+          "potion": 1.875
+        },
+        "WHISPERING_HOLLOW:HUG": {
+          "n": 38,
+          "hp": -9,
+          "transform": 1.026
+        },
+        "WOOD_CARVINGS:BIRD": {
+          "n": 28,
+          "transform": 1
+        },
+        "WOOD_CARVINGS:SNAKE": {
+          "n": 11,
+          "upgrade": 1,
+          "transform": 0.182
+        },
+        "WOOD_CARVINGS:TORUS": {
+          "n": 19,
+          "transform": 1.105
+        },
+        "WUPPY_IN_TROUBLE:BE_CAUTIOUS": {
+          "n": 19,
+          "hp": -2.105,
+          "relic": 1
+        },
+        "WUPPY_IN_TROUBLE:HELP_IMMEDIATELY": {
+          "n": 34,
+          "relic": 1,
+          "curse": 1
+        },
+        "WUPPY_IN_TROUBLE:IGNORE": {
+          "n": 4,
+          "potion": 0.75
+        },
+        "WUWANCIENTS-RHYTHM_POEM_EVENT:LISTEN": {
+          "n": 1,
+          "card": 1
+        },
+        "WUWANCIENTS-ROCCIA:MAGIC": {
+          "n": 1,
+          "card": 2
+        }
+      }
+    },
+    {
+      "rooms": {
+        "monster": 229,
+        "event": 1013,
+        "treasure": 59,
+        "shop": 56
+      },
+      "events": {
+        "AMALGAMATOR:COMBINE_DEFENDS": {
+          "n": 13,
+          "card": 1,
+          "remove": 2,
+          "hp": 1.538
+        },
+        "AMALGAMATOR:COMBINE_STRIKES": {
+          "n": 32,
+          "card": 1,
+          "remove": 2,
+          "gold": 0.938,
+          "hp": 0.625
+        },
+        "BRAIN_LEECH:RIP": {
+          "n": 17,
+          "hp": -4.941,
+          "card": 0.882
+        },
+        "BRAIN_LEECH:SHARE_KNOWLEDGE": {
+          "n": 16,
+          "hp": 0.313,
+          "card": 1
+        },
+        "BUGSLAYER:EXTERMINATION": {
+          "n": 16,
+          "card": 1,
+          "hp": 0.313
+        },
+        "BUGSLAYER:SQUASH": {
+          "n": 37,
+          "card": 1,
+          "hp": 0.27,
+          "gold": 0.811
+        },
+        "COLORFUL_PHILOSOPHERS:DEFECT": {
+          "n": 5,
+          "gold": 6,
+          "card": 1.4
+        },
+        "COLORFUL_PHILOSOPHERS:FOOL": {
+          "n": 1
+        },
+        "COLORFUL_PHILOSOPHERS:IRONCLAD": {
+          "n": 17,
+          "card": 2.235,
+          "hp": 1.235,
+          "relic": 0.118,
+          "gold": 0.882
+        },
+        "COLORFUL_PHILOSOPHERS:NECROBINDER": {
+          "n": 1,
+          "card": 1
+        },
+        "COLORFUL_PHILOSOPHERS:REGENT": {
+          "n": 3,
+          "card": 1.333
+        },
+        "COLORFUL_PHILOSOPHERS:SILENT": {
+          "n": 17,
+          "card": 2,
+          "hp": 1.529,
+          "relic": 0.059
+        },
+        "COLOSSAL_FLOWER:EXTRACT_CURRENT_PRIZE_1": {
+          "n": 19,
+          "gold": 35,
+          "hp": 0.526
+        },
+        "COLOSSAL_FLOWER:REACH_DEEPER_1>REACH_DEEPER_2>EXTRACT_INSTEAD": {
+          "n": 10,
+          "hp": -9.5,
+          "gold": 138.3
+        },
+        "COLOSSAL_FLOWER:REACH_DEEPER_1>REACH_DEEPER_2>POLLINOUS_CORE": {
+          "n": 11,
+          "hp": -18,
+          "relic": 1
+        },
+        "CRYSTAL_SPHERE:PAYMENT_PLAN": {
+          "n": 18,
+          "gold": 58.389,
+          "relic": 0.722,
+          "curse": 1.056,
+          "card": 1.167,
+          "potion": 0.222,
+          "hp": 0.611,
+          "max": 0.611
+        },
+        "CRYSTAL_SPHERE:UNCOVER_FUTURE": {
+          "n": 15,
+          "gold": -66.467,
+          "card": 0.6,
+          "curse": 0.133,
+          "potion": 0.267
+        },
+        "DOLL_ROOM:EXAMINE>BING_BONG": {
+          "n": 2,
+          "hp": -15,
+          "relic": 1
+        },
+        "DOLL_ROOM:EXAMINE>DAUGHTER_OF_THE_WIND": {
+          "n": 1,
+          "hp": -15,
+          "relic": 1
+        },
+        "DOLL_ROOM:EXAMINE>MR_STRUGGLES": {
+          "n": 3,
+          "hp": -15,
+          "relic": 1
+        },
+        "DOLL_ROOM:RANDOM": {
+          "n": 14,
+          "relic": 1
+        },
+        "DOLL_ROOM:TAKE_SOME_TIME>BING_BONG": {
+          "n": 1,
+          "hp": -5,
+          "relic": 1
+        },
+        "DOLL_ROOM:TAKE_SOME_TIME>DAUGHTER_OF_THE_WIND": {
+          "n": 10,
+          "hp": -4.5,
+          "relic": 1
+        },
+        "DOLL_ROOM:TAKE_SOME_TIME>MR_STRUGGLES": {
+          "n": 10,
+          "hp": -4.5,
+          "relic": 1
+        },
+        "FIELD_OF_MAN_SIZED_HOLES:ENTER_YOUR_HOLE": {
+          "n": 40,
+          "upgrade": 1,
+          "hp": 0.125
+        },
+        "FIELD_OF_MAN_SIZED_HOLES:RESIST": {
+          "n": 8,
+          "curse": 1,
+          "remove": 2
+        },
+        "INFESTED_AUTOMATON:STUDY": {
+          "n": 31,
+          "card": 1,
+          "hp": 0.645
+        },
+        "INFESTED_AUTOMATON:TOUCH_CORE": {
+          "n": 15,
+          "card": 1,
+          "hp": 0.333
+        },
+        "LOST_WISP:CLAIM": {
+          "n": 12,
+          "relic": 1,
+          "curse": 1,
+          "hp": 0.833
+        },
+        "LOST_WISP:SEARCH": {
+          "n": 35,
+          "gold": 60.857
+        },
+        "MUSEUM_OF_TORTURE:CONTINUE>CONTINUE>BREAK_OUT": {
+          "n": 4,
+          "hp": -0.25,
+          "max": -10
+        },
+        "MUSEUM_OF_TORTURE:CONTINUE>CONTINUE>TAKE": {
+          "n": 40,
+          "relic": 1,
+          "curse": 1,
+          "gold": 0.75,
+          "hp": 0.75
+        },
+        "POTION_COURIER:GRAB_POTIONS": {
+          "n": 20,
+          "potion": 1.15,
+          "transform": 0.05,
+          "hp": 0.25
+        },
+        "POTION_COURIER:RANSACK": {
+          "n": 13,
+          "potion": 0.462,
+          "hp": 0.385
+        },
+        "RANWID_THE_ELDER:GOLD": {
+          "n": 6,
+          "gold": -100,
+          "relic": 1
+        },
+        "RANWID_THE_ELDER:POTION": {
+          "n": 7,
+          "relic": 1,
+          "potion": -1
+        },
+        "RANWID_THE_ELDER:RELIC": {
+          "n": 9,
+          "relic": 1,
+          "upgrade": 0.222,
+          "hp": 0.778,
+          "max": 0.778,
+          "transform": 0.111
+        },
+        "RELIC_TRADER:BOTTOM": {
+          "n": 9,
+          "hp": 0.556
+        },
+        "RELIC_TRADER:MIDDLE": {
+          "n": 5,
+          "gold": 60
+        },
+        "RELIC_TRADER:TOP": {
+          "n": 6,
+          "upgrade": 0.333
+        },
+        "ROOM_FULL_OF_CHEESE:GORGE": {
+          "n": 24,
+          "card": 2,
+          "gold": 2.5,
+          "hp": 1.292
+        },
+        "ROOM_FULL_OF_CHEESE:SEARCH": {
+          "n": 13,
+          "hp": -13.615,
+          "relic": 1
+        },
+        "SELF_HELP_BOOK:READ_ENTIRE_BOOK": {
+          "n": 12,
+          "upgrade": 1
+        },
+        "SELF_HELP_BOOK:READ_PASSAGE": {
+          "n": 11,
+          "upgrade": 1,
+          "hp": 0.455
+        },
+        "SELF_HELP_BOOK:READ_THE_BACK": {
+          "n": 20,
+          "upgrade": 1,
+          "hp": 0.25
+        },
+        "SLIPPERY_BRIDGE:HOLD_ON_0>HOLD_ON_1>HOLD_ON_2>HOLD_ON_3>HOLD_ON_4>HOLD_ON_5>HOLD_ON_6>HOLD_ON_LOOP>OVERCOME": {
+          "n": 1,
+          "hp": -52,
+          "remove": 1
+        },
+        "SLIPPERY_BRIDGE:HOLD_ON_0>HOLD_ON_1>HOLD_ON_2>HOLD_ON_3>OVERCOME": {
+          "n": 2,
+          "hp": -18,
+          "remove": 1
+        },
+        "SLIPPERY_BRIDGE:HOLD_ON_0>HOLD_ON_1>HOLD_ON_2>OVERCOME": {
+          "n": 4,
+          "hp": -12,
+          "remove": 1
+        },
+        "SLIPPERY_BRIDGE:HOLD_ON_0>HOLD_ON_1>OVERCOME": {
+          "n": 14,
+          "hp": -6.357,
+          "remove": 1
+        },
+        "SLIPPERY_BRIDGE:HOLD_ON_0>OVERCOME": {
+          "n": 27,
+          "hp": -3,
+          "remove": 1
+        },
+        "SLIPPERY_BRIDGE:OVERCOME": {
+          "n": 12,
+          "remove": 1
+        },
+        "SPIRIT_GRAFTER:LET_IT_IN": {
+          "n": 14,
+          "hp": 20.929,
+          "card": 1,
+          "gold": 1.071
+        },
+        "SPIRIT_GRAFTER:REJECTION": {
+          "n": 29,
+          "hp": -9.483,
+          "upgrade": 1
+        },
+        "STONE_OF_ALL_TIME:LIFT": {
+          "n": 22,
+          "hp": 10,
+          "max": 10,
+          "potion": -1
+        },
+        "STONE_OF_ALL_TIME:PUSH": {
+          "n": 19,
+          "hp": -6,
+          "upgrade": 1
+        },
+        "SYMBIOTE:APPROACH": {
+          "n": 21,
+          "upgrade": 1
+        },
+        "SYMBIOTE:KILL_WITH_FIRE": {
+          "n": 33,
+          "transform": 1,
+          "hp": 0.909,
+          "gold": 0.455
+        },
+        "TEA_MASTER:BONE_TEA": {
+          "n": 9,
+          "gold": -50,
+          "relic": 1,
+          "hp": 0.556
+        },
+        "TEA_MASTER:EMBER_TEA": {
+          "n": 4,
+          "gold": -150,
+          "relic": 1
+        },
+        "TEA_MASTER:TEA_OF_DISCOURTESY": {
+          "n": 5,
+          "relic": 1
+        },
+        "THE_FUTURE_OF_POTIONS:POTION": {
+          "n": 24,
+          "potion": -1,
+          "card": 0.917,
+          "hp": 0.208
+        },
+        "THE_LANTERN_KEY:KEEP_THE_KEY>FIGHT#combat": {
+          "n": 15,
+          "hp": -19.2,
+          "gold": 13.267,
+          "relic": 0.067,
+          "card": 1.467,
+          "potion": -0.2,
+          "max": 0.067
+        },
+        "THE_LANTERN_KEY:RETURN_THE_KEY": {
+          "n": 26,
+          "gold": 100.962,
+          "hp": 0.231,
+          "max": 0.038
+        },
+        "THIS_OR_THAT:ORNATE": {
+          "n": 26,
+          "relic": 1,
+          "upgrade": 0.154,
+          "curse": 1,
+          "gold": 0.577,
+          "hp": 1.731,
+          "max": 0.385
+        },
+        "THIS_OR_THAT:PLAIN": {
+          "n": 8,
+          "hp": -5.875,
+          "gold": 55.25
+        },
+        "WELCOME_TO_WONGOS:BARGAIN_BIN": {
+          "n": 23,
+          "gold": -100,
+          "relic": 1,
+          "hp": 0.957,
+          "upgrade": 0.174,
+          "max": 0.304
+        },
+        "WELCOME_TO_WONGOS:FEATURED_ITEM": {
+          "n": 1,
+          "gold": -200,
+          "relic": 1
+        },
+        "WELCOME_TO_WONGOS:LEAVE": {
+          "n": 2,
+          "upgrade": -1
+        },
+        "WELCOME_TO_WONGOS:MYSTERY_BOX": {
+          "n": 2,
+          "gold": -300,
+          "relic": 1
+        },
+        "WUWANCIENTS-BRANT:PERFORM": {
+          "n": 1,
+          "card": 1
+        },
+        "ZEN_WEAVER:ARACHNID_ACUPUNCTURE": {
+          "n": 9,
+          "gold": -250,
+          "remove": 2
+        },
+        "ZEN_WEAVER:BREATHING_TECHNIQUES": {
+          "n": 11,
+          "gold": -23.636,
+          "card": 1,
+          "hp": 0.182
+        },
+        "ZEN_WEAVER:EMOTIONAL_AWARENESS": {
+          "n": 20,
+          "gold": -125,
+          "remove": 1
+        }
+      }
+    },
+    {
+      "rooms": {
+        "monster": 116,
+        "event": 607,
+        "treasure": 38,
+        "shop": 41
+      },
+      "events": {
+        "BATTLEWORN_DUMMY:SETTING_1#combat": {
+          "n": 6,
+          "potion": 0.667
+        },
+        "BATTLEWORN_DUMMY:SETTING_2#combat": {
+          "n": 25,
+          "upgrade": 1.52,
+          "gold": 0.64,
+          "hp": -0.16,
+          "max": 0.08,
+          "potion": -0.12
+        },
+        "BATTLEWORN_DUMMY:SETTING_3#combat": {
+          "n": 10,
+          "hp": -0.7,
+          "relic": 0.7,
+          "potion": -0.2,
+          "gold": -1
+        },
+        "CRYSTAL_SPHERE:PAYMENT_PLAN": {
+          "n": 16,
+          "gold": 46.375,
+          "relic": 0.938,
+          "card": 1.125,
+          "curse": 1.125,
+          "potion": 0.313,
+          "hp": 4.5,
+          "max": 0.125,
+          "upgrade": 0.125
+        },
+        "CRYSTAL_SPHERE:UNCOVER_FUTURE": {
+          "n": 14,
+          "gold": -54.071,
+          "card": 0.429,
+          "potion": 0.143,
+          "hp": 0.714
+        },
+        "GRAVE_OF_THE_FORGOTTEN:ACCEPT": {
+          "n": 14,
+          "relic": 1,
+          "hp": 0.357
+        },
+        "GRAVE_OF_THE_FORGOTTEN:CONFRONT": {
+          "n": 16,
+          "upgrade": 1,
+          "curse": 1,
+          "hp": 0.313
+        },
+        "HUNGRY_FOR_MUSHROOMS:BIG_MUSHROOM": {
+          "n": 5,
+          "hp": 20,
+          "max": 20,
+          "relic": 1
+        },
+        "HUNGRY_FOR_MUSHROOMS:FRAGRANT_MUSHROOM": {
+          "n": 27,
+          "hp": -14.63,
+          "relic": 1,
+          "upgrade": 2
+        },
+        "POTION_COURIER:GRAB_POTIONS": {
+          "n": 13,
+          "potion": 1.462
+        },
+        "POTION_COURIER:RANSACK": {
+          "n": 28,
+          "potion": 0.464,
+          "hp": 0.036
+        },
+        "RANWID_THE_ELDER:GOLD": {
+          "n": 8,
+          "gold": -100,
+          "relic": 1,
+          "upgrade": 0.25
+        },
+        "RANWID_THE_ELDER:POTION": {
+          "n": 9,
+          "relic": 1,
+          "potion": -1
+        },
+        "RANWID_THE_ELDER:RELIC": {
+          "n": 11,
+          "relic": 1
+        },
+        "REFLECTIONS:SHATTER": {
+          "n": 9,
+          "gold": 41.667,
+          "card": 28.222,
+          "curse": 1.556,
+          "hp": 1.333
+        },
+        "REFLECTIONS:TOUCH_A_MIRROR": {
+          "n": 34,
+          "upgrade": 2
+        },
+        "RELIC_TRADER:BOTTOM": {
+          "n": 16,
+          "hp": 0.313
+        },
+        "RELIC_TRADER:MIDDLE": {
+          "n": 17,
+          "upgrade": 0.118,
+          "hp": 0.412,
+          "max": 0.412
+        },
+        "RELIC_TRADER:TOP": {
+          "n": 12,
+          "hp": 1.167,
+          "max": 1.167
+        },
+        "ROUND_TEA_PARTY:ENJOY_TEA": {
+          "n": 1,
+          "hp": 17,
+          "relic": 1
+        },
+        "ROUND_TEA_PARTY:PICK_FIGHT": {
+          "n": 29,
+          "hp": -10.034,
+          "relic": 1,
+          "upgrade": 0.138,
+          "max": 0.483,
+          "gold": 33.621
+        },
+        "SELF_HELP_BOOK:READ_ENTIRE_BOOK": {
+          "n": 15,
+          "upgrade": 1
+        },
+        "SELF_HELP_BOOK:READ_PASSAGE": {
+          "n": 14,
+          "upgrade": 1,
+          "hp": 0.714
+        },
+        "SELF_HELP_BOOK:READ_THE_BACK": {
+          "n": 12,
+          "upgrade": 1,
+          "hp": 1.25
+        },
+        "SHRINE_OF_THE_WARLORD:TAKE_SHIELD": {
+          "n": 2,
+          "card": 1
+        },
+        "SHRINE_OF_THE_WARLORD:TAKE_WEAPON": {
+          "n": 3,
+          "card": 1
+        },
+        "SHRINE_OF_THE_WARLORD:TAKE_WINGS": {
+          "n": 15,
+          "relic": 1,
+          "curse": 1,
+          "hp": 0.333
+        },
+        "SLIPPERY_BRIDGE:HOLD_ON_0>HOLD_ON_1>HOLD_ON_2>HOLD_ON_3>HOLD_ON_4>HOLD_ON_5>HOLD_ON_6>OVERCOME": {
+          "n": 1,
+          "hp": -35,
+          "remove": 1
+        },
+        "SLIPPERY_BRIDGE:HOLD_ON_0>HOLD_ON_1>HOLD_ON_2>HOLD_ON_3>HOLD_ON_4>HOLD_ON_5>OVERCOME": {
+          "n": 1,
+          "hp": -33,
+          "remove": 1
+        },
+        "SLIPPERY_BRIDGE:HOLD_ON_0>HOLD_ON_1>HOLD_ON_2>HOLD_ON_3>HOLD_ON_4>OVERCOME": {
+          "n": 1,
+          "hp": -25,
+          "remove": 1
+        },
+        "SLIPPERY_BRIDGE:HOLD_ON_0>HOLD_ON_1>HOLD_ON_2>HOLD_ON_3>OVERCOME": {
+          "n": 2,
+          "hp": -18,
+          "remove": 1
+        },
+        "SLIPPERY_BRIDGE:HOLD_ON_0>HOLD_ON_1>HOLD_ON_2>OVERCOME": {
+          "n": 3,
+          "hp": -12,
+          "remove": 1
+        },
+        "SLIPPERY_BRIDGE:HOLD_ON_0>HOLD_ON_1>OVERCOME": {
+          "n": 6,
+          "hp": -7,
+          "remove": 1
+        },
+        "SLIPPERY_BRIDGE:HOLD_ON_0>OVERCOME": {
+          "n": 11,
+          "hp": -2.455,
+          "remove": 1
+        },
+        "SLIPPERY_BRIDGE:OVERCOME": {
+          "n": 13,
+          "remove": 1
+        },
+        "SYMBIOTE:APPROACH": {
+          "n": 26,
+          "upgrade": 1,
+          "hp": 0.192
+        },
+        "SYMBIOTE:KILL_WITH_FIRE": {
+          "n": 15,
+          "transform": 1,
+          "hp": 1.133,
+          "card": 0.067
+        },
+        "THE_FUTURE_OF_POTIONS:POTION": {
+          "n": 25,
+          "potion": -1,
+          "hp": 1.44,
+          "card": 0.84,
+          "gold": 0.6
+        },
+        "THERMAE_NONUPEIPE:PRIVATE_OASIS": {
+          "n": 2,
+          "gold": -190,
+          "relic": 1
+        },
+        "THERMAE_NONUPEIPE:THERMAL_BATHS": {
+          "n": 4,
+          "gold": -88,
+          "relic": 1
+        },
+        "THIS_OR_THAT:ORNATE": {
+          "n": 21,
+          "relic": 1,
+          "curse": 1,
+          "hp": 0.571,
+          "gold": 1.571
+        },
+        "THIS_OR_THAT:PLAIN": {
+          "n": 7,
+          "hp": -4.571,
+          "gold": 55.143
+        },
+        "TINKER_TIME:CHOOSE_CARD_TYPE>ATTACK>CHOKING": {
+          "n": 1,
+          "card": 1
+        },
+        "TINKER_TIME:CHOOSE_CARD_TYPE>ATTACK>SAPPING": {
+          "n": 4,
+          "card": 1,
+          "hp": 1.25
+        },
+        "TINKER_TIME:CHOOSE_CARD_TYPE>ATTACK>VIOLENCE": {
+          "n": 3,
+          "card": 1,
+          "hp": 0.333
+        },
+        "TINKER_TIME:CHOOSE_CARD_TYPE>POWER>CURIOUS": {
+          "n": 6,
+          "card": 1.167
+        },
+        "TINKER_TIME:CHOOSE_CARD_TYPE>POWER>EXPERTISE": {
+          "n": 8,
+          "card": 1
+        },
+        "TINKER_TIME:CHOOSE_CARD_TYPE>POWER>IMPROVEMENT": {
+          "n": 3,
+          "card": 1
+        },
+        "TINKER_TIME:CHOOSE_CARD_TYPE>SKILL>CHAOS": {
+          "n": 5,
+          "hp": 1.4,
+          "card": 1,
+          "gold": 3
+        },
+        "TINKER_TIME:CHOOSE_CARD_TYPE>SKILL>ENERGIZED": {
+          "n": 9,
+          "card": 1,
+          "hp": 0.667
+        },
+        "TINKER_TIME:CHOOSE_CARD_TYPE>SKILL>WISDOM": {
+          "n": 2,
+          "card": 1
+        },
+        "TRIAL:ACCEPT>GUILTY": {
+          "n": 20,
+          "relic": 0.6,
+          "curse": 0.6,
+          "card": 0.35,
+          "hp": 3,
+          "max": 0.35
+        },
+        "TRIAL:ACCEPT>INNOCENT": {
+          "n": 16,
+          "upgrade": 0.5,
+          "curse": 1.063,
+          "transform": 1,
+          "gold": 77.813,
+          "hp": 1.938,
+          "max": 0.063
+        },
+        "TRIAL:REJECT>ACCEPT>GUILTY": {
+          "n": 2,
+          "curse": 1,
+          "card": 0.5
+        },
+        "TRIAL:REJECT>ACCEPT>INNOCENT": {
+          "n": 1,
+          "upgrade": 2,
+          "curse": 1
+        },
+        "WAR_HISTORIAN_REPY:UNLOCK_CAGE": {
+          "n": 5,
+          "relic": 1,
+          "remove": 1
+        },
+        "WAR_HISTORIAN_REPY:UNLOCK_CHEST": {
+          "n": 1,
+          "relic": 2,
+          "remove": 1,
+          "potion": 2
+        },
+        "WUWANCIENTS-STONE_GAMBLING:BET>BET_AGAIN>BET_AGAIN>BET_AGAIN>LEAVE": {
+          "n": 1,
+          "gold": -100,
+          "relic": 2,
+          "card": 1,
+          "potion": 4
+        },
+        "WUWANCIENTS-WUWU_LOGISTICS:RELICS": {
+          "n": 1,
+          "gold": -180,
+          "relic": 2
+        }
+      }
+    }
+  ]
+}

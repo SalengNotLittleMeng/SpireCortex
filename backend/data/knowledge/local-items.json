@@ -1,0 +1,202 @@
+[
+  {
+    "id": "BATH_ROBES",
+    "kind": "relic",
+    "name": "浴袍",
+    "en": "Bath Robes",
+    "description": "在下一场Boss战开始时，回复你的所有生命值。",
+    "source": "local-v0.113.1",
+    "unresolved": false,
+    "references": []
+  },
+  {
+    "id": "BATH_TOWEL",
+    "kind": "relic",
+    "name": "浴巾",
+    "en": "Bath Towel",
+    "description": "在每场战斗开始时，回复{Heal}点生命。",
+    "source": "local-v0.113.1",
+    "unresolved": true,
+    "references": []
+  },
+  {
+    "id": "BIZARRE_LAMP",
+    "kind": "relic",
+    "name": "奇怪的灯",
+    "en": "Bizarre Lamp",
+    "description": "在每场战斗开始时，将一张喜悦和一张悲伤添加到你的手牌中。",
+    "source": "local-v0.113.1",
+    "unresolved": false,
+    "references": []
+  },
+  {
+    "id": "BYRDINE",
+    "kind": "relic",
+    "name": "小异鸟",
+    "en": "Byrdine",
+    "description": "拾起时，将异鸟扑击变化为异鸟猛击。一只小异鸟会在战斗中陪伴你。",
+    "source": "local-v0.113.1",
+    "unresolved": false,
+    "references": []
+  },
+  {
+    "id": "CONDUCTORS_BATON",
+    "kind": "relic",
+    "name": "指挥棒",
+    "en": "Conductor's Baton",
+    "description": "当你获得所有旋律时，在你的下个回合开始前，受到的伤害减少25%。",
+    "source": "local-v0.113.1",
+    "unresolved": false,
+    "references": []
+  },
+  {
+    "id": "EXERCISE_MAT",
+    "kind": "relic",
+    "name": "健身垫",
+    "en": "Exercise Mat",
+    "description": "每场战斗开始时，拥有{StretchPower}点拉伸。",
+    "source": "local-v0.113.1",
+    "unresolved": true,
+    "references": []
+  },
+  {
+    "id": "FERTILIZER",
+    "kind": "relic",
+    "name": "肥料",
+    "en": "Fertilizer",
+    "description": "每当你生成悲伤时，获得{StrengthPower}点力量。",
+    "source": "local-v0.113.1",
+    "unresolved": true,
+    "references": []
+  },
+  {
+    "id": "MIGHTY_WINGS",
+    "kind": "relic",
+    "name": "强悍翅膀",
+    "en": "Mighty Wings",
+    "description": "每当你单次命中造成{DamageThreshold}或更多攻击伤害时，获得{StrengthPower}点力量。",
+    "source": "local-v0.113.1",
+    "unresolved": true,
+    "references": []
+  },
+  {
+    "id": "OBSIDIAN_VICE",
+    "kind": "relic",
+    "name": "黑曜石钳子",
+    "en": "Obsidian Vice",
+    "description": "在你的回合结束时，你的手牌中每有一张牌，就随机对一名敌人造成{Damage}点伤害。",
+    "source": "local-v0.113.1",
+    "unresolved": true,
+    "references": []
+  },
+  {
+    "id": "OCARINA",
+    "kind": "relic",
+    "name": "陶笛",
+    "en": "Ocarina",
+    "description": "在每场战斗开始时，将一张随机“哇”、“啾”或“叽”牌加入你的手牌。",
+    "source": "local-v0.113.1",
+    "unresolved": false,
+    "references": []
+  },
+  {
+    "id": "SONG_BOW",
+    "kind": "relic",
+    "name": "歌曲之弓",
+    "en": "Song Bow",
+    "description": "每场战斗开始时拥有{AimPower}点瞄准。",
+    "source": "local-v0.113.1",
+    "unresolved": true,
+    "references": []
+  },
+  {
+    "id": "STORYTELLER",
+    "kind": "relic",
+    "name": "说书人",
+    "en": "Storyteller",
+    "description": "每场战斗开始时拥有{AimPower}点瞄准。在你的回合结束时，获得{EndOfTurnAim}点瞄准。",
+    "source": "local-v0.113.1",
+    "unresolved": true,
+    "references": []
+  },
+  {
+    "id": "THUMBSCREW",
+    "kind": "relic",
+    "name": "拇指夹",
+    "en": "Thumbscrew",
+    "description": "造成多段命中的攻击牌会额外命中一次。",
+    "source": "local-v0.113.1",
+    "unresolved": false,
+    "references": []
+  },
+  {
+    "id": "TORMENTOUS_COLLAR",
+    "kind": "relic",
+    "name": "苦痛项圈",
+    "en": "Tormentous Collar",
+    "description": "精英战斗开始时，给予所有敌人{WeakPower}层虚弱。",
+    "source": "local-v0.113.1",
+    "unresolved": true,
+    "references": []
+  },
+  {
+    "id": "TWINE",
+    "kind": "relic",
+    "name": "合股线",
+    "en": "Twine",
+    "description": "每当你让一支箭矢松脱时，获得{Block}点格挡。",
+    "source": "local-v0.113.1",
+    "unresolved": true,
+    "references": []
+  },
+  {
+    "id": "WHITTLING_KNIFE",
+    "kind": "relic",
+    "name": "削木刀",
+    "en": "Whittling Knife",
+    "description": "你每次洗牌抽牌堆时，获得{AimPower}点瞄准。",
+    "source": "local-v0.113.1",
+    "unresolved": true,
+    "references": []
+  },
+  {
+    "id": "WUPPY",
+    "kind": "relic",
+    "name": "瓦皮",
+    "en": "Wuppy",
+    "description": "瓦皮拥有{CurrentHp}/{MaxHp}生命值。瓦皮在战斗中会吸收所有攻击伤害。",
+    "source": "local-v0.113.1",
+    "unresolved": true,
+    "references": []
+  },
+  {
+    "id": "BOTTLED_SONG",
+    "kind": "potion",
+    "name": "瓶装歌曲",
+    "en": "Bottled Song",
+    "description": "将随机“哇”牌、“啾”牌和“叽”牌各一张加入你的手牌。这些牌在本回合可以免费打出。",
+    "source": "local-v0.113.1",
+    "unresolved": false,
+    "references": []
+  },
+  {
+    "id": "CRYSTALLINE_EUPHORIA",
+    "kind": "potion",
+    "name": "幸福结晶",
+    "en": "Crystalline Euphoria",
+    "description": "将{Cards}张喜悦加入你的手牌。\n用悲伤填满你的手牌。",
+    "source": "local-v0.113.1",
+    "unresolved": true,
+    "references": []
+  },
+  {
+    "id": "PRECISION_POTION",
+    "kind": "potion",
+    "name": "精密药水",
+    "en": "Precision Potion",
+    "description": "获得{AimPower}点瞄准。",
+    "source": "local-v0.113.1",
+    "unresolved": true,
+    "references": []
+  }
+]

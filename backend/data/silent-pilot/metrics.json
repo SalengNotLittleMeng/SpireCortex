@@ -1,0 +1,72 @@
+{
+  "chapter_room": {
+    "n": 628,
+    "mae": 5.669625759124756,
+    "rmse": 8.415199279785156,
+    "bias": -0.29144003987312317
+  },
+  "enemy": {
+    "n": 628,
+    "mae": 5.481784820556641,
+    "rmse": 8.308270454406738,
+    "bias": -0.23681499063968658
+  },
+  "no_deck_or_relics": {
+    "n": 628,
+    "mae": 5.604733580213869,
+    "rmse": 8.299606958043357,
+    "bias": -0.20115422138967132
+  },
+  "deck": {
+    "n": 628,
+    "mae": 5.605851593234789,
+    "rmse": 8.069885773926387,
+    "bias": 0.06794921528837139
+  },
+  "by_room": {
+    "Boss": {
+      "n": 104,
+      "mae": 9.871707678986171,
+      "rmse": 12.883814714983778,
+      "bias": -1.351871146167857
+    },
+    "Monster": {
+      "n": 325,
+      "mae": 3.2604160850997577,
+      "rmse": 4.732479906896023,
+      "bias": -0.08203312146264322
+    },
+    "Elite": {
+      "n": 199,
+      "mae": 7.206944594369169,
+      "rmse": 9.065706978760529,
+      "bias": 1.0549119139593637
+    }
+  },
+  "deaths": 4,
+  "split": {
+    "test": 628,
+    "valid": 753,
+    "train": 3784
+  },
+  "unknown_features": [
+    "card:CALAMITY",
+    "card:ENTRENCH",
+    "card:KNOW_THY_PLACE",
+    "card:REANIMATE",
+    "card:SCRAWL",
+    "card:STONE_ARMOR",
+    "card:ULTIMATE_DEFEND",
+    "enchant:NEUTRALIZE:ROYALLY_APPROVED",
+    "relic:GHOST_SEED",
+    "relic:ROYAL_STAMP",
+    "relic:SCROLL_BOXES",
+    "upgrade:ACCURACY:1",
+    "upgrade:KNOW_THY_PLACE:1",
+    "upgrade:NEOWS_FURY:1",
+    "upgrade:PANACHE:1",
+    "upgrade:SECRET_WEAPON:1",
+    "upgrade:ULTIMATE_DEFEND:1"
+  ],
+  "onnx_max_error": 7.2410922911103626e-06
+}

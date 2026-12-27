@@ -1,0 +1,4740 @@
+[
+  {
+    "id": "OMNISLICE",
+    "name": "万向斩",
+    "en": "Omnislice",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "造成8点伤害。\n对所有其他敌人造成等量的伤害。",
+    "type": "攻击",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+3"
+    },
+    "upgradedDescription": "造成11点伤害。\n对所有其他敌人造成等量的伤害。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "NEUTRALIZE",
+    "name": "中和",
+    "en": "Neutralize",
+    "pool": "silent",
+    "rarity": "基础",
+    "description": "造成3点伤害。\n给予1层虚弱。",
+    "type": "攻击",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+1",
+      "weak": "+1"
+    },
+    "upgradedDescription": "造成4点伤害。\n给予2层虚弱。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:WEAK"
+    ]
+  },
+  {
+    "id": "SKEWER",
+    "name": "串刺",
+    "en": "Skewer",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "造成8点伤害X次。",
+    "type": "攻击",
+    "cost": "X",
+    "keywords": [],
+    "upgrade": {
+      "damage": "+3"
+    },
+    "upgradedDescription": "造成11点伤害X次。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "MAYHEM",
+    "name": "乱战",
+    "en": "Mayhem",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "在你的回合开始时，打出你抽牌堆顶部的牌。",
+    "type": "能力",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "cost": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:DRAW_PILE"
+    ]
+  },
+  {
+    "id": "CLASH",
+    "name": "交锋",
+    "en": "Clash",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "只有在手牌中每一张牌都是攻击牌时才能被打出。\n造成14点伤害。",
+    "type": "攻击",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+4"
+    },
+    "upgradedDescription": "只有在手牌中每一张牌都是攻击牌时才能被打出。\n造成18点伤害。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "FLASH_OF_STEEL",
+    "name": "亮剑",
+    "en": "Flash of Steel",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "造成5点伤害。\n抽1张牌。",
+    "type": "攻击",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+3"
+    },
+    "upgradedDescription": "造成8点伤害。\n抽1张牌。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "MINION_DIVE_BOMB",
+    "name": "仆从俯冲",
+    "en": "Minion Dive Bomb",
+    "pool": "token",
+    "rarity": "衍生",
+    "description": "造成13点伤害。",
+    "type": "攻击",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "damage": "+3"
+    },
+    "upgradedDescription": "造成16点伤害。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "MINION_STRIKE",
+    "name": "仆从打击",
+    "en": "Minion Strike",
+    "pool": "token",
+    "rarity": "衍生",
+    "description": "造成6点伤害。\n抽1张牌。",
+    "type": "攻击",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "damage": "+3"
+    },
+    "upgradedDescription": "造成9点伤害。\n抽1张牌。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "MINION_SACRIFICE",
+    "name": "仆从捐躯",
+    "en": "Minion Sacrifice",
+    "pool": "token",
+    "rarity": "衍生",
+    "description": "获得7点格挡。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "block": "+3"
+    },
+    "upgradedDescription": "获得10点格挡。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "WOUND",
+    "name": "伤口",
+    "en": "Wound",
+    "pool": "status",
+    "rarity": "状态",
+    "description": "",
+    "type": "状态",
+    "cost": -1,
+    "keywords": [
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE"
+    ]
+  },
+  {
+    "id": "AFTERIMAGE",
+    "name": "余像",
+    "en": "Afterimage",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "你每打出一张牌，都获得1点格挡。",
+    "type": "能力",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "add_innate": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "HELLO_WORLD",
+    "name": "你好世界",
+    "en": "Hello World",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "在你的回合开始时，将一张随机普通牌加入你的手牌。",
+    "type": "能力",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "add_innate": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "SIDESTEP",
+    "name": "侧步",
+    "en": "Sidestep",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "下回合，获得[energy:1]。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "energy": "+1"
+    },
+    "upgradedDescription": "下回合，获得[energy:2]。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "DEBT",
+    "name": "债务",
+    "en": "Debt",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "在你的回合结束时，如果这张牌在你的手牌中，你失去10金币。",
+    "type": "诅咒",
+    "cost": -1,
+    "keywords": [
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE",
+      "glossary:MONEY_POUCH"
+    ]
+  },
+  {
+    "id": "DEFLECT",
+    "name": "偏折",
+    "en": "Deflect",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "获得4点格挡。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "block": "+3"
+    },
+    "upgradedDescription": "获得7点格挡。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "LEADING_STRIKE",
+    "name": "先制打击",
+    "en": "Leading Strike",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "造成3点伤害。\n将2张小刀加入你的手牌。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+3"
+    },
+    "upgradedDescription": "造成6点伤害。\n将2张小刀加入你的手牌。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "card:SHIV"
+    ]
+  },
+  {
+    "id": "DASH",
+    "name": "冲刺",
+    "en": "Dash",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "获得10点格挡。\n造成10点伤害。",
+    "type": "攻击",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+3",
+      "block": "+3"
+    },
+    "upgradedDescription": "获得13点格挡。\n造成13点伤害。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "LUMINESCE",
+    "name": "冷光",
+    "en": "Luminesce",
+    "pool": "token",
+    "rarity": "衍生",
+    "description": "获得[energy:2]。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗",
+      "保留"
+    ],
+    "upgrade": {
+      "energy": "+1"
+    },
+    "upgradedDescription": "获得[energy:3]。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "keywords:RETAIN"
+    ]
+  },
+  {
+    "id": "PURITY",
+    "name": "净化",
+    "en": "Purity",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "从手牌中选择最多3张牌消耗。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗",
+      "保留"
+    ],
+    "upgrade": {
+      "cards": "+2"
+    },
+    "upgradedDescription": "从手牌中选择最多5张牌消耗。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "keywords:RETAIN"
+    ]
+  },
+  {
+    "id": "PREP_TIME",
+    "name": "准备时间",
+    "en": "Prep Time",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "在你的回合开始时，获得4点活力。",
+    "type": "能力",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "preptimepower": "+2"
+    },
+    "upgradedDescription": "在你的回合开始时，获得6点活力。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:VIGOR"
+    ]
+  },
+  {
+    "id": "WITHER",
+    "name": "凋萎",
+    "en": "Wither",
+    "pool": "status",
+    "rarity": "状态",
+    "description": "在你的回合结束时，如果这张牌在你的手牌中，你受到3点伤害。",
+    "type": "状态",
+    "cost": -1,
+    "keywords": [
+      "不能被打出"
+    ],
+    "upgrade": {
+      "damage": "+3"
+    },
+    "upgradedDescription": "在你的回合结束时，如果这张牌在你的手牌中，你受到6点伤害。",
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE"
+    ]
+  },
+  {
+    "id": "NORMALITY",
+    "name": "凡庸",
+    "en": "Normality",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "你在本回合不能打出超过3张牌。",
+    "type": "诅咒",
+    "cost": -1,
+    "keywords": [
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE"
+    ]
+  },
+  {
+    "id": "KNOCKDOWN",
+    "name": "击倒",
+    "en": "Knockdown",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "造成10点伤害。\n该敌人在本回合受到的来自其他玩家的伤害变为两倍。",
+    "type": "攻击",
+    "cost": 3,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+4",
+      "knockdownpower": "+1"
+    },
+    "upgradedDescription": "造成14点伤害。\n该敌人在本回合受到的来自其他玩家的伤害变为三倍。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": true,
+    "references": []
+  },
+  {
+    "id": "BLADE_DANCE",
+    "name": "刀刃之舞",
+    "en": "Blade Dance",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "添加3张小刀到你的手牌。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "cards": "+1"
+    },
+    "upgradedDescription": "添加4张小刀到你的手牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "card:SHIV",
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "BLADE_SYMPHONY",
+    "name": "刀刃交响曲",
+    "en": "Blade Symphony",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "将2张小刀加入所有玩家的手牌。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "cost": 1
+    },
+    "upgradedDescription": null,
+    "target": "AllAllies",
+    "multiplayerOnly": true,
+    "references": [
+      "card:SHIV"
+    ]
+  },
+  {
+    "id": "KNIFE_TRAP",
+    "name": "刀刃陷阱",
+    "en": "Knife Trap",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "将你消耗牌堆中的所有小刀对一名敌人打出。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "description_changed": 1
+    },
+    "upgradedDescription": "将你消耗牌堆中的所有小刀升级然后对一名敌人打出。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "card:SHIV",
+      "glossary:EXHAUST_PILE"
+    ]
+  },
+  {
+    "id": "FAN_OF_KNIVES",
+    "name": "刀扇",
+    "en": "Fan of Knives",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "小刀现在会攻击所有敌人。\n将4张小刀添加到你的手牌。",
+    "type": "能力",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "shivs": "+1"
+    },
+    "upgradedDescription": "小刀现在会攻击所有敌人。\n将5张小刀添加到你的手牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "card:SHIV"
+    ]
+  },
+  {
+    "id": "SLICE",
+    "name": "切割",
+    "en": "Slice",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "造成6点伤害。",
+    "type": "攻击",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+3"
+    },
+    "upgradedDescription": "造成9点伤害。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "ASSASSINATE",
+    "name": "刺杀",
+    "en": "Assassinate",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "造成10点伤害。\n给予1层易伤。",
+    "type": "攻击",
+    "cost": 0,
+    "keywords": [
+      "消耗",
+      "固有"
+    ],
+    "upgrade": {
+      "damage": "+3",
+      "vulnerable": "+1"
+    },
+    "upgradedDescription": "造成13点伤害。\n给予2层易伤。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "keywords:INNATE",
+      "powers:VULNERABLE"
+    ]
+  },
+  {
+    "id": "CALAMITY",
+    "name": "劫难",
+    "en": "Calamity",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "每当你打出一张攻击牌时，将一张随机攻击牌添加到你的手牌。",
+    "type": "能力",
+    "cost": 3,
+    "keywords": [],
+    "upgrade": {
+      "cost": 2
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "FASTEN",
+    "name": "勒紧",
+    "en": "Fasten",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "从“防御”牌中额外获得4点格挡。",
+    "type": "能力",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "extrablock": "+2"
+    },
+    "upgradedDescription": "从“防御”牌中额外获得6点格挡。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "DAGGER_SPRAY",
+    "name": "匕首雨",
+    "en": "Dagger Spray",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "对所有敌人造成4点伤害两次。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+2"
+    },
+    "upgradedDescription": "对所有敌人造成6点伤害两次。",
+    "target": "AllEnemies",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "GRAND_FINALE",
+    "name": "华丽收场",
+    "en": "Grand Finale",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "只有当你的抽牌堆中没有牌时才能打出。对所有敌人造成60点伤害。",
+    "type": "攻击",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+15"
+    },
+    "upgradedDescription": "只有当你的抽牌堆中没有牌时才能打出。对所有敌人造成75点伤害。",
+    "target": "AllEnemies",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:DRAW_PILE"
+    ]
+  },
+  {
+    "id": "COORDINATE",
+    "name": "协同配合",
+    "en": "Coordinate",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "在本回合给予其他玩家5点力量。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "strength": "+3"
+    },
+    "upgradedDescription": "在本回合给予其他玩家8点力量。",
+    "target": "AnyAlly",
+    "multiplayerOnly": true,
+    "references": [
+      "powers:STRENGTH"
+    ]
+  },
+  {
+    "id": "SUPPRESS",
+    "name": "压制",
+    "en": "Suppress",
+    "pool": "silent",
+    "rarity": "先古",
+    "description": "造成11点伤害。\n给予3层虚弱。",
+    "type": "攻击",
+    "cost": 0,
+    "keywords": [
+      "固有"
+    ],
+    "upgrade": {
+      "damage": "+6",
+      "weak": "+2"
+    },
+    "upgradedDescription": "造成17点伤害。\n给予5层虚弱。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:INNATE",
+      "powers:WEAK"
+    ]
+  },
+  {
+    "id": "SQUASH",
+    "name": "压扁",
+    "en": "Squash",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "造成10点伤害。\n给予2层易伤。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+2",
+      "vulnerable": "+1"
+    },
+    "upgradedDescription": "造成12点伤害。\n给予3层易伤。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:VULNERABLE"
+    ]
+  },
+  {
+    "id": "TAG_TEAM",
+    "name": "双打组合",
+    "en": "Tag Team",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "造成11点伤害。\n其他玩家的下一张攻击牌将在该名敌人身上额外生效一次。",
+    "type": "攻击",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+4"
+    },
+    "upgradedDescription": "造成15点伤害。\n其他玩家的下一张攻击牌将在该名敌人身上额外生效一次。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": true,
+    "references": []
+  },
+  {
+    "id": "DUAL_WIELD",
+    "name": "双持",
+    "en": "Dual Wield",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "选择一张攻击牌或能力牌。将该牌的一张复制品加入你的手牌。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "cards": "+1"
+    },
+    "upgradedDescription": "选择一张攻击牌或能力牌。将该牌的2张复制品加入你的手牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "DISCOVERY",
+    "name": "发现",
+    "en": "Discovery",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "从3张随机牌中选择1张加入你的手牌。这张牌在本回合可以免费打出。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "remove_exhaust": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "INJURY",
+    "name": "受伤",
+    "en": "Injury",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "",
+    "type": "诅咒",
+    "cost": -1,
+    "keywords": [
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE"
+    ]
+  },
+  {
+    "id": "BACKFLIP",
+    "name": "后空翻",
+    "en": "Backflip",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "获得5点格挡。\n抽2张牌。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "block": "+3"
+    },
+    "upgradedDescription": "获得8点格挡。\n抽2张牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "SOVEREIGN_BLADE",
+    "name": "君王之剑",
+    "en": "Sovereign Blade",
+    "pool": "token",
+    "rarity": "衍生",
+    "description": "造成10点伤害。",
+    "type": "攻击",
+    "cost": 2,
+    "keywords": [
+      "保留"
+    ],
+    "upgrade": {
+      "cost": 1
+    },
+    "upgradedDescription": null,
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:RETAIN"
+    ]
+  },
+  {
+    "id": "WHISTLE",
+    "name": "吹哨",
+    "en": "Whistle",
+    "pool": "event",
+    "rarity": "先古",
+    "description": "造成33点伤害。\n击晕该敌人。",
+    "type": "攻击",
+    "cost": 2,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "damage": "+11"
+    },
+    "upgradedDescription": "造成44点伤害。\n击晕该敌人。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "glossary:STUN"
+    ]
+  },
+  {
+    "id": "BECKON",
+    "name": "呼唤",
+    "en": "Beckon",
+    "pool": "status",
+    "rarity": "状态",
+    "description": "在你的回合结束时，如果这张牌在你的手牌中，\n你失去6点生命。",
+    "type": "状态",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "BUBBLE_BUBBLE",
+    "name": "咕嘟冒泡",
+    "en": "Bubble Bubble",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "如果敌方拥有中毒，则给予9层中毒。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "poison": "+3"
+    },
+    "upgradedDescription": "如果敌方拥有中毒，则给予12层中毒。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:POISON"
+    ]
+  },
+  {
+    "id": "PECK",
+    "name": "啄击",
+    "en": "Peck",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "造成2点伤害3次。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "repeat": "+1"
+    },
+    "upgradedDescription": "造成2点伤害4次。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "ECHOING_SLASH",
+    "name": "回响斩击",
+    "en": "Echoing Slash",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "对所有敌人造成10点伤害。\n每有一名敌人被击杀，就重复此效果。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+3"
+    },
+    "upgradedDescription": "对所有敌人造成13点伤害。\n每有一名敌人被击杀，就重复此效果。",
+    "target": "AllEnemies",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "EQUILIBRIUM",
+    "name": "均衡",
+    "en": "Equilibrium",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "获得13点格挡。\n在本回合保留你的手牌。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "block": "+3"
+    },
+    "upgradedDescription": "获得16点格挡。\n在本回合保留你的手牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK",
+      "keywords:RETAIN"
+    ]
+  },
+  {
+    "id": "TORIC_TOUGHNESS",
+    "name": "坚韧之环",
+    "en": "Toric Toughness",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "获得5点格挡。\n在接下来的2个回合开始时，获得5点格挡。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "block": "+2"
+    },
+    "upgradedDescription": "获得7点格挡。\n在接下来的2个回合开始时，获得7点格挡。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "STACK",
+    "name": "堆栈",
+    "en": "Stack",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "获得等量于与你当前弃牌堆中牌数的格挡值。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "calculationbase": "+3"
+    },
+    "upgradedDescription": "获得等量于与你当前弃牌堆中牌数+3的格挡值。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:DISCARD_PILE",
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "BLADE_OF_INK",
+    "name": "墨之刃",
+    "en": "Blade of Ink",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "添加2张墨影小刀到你的手牌。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "cards": "+1"
+    },
+    "upgradedDescription": "添加3张墨影小刀到你的手牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "card:SHIV"
+    ]
+  },
+  {
+    "id": "DISTRACTION",
+    "name": "声东击西",
+    "en": "Distraction",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "将一张随机技能牌添加到你的手牌中。这张牌在本回合内可以免费打出。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "cost": 0
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "BYRDONIS_EGG",
+    "name": "多尼斯异鸟蛋",
+    "en": "Byrdonis Egg",
+    "pool": "quest",
+    "rarity": "任务",
+    "description": "能在休息处被孵化。",
+    "type": "任务",
+    "cost": -1,
+    "keywords": [
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE",
+      "glossary:ROOM_REST"
+    ]
+  },
+  {
+    "id": "NIGHTMARE",
+    "name": "夜魇",
+    "en": "Nightmare",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "选择一张牌。\n在下个回合将这张牌的3张复制品加入你的手牌。",
+    "type": "技能",
+    "cost": 3,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "cost": 2
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "JACKPOT",
+    "name": "大奖",
+    "en": "Jackpot",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "造成25点伤害。\n将3张随机0[energy:1]的牌加入你的手牌。",
+    "type": "攻击",
+    "cost": 3,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+5"
+    },
+    "upgradedDescription": "造成30点伤害。\n将3张随机升级过的0[energy:1]的牌加入你的手牌。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "ANOINTED",
+    "name": "天选",
+    "en": "Anointed",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "将你抽牌堆中的所有稀有牌放入你的手牌。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "add_retain": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "glossary:DRAW_PILE"
+    ]
+  },
+  {
+    "id": "FLANKING",
+    "name": "夹击",
+    "en": "Flanking",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "一名敌人在本回合受到的来自其他玩家的攻击伤害翻倍。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "cost": 1
+    },
+    "upgradedDescription": null,
+    "target": "AnyEnemy",
+    "multiplayerOnly": true,
+    "references": []
+  },
+  {
+    "id": "FINESSE",
+    "name": "妙计",
+    "en": "Finesse",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "获得4点格挡。\n抽1张牌。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "block": "+3"
+    },
+    "upgradedDescription": "获得7点格挡。\n抽1张牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "BULLET_TIME",
+    "name": "子弹时间",
+    "en": "Bullet Time",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "你在本回合内不能再抽牌。你手牌中的所有牌在本回合免费打出。",
+    "type": "技能",
+    "cost": 3,
+    "keywords": [],
+    "upgrade": {
+      "cost": 2
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "SPORE_MIND",
+    "name": "孢子心灵",
+    "en": "Spore Mind",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "",
+    "type": "诅咒",
+    "cost": 1,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "THE_GAMBIT",
+    "name": "孤注一掷",
+    "en": "The Gambit",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "获得50点格挡。\n如果你在本场战斗中受到未被格挡的攻击伤害，则立刻死亡。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "block": "+25"
+    },
+    "upgradedDescription": "获得75点格挡。\n如果你在本场战斗中受到未被格挡的攻击伤害，则立刻死亡。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "ABUNDANCE",
+    "name": "富足",
+    "en": "Abundance",
+    "pool": "event",
+    "rarity": "先古",
+    "description": "从3张升级过的能力牌中选择1张加入你的手牌。这张牌在本回合可以免费打出。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "cost": 0
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "SHIV",
+    "name": "小刀",
+    "en": "Shiv",
+    "pool": "token",
+    "rarity": "衍生",
+    "description": "造成4点伤害。",
+    "type": "攻击",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "damage": "+2"
+    },
+    "upgradedDescription": "造成6点伤害。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "PIERCING_WAIL",
+    "name": "尖啸",
+    "en": "Piercing Wail",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "所有敌人在本回合失去6点力量。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "strengthloss": "+2"
+    },
+    "upgradedDescription": "所有敌人在本回合失去8点力量。",
+    "target": "AllEnemies",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "powers:STRENGTH"
+    ]
+  },
+  {
+    "id": "GIANT_ROCK",
+    "name": "巨石",
+    "en": "Giant Rock",
+    "pool": "token",
+    "rarity": "衍生",
+    "description": "造成20点伤害。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+4"
+    },
+    "upgradedDescription": "造成24点伤害。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "ENTRENCH",
+    "name": "巩固",
+    "en": "Entrench",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "将你当前的格挡翻倍。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "cost": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "BEACON_OF_HOPE",
+    "name": "希望灯塔",
+    "en": "Beacon of Hope",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "每当你在你的回合获得格挡时，其他玩家获得相应一半的格挡。",
+    "type": "能力",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "add_innate": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": true,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "POISONED_STAB",
+    "name": "带毒刺击",
+    "en": "Poisoned Stab",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "造成6点伤害。\n给予3层中毒。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+2",
+      "poison": "+1"
+    },
+    "upgradedDescription": "造成8点伤害。\n给予4层中毒。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:POISON"
+    ]
+  },
+  {
+    "id": "PHANTOM_BLADES",
+    "name": "幻影之刃",
+    "en": "Phantom Blades",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "小刀获得保留。\n你在每回合打出的第一张小刀额外造成9点伤害。",
+    "type": "能力",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "phantombladespower": "+3"
+    },
+    "upgradedDescription": "小刀获得保留。\n你在每回合打出的第一张小刀额外造成12点伤害。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "card:SHIV",
+      "keywords:RETAIN"
+    ]
+  },
+  {
+    "id": "WRAITH_FORM",
+    "name": "幽魂形态",
+    "en": "Wraith Form",
+    "pool": "silent",
+    "rarity": "先古",
+    "description": "获得2无实体。\n在你的回合开始时，失去1点敏捷。",
+    "type": "能力",
+    "cost": 3,
+    "keywords": [],
+    "upgrade": {
+      "intangiblepower": "+1"
+    },
+    "upgradedDescription": "获得3无实体。\n在你的回合开始时，失去1点敏捷。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:INTANGIBLE",
+      "powers:DEXTERITY"
+    ]
+  },
+  {
+    "id": "PANIC_BUTTON",
+    "name": "应急按钮",
+    "en": "Panic Button",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "获得30点格挡。\n你在接下来的2回合内无法再从卡牌中获得格挡。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "block": "+10"
+    },
+    "upgradedDescription": "获得40点格挡。\n你在接下来的2回合内无法再从卡牌中获得格挡。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "PROLONG",
+    "name": "延伸",
+    "en": "Prolong",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "在下个回合获得等量于你当前格挡值的格挡。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "remove_exhaust": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "ENLIGHTENMENT",
+    "name": "开悟",
+    "en": "Enlightenment",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "在这个回合，你当前手牌中所有牌的耗能降低至1。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "description_changed": 1
+    },
+    "upgradedDescription": "在这场战斗，你当前手牌中所有牌的耗能降低至1。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "BYRD_SWOOP",
+    "name": "异鸟扑击",
+    "en": "Byrd Swoop",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "造成14点伤害。",
+    "type": "攻击",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+4"
+    },
+    "upgradedDescription": "造成18点伤害。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "REBOUND",
+    "name": "弹回",
+    "en": "Rebound",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "造成9点伤害。\n将你在本回合打出的下一张牌放置到你的抽牌堆顶部。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+3"
+    },
+    "upgradedDescription": "造成12点伤害。\n将你在本回合打出的下一张牌放置到你的抽牌堆顶部。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:DRAW_PILE"
+    ]
+  },
+  {
+    "id": "BOUNCING_FLASK",
+    "name": "弹跳药瓶",
+    "en": "Bouncing Flask",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "随机给予敌人3层中毒3次。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "repeat": "+1"
+    },
+    "upgradedDescription": "随机给予敌人3层中毒4次。",
+    "target": "RandomEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:POISON"
+    ]
+  },
+  {
+    "id": "MIND_ROT",
+    "name": "心灵腐化",
+    "en": "Mind Rot",
+    "pool": "token",
+    "rarity": "状态",
+    "description": "每回合少抽1张牌。",
+    "type": "状态",
+    "cost": -1,
+    "keywords": [],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "MIND_BLAST",
+    "name": "心灵震慑",
+    "en": "Mind Blast",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "造成你抽牌堆中剩余牌数的伤害。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [
+      "固有"
+    ],
+    "upgrade": {
+      "cost": 0
+    },
+    "upgradedDescription": null,
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:INNATE",
+      "glossary:DRAW_PILE"
+    ]
+  },
+  {
+    "id": "RESTLESSNESS",
+    "name": "心神不宁",
+    "en": "Restlessness",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "如果你的手牌为空，则抽2张牌并获得[energy:2]。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "保留"
+    ],
+    "upgrade": {
+      "cards": "+1",
+      "energy": "+1"
+    },
+    "upgradedDescription": "如果你的手牌为空，则抽3张牌并获得[energy:3]。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:RETAIN"
+    ]
+  },
+  {
+    "id": "TOOLS_OF_THE_TRADE",
+    "name": "必备工具",
+    "en": "Tools of the Trade",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "在你的回合开始时，抽1张牌，丢弃1张牌。",
+    "type": "能力",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "cost": 0
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "NOSTALGIA",
+    "name": "怀旧",
+    "en": "Nostalgia",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "每回合首次打出攻击或技能牌时，将其置于你的抽牌堆顶端。",
+    "type": "能力",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "cost": 0
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:DRAW_PILE"
+    ]
+  },
+  {
+    "id": "IMPATIENCE",
+    "name": "急躁",
+    "en": "Impatience",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "如果你的手牌中没有攻击牌，抽2张牌。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "cards": "+1"
+    },
+    "upgradedDescription": "如果你的手牌中没有攻击牌，抽3张牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "REGRET",
+    "name": "悔恨",
+    "en": "Regret",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "在你的回合结束时，如果这张牌在你的手牌中，失去相当于手牌数量的生命。",
+    "type": "诅咒",
+    "cost": -1,
+    "keywords": [
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE"
+    ]
+  },
+  {
+    "id": "FOLLY",
+    "name": "愚行",
+    "en": "Folly",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "",
+    "type": "诅咒",
+    "cost": -1,
+    "keywords": [
+      "固有",
+      "虚无",
+      "不能被打出",
+      "永恒"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:INNATE",
+      "keywords:ETHEREAL",
+      "keywords:UNPLAYABLE",
+      "keywords:ETERNAL"
+    ]
+  },
+  {
+    "id": "INFECTION",
+    "name": "感染",
+    "en": "Infection",
+    "pool": "status",
+    "rarity": "状态",
+    "description": "在你的回合结束时，如果这张牌在你的手牌中，你受到3点伤害。",
+    "type": "状态",
+    "cost": -1,
+    "keywords": [
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE"
+    ]
+  },
+  {
+    "id": "GUILTY",
+    "name": "愧疚",
+    "en": "Guilty",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "在5场战斗后从你的牌组中移除。",
+    "type": "诅咒",
+    "cost": -1,
+    "keywords": [
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE",
+      "glossary:DECK"
+    ]
+  },
+  {
+    "id": "SLOTH",
+    "name": "懒惰",
+    "en": "Sloth",
+    "pool": "token",
+    "rarity": "状态",
+    "description": "你在每个回合不能打出超过3张牌。",
+    "type": "状态",
+    "cost": -1,
+    "keywords": [],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "TACTICIAN",
+    "name": "战术大师",
+    "en": "Tactician",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "获得[energy:1]。",
+    "type": "技能",
+    "cost": 3,
+    "keywords": [
+      "奇巧"
+    ],
+    "upgrade": {
+      "energy": "+1"
+    },
+    "upgradedDescription": "获得[energy:2]。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:SLY"
+    ]
+  },
+  {
+    "id": "MASTER_OF_STRATEGY",
+    "name": "战略大师",
+    "en": "Master of Strategy",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "抽3张牌。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "cards": "+1"
+    },
+    "upgradedDescription": "抽4张牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "HAND_TRICK",
+    "name": "手上技法",
+    "en": "Hand Trick",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "获得7点格挡。\n在本回合给你手牌中的一张技能牌添加奇巧。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "block": "+3"
+    },
+    "upgradedDescription": "获得10点格挡。\n在本回合给你手牌中的一张技能牌添加奇巧。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK",
+      "keywords:SLY"
+    ]
+  },
+  {
+    "id": "STRIKE_SILENT",
+    "name": "打击",
+    "en": "Strike",
+    "pool": "silent",
+    "rarity": "基础",
+    "description": "造成6点伤害。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+3"
+    },
+    "upgradedDescription": "造成9点伤害。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "LIFT",
+    "name": "托举",
+    "en": "Lift",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "给另一名玩家11点格挡。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "block": "+5"
+    },
+    "upgradedDescription": "给另一名玩家16点格挡。",
+    "target": "AnyAlly",
+    "multiplayerOnly": true,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "ENTHRALLED",
+    "name": "执迷",
+    "en": "Enthralled",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "如果这张牌在你的手牌中，你必须优先打出这张牌。",
+    "type": "诅咒",
+    "cost": 2,
+    "keywords": [
+      "永恒"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:ETERNAL"
+    ]
+  },
+  {
+    "id": "LEG_SWEEP",
+    "name": "扫腿",
+    "en": "Leg Sweep",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "给予2层虚弱。\n获得11点格挡。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "block": "+3",
+      "weak": "+1"
+    },
+    "upgradedDescription": "给予3层虚弱。\n获得14点格挡。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:WEAK",
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "SWEEPING_GAZE",
+    "name": "扫荡凝视",
+    "en": "Sweeping Gaze",
+    "pool": "token",
+    "rarity": "衍生",
+    "description": "奥斯提对随机一名敌人造成10点伤害。",
+    "type": "攻击",
+    "cost": 0,
+    "keywords": [
+      "消耗",
+      "虚无"
+    ],
+    "upgrade": {
+      "ostydamage": "+5"
+    },
+    "upgradedDescription": "奥斯提对随机一名敌人造成15点伤害。",
+    "target": "RandomEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "keywords:ETHEREAL"
+    ]
+  },
+  {
+    "id": "DAGGER_THROW",
+    "name": "投掷匕首",
+    "en": "Dagger Throw",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "造成9点伤害。\n抽1张牌。\n丢弃1张牌。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+3"
+    },
+    "upgradedDescription": "造成12点伤害。\n抽1张牌。\n丢弃1张牌。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "OUTMANEUVER",
+    "name": "抢占先机",
+    "en": "Outmaneuver",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "在下个回合获得[energy:2]。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "energy": "+1"
+    },
+    "upgradedDescription": "在下个回合获得[energy:3]。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "HUDDLE_UP",
+    "name": "抱团",
+    "en": "Huddle Up",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "所有玩家抽2张牌。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "cards": "+1"
+    },
+    "upgradedDescription": "所有玩家抽3张牌。",
+    "target": "AllAllies",
+    "multiplayerOnly": true,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "MIMIC",
+    "name": "拟态",
+    "en": "Mimic",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "获得等同于另一位玩家格挡值的格挡。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "remove_exhaust": 1
+    },
+    "upgradedDescription": null,
+    "target": "AnyAlly",
+    "multiplayerOnly": true,
+    "references": [
+      "keywords:EXHAUST",
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "INTERCEPT",
+    "name": "拦截",
+    "en": "Intercept",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "获得9点格挡。\n将本回合所有要对另一名玩家发起的攻击转移到你的身上。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "block": "+4"
+    },
+    "upgradedDescription": "获得13点格挡。\n将本回合所有要对另一名玩家发起的攻击转移到你的身上。",
+    "target": "AnyAlly",
+    "multiplayerOnly": true,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "FISTICUFFS",
+    "name": "拳斗",
+    "en": "Fisticuffs",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "造成7点伤害。\n获得等量于所造成伤害的格挡。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+2"
+    },
+    "upgradedDescription": "造成9点伤害。\n获得等量于所造成伤害的格挡。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "DOWSING",
+    "name": "探寻",
+    "en": "Dowsing",
+    "pool": "quest",
+    "rarity": "任务",
+    "description": "在进入5个?房间后，这张牌变化为富足。",
+    "type": "任务",
+    "cost": -1,
+    "keywords": [
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "card:ABUNDANCE",
+      "keywords:UNPLAYABLE"
+    ]
+  },
+  {
+    "id": "SEEKER_STRIKE",
+    "name": "探寻打击",
+    "en": "Seeker Strike",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "造成9点伤害。\n从抽牌堆的随机3张牌中选择一张加入你的手牌。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+3"
+    },
+    "upgradedDescription": "造成12点伤害。\n从抽牌堆的随机3张牌中选择一张加入你的手牌。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:DRAW_PILE"
+    ]
+  },
+  {
+    "id": "MAUL",
+    "name": "撕咬",
+    "en": "Maul",
+    "pool": "event",
+    "rarity": "先古",
+    "description": "造成5点伤害两次。\n在这场战斗中，将所有“撕咬”牌的伤害增加2。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+1",
+      "increase": "+1"
+    },
+    "upgradedDescription": "造成6点伤害两次。\n在这场战斗中，将所有“撕咬”牌的伤害增加3。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "REND",
+    "name": "撕碎",
+    "en": "Rend",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "造成10点伤害。\n该名敌人身上每有一种负面效果，就额外造成5点伤害。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "extradamage": "+3",
+      "calculationbase": "+2"
+    },
+    "upgradedDescription": "造成10点伤害。\n该名敌人身上每有一种负面效果，就额外造成8点伤害。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "RELAX",
+    "name": "放松",
+    "en": "Relax",
+    "pool": "event",
+    "rarity": "先古",
+    "description": "获得16点格挡。\n下个回合，抽2张牌并获得[energy:2]。",
+    "type": "技能",
+    "cost": 3,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "block": "+2",
+      "cards": "+1",
+      "energy": "+1"
+    },
+    "upgradedDescription": "获得18点格挡。\n下个回合，抽3张牌并获得[energy:3]。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "CLOAK_AND_DAGGER",
+    "name": "斗篷与匕首",
+    "en": "Cloak and Dagger",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "获得6点格挡。\n将1张小刀添加到你的手牌。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "cards": "+1"
+    },
+    "upgradedDescription": "获得6点格挡。\n将2张小刀添加到你的手牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "card:SHIV",
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "THRUMMING_HATCHET",
+    "name": "无休手斧",
+    "en": "Thrumming Hatchet",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "造成11点伤害。\n在你的下个回合开始时，将此卡返回你的手牌。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+3"
+    },
+    "upgradedDescription": "造成14点伤害。\n在你的下个回合开始时，将此卡返回你的手牌。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "INFINITE_BLADES",
+    "name": "无尽刀刃",
+    "en": "Infinite Blades",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "在你的回合开始时，在你的手牌中加入1张小刀。",
+    "type": "能力",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "add_innate": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "card:SHIV"
+    ]
+  },
+  {
+    "id": "PREPARED",
+    "name": "早有准备",
+    "en": "Prepared",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "抽1张牌。\n丢弃1张牌。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "cards": "+1"
+    },
+    "upgradedDescription": "抽2张牌。\n丢弃2张牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "DAZED",
+    "name": "晕眩",
+    "en": "Dazed",
+    "pool": "status",
+    "rarity": "状态",
+    "description": "",
+    "type": "状态",
+    "cost": -1,
+    "keywords": [
+      "虚无",
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:ETHEREAL",
+      "keywords:UNPLAYABLE"
+    ]
+  },
+  {
+    "id": "SHADOW_STEP",
+    "name": "暗影步",
+    "en": "Shadow Step",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "丢弃所有手牌。\n在下个回合，你所有的攻击伤害翻倍。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "cost": 0
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "EXPOSE",
+    "name": "暴露",
+    "en": "Expose",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "去除敌人身上的所有格挡值和人工制品。\n并给予2层易伤。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "power": "+1"
+    },
+    "upgradedDescription": "去除敌人身上的所有格挡值和人工制品。\n并给予3层易伤。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "glossary:BLOCK",
+      "powers:ARTIFACT",
+      "powers:VULNERABLE"
+    ]
+  },
+  {
+    "id": "HIDDEN_GEM",
+    "name": "未掘宝石",
+    "en": "Hidden Gem",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "你抽牌堆中的一张没有重放的随机牌获得2层重放。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "replay": "+1"
+    },
+    "upgradedDescription": "你抽牌堆中的一张没有重放的随机牌获得3层重放。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:DRAW_PILE",
+      "glossary:REPLAY"
+    ]
+  },
+  {
+    "id": "REFLEX",
+    "name": "本能反应",
+    "en": "Reflex",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "抽2张牌。",
+    "type": "技能",
+    "cost": 3,
+    "keywords": [
+      "奇巧"
+    ],
+    "upgrade": {
+      "cards": "+1"
+    },
+    "upgradedDescription": "抽3张牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:SLY"
+    ]
+  },
+  {
+    "id": "EXTERMINATE",
+    "name": "杀灭",
+    "en": "Exterminate",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "对所有敌人造成3点伤害4次。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+1"
+    },
+    "upgradedDescription": "对所有敌人造成4点伤害4次。",
+    "target": "AllEnemies",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "ACROBATICS",
+    "name": "杂技",
+    "en": "Acrobatics",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "抽3张牌。\n丢弃1张牌。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "cards": "+1"
+    },
+    "upgradedDescription": "抽4张牌。\n丢弃1张牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "CATASTROPHE",
+    "name": "横祸",
+    "en": "Catastrophe",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "从你的抽牌堆中随机打出2张牌。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "cards": "+1"
+    },
+    "upgradedDescription": "从你的抽牌堆中随机打出3张牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:DRAW_PILE"
+    ]
+  },
+  {
+    "id": "BLUR",
+    "name": "残影",
+    "en": "Blur",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "获得5点格挡。\n你的下一回合开始时格挡不会消失。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "block": "+3"
+    },
+    "upgradedDescription": "获得8点格挡。\n你的下一回合开始时格挡不会消失。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "OUTBREAK",
+    "name": "毒性爆发",
+    "en": "Outbreak",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "给予所有敌人9层中毒。\n立即触发中毒。",
+    "type": "技能",
+    "cost": 3,
+    "keywords": [],
+    "upgrade": {
+      "poison": "+3"
+    },
+    "upgradedDescription": "给予所有敌人12层中毒。\n立即触发中毒。",
+    "target": "AllEnemies",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:POISON"
+    ]
+  },
+  {
+    "id": "TOXIC",
+    "name": "毒素",
+    "en": "Toxic",
+    "pool": "status",
+    "rarity": "状态",
+    "description": "在你的回合结束时，如果这张牌在你的手牌中，你受到5点伤害。",
+    "type": "状态",
+    "cost": 1,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "NOXIOUS_FUMES",
+    "name": "毒雾",
+    "en": "Noxious Fumes",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "在你的回合开始时，给予所有敌人2层中毒。",
+    "type": "能力",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "poisonperturn": "+1"
+    },
+    "upgradedDescription": "在你的回合开始时，给予所有敌人3层中毒。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:POISON"
+    ]
+  },
+  {
+    "id": "ETERNAL_ARMOR",
+    "name": "永恒铠甲",
+    "en": "Eternal Armor",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "获得9层覆甲。",
+    "type": "能力",
+    "cost": 3,
+    "keywords": [],
+    "upgrade": {
+      "platingpower": "+3"
+    },
+    "upgradedDescription": "获得12层覆甲。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:PLATING"
+    ]
+  },
+  {
+    "id": "BOLAS",
+    "name": "流星锤",
+    "en": "Bolas",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "造成3点伤害。\n在你的下个回合开始时，将此卡返回你的手牌。",
+    "type": "攻击",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+1"
+    },
+    "upgradedDescription": "造成4点伤害。\n在你的下个回合开始时，将此卡返回你的手牌。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "ENVENOM",
+    "name": "涂毒",
+    "en": "Envenom",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "每有一次攻击造成未被格挡的伤害，就给予1层中毒。",
+    "type": "能力",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "envenompower": "+1"
+    },
+    "upgradedDescription": "每有一次攻击造成未被格挡的伤害，就给予2层中毒。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:POISON"
+    ]
+  },
+  {
+    "id": "NEOWS_FURY",
+    "name": "涅奥之怒",
+    "en": "Neow's Fury",
+    "pool": "event",
+    "rarity": "先古",
+    "description": "造成10点伤害。\n将你弃牌堆中的至多2张牌放入你的手牌。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "damage": "+4",
+      "cards": "+1"
+    },
+    "upgradedDescription": "造成14点伤害。\n将你弃牌堆中的至多3张牌放入你的手牌。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "glossary:DISCARD_PILE"
+    ]
+  },
+  {
+    "id": "FADE",
+    "name": "消影",
+    "en": "Fade",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "另一名玩家在本回合获得6点敏捷。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "保留"
+    ],
+    "upgrade": {
+      "dexterity": "+3"
+    },
+    "upgradedDescription": "另一名玩家在本回合获得9点敏捷。",
+    "target": "AnyAlly",
+    "multiplayerOnly": true,
+    "references": [
+      "keywords:RETAIN",
+      "powers:DEXTERITY"
+    ]
+  },
+  {
+    "id": "THINKING_AHEAD",
+    "name": "深谋远虑",
+    "en": "Thinking Ahead",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "抽2张牌。\n将手牌中的一张牌放到你的抽牌堆的顶端。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "remove_exhaust": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "glossary:DRAW_PILE"
+    ]
+  },
+  {
+    "id": "ROLLING_BOULDER",
+    "name": "滚石",
+    "en": "Rolling Boulder",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "在你的回合开始时，对所有敌人造成5点伤害，然后将该伤害增加5点。",
+    "type": "能力",
+    "cost": 3,
+    "keywords": [],
+    "upgrade": {
+      "rollingboulderpower": "+5"
+    },
+    "upgradedDescription": "在你的回合开始时，对所有敌人造成10点伤害，然后将该伤害增加5点。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "SCRAWL",
+    "name": "潦草急就",
+    "en": "Scrawl",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "抽牌直到抽满手牌。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "add_retain": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "LANTERN_KEY",
+    "name": "灯火钥匙",
+    "en": "Lantern Key",
+    "pool": "quest",
+    "rarity": "任务",
+    "description": "在下一阶段解锁一个特殊事件。",
+    "type": "任务",
+    "cost": -1,
+    "keywords": [
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE"
+    ]
+  },
+  {
+    "id": "APPARITION",
+    "name": "灵体",
+    "en": "Apparition",
+    "pool": "event",
+    "rarity": "先古",
+    "description": "获得1层无实体。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [
+      "消耗",
+      "虚无"
+    ],
+    "upgrade": {
+      "remove_ethereal": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "keywords:ETHEREAL",
+      "powers:INTANGIBLE"
+    ]
+  },
+  {
+    "id": "FOOTWORK",
+    "name": "灵动步法",
+    "en": "Footwork",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "获得2点敏捷。",
+    "type": "能力",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "dexterity": "+1"
+    },
+    "upgradedDescription": "获得3点敏捷。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:DEXTERITY"
+    ]
+  },
+  {
+    "id": "SOUL",
+    "name": "灵魂",
+    "en": "Soul",
+    "pool": "token",
+    "rarity": "衍生",
+    "description": "抽2张牌。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "cards": "+1"
+    },
+    "upgradedDescription": "抽3张牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "BURN",
+    "name": "灼伤",
+    "en": "Burn",
+    "pool": "status",
+    "rarity": "状态",
+    "description": "在你的回合结束时，如果这张牌在你的手牌中，你受到2点伤害。",
+    "type": "状态",
+    "cost": -1,
+    "keywords": [
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE"
+    ]
+  },
+  {
+    "id": "THE_BOMB",
+    "name": "炸弹",
+    "en": "The Bomb",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "在3回合结束后，对所有敌人造成40点伤害。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "bombdamage": "+10"
+    },
+    "upgradedDescription": "在3回合结束后，对所有敌人造成50点伤害。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "ALCHEMIZE",
+    "name": "炼制药水",
+    "en": "Alchemize",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "获得一瓶随机药水。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "cost": 0
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "SOOT",
+    "name": "煤灰",
+    "en": "Soot",
+    "pool": "status",
+    "rarity": "状态",
+    "description": "",
+    "type": "状态",
+    "cost": -1,
+    "keywords": [
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE"
+    ]
+  },
+  {
+    "id": "ENTROPY",
+    "name": "熵",
+    "en": "Entropy",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "在你的回合开始时，变化你手牌中的1张牌。",
+    "type": "能力",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "add_innate": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:TRANSFORM"
+    ]
+  },
+  {
+    "id": "FUEL",
+    "name": "燃料",
+    "en": "Fuel",
+    "pool": "token",
+    "rarity": "衍生",
+    "description": "获得[energy:1]。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "energy": "+1"
+    },
+    "upgradedDescription": "获得[energy:2]。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "BURST",
+    "name": "爆发",
+    "en": "Burst",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "在这个回合，你打出的下一张技能牌会被额外打出一次。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "skills": "+1"
+    },
+    "upgradedDescription": "在这个回合，你打出的下[]张技能牌会被额外打出一次。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "RIP_AND_TEAR",
+    "name": "狂乱撕扯",
+    "en": "Rip and Tear",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "随机对敌人造成7点伤害两次。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+2"
+    },
+    "upgradedDescription": "随机对敌人造成9点伤害两次。",
+    "target": "RandomEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "FRANTIC_ESCAPE",
+    "name": "狂乱逃离",
+    "en": "Frantic Escape",
+    "pool": "status",
+    "rarity": "状态",
+    "description": "远离。\n将沙坑的计数加1。\n这张牌的耗能加1。",
+    "type": "状态",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:SANDPIT"
+    ]
+  },
+  {
+    "id": "BEAT_DOWN",
+    "name": "狠揍",
+    "en": "Beat Down",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "打出你弃牌堆中的3张随机攻击牌。",
+    "type": "技能",
+    "cost": 3,
+    "keywords": [],
+    "upgrade": {
+      "cards": "+1"
+    },
+    "upgradedDescription": "打出你弃牌堆中的4张随机攻击牌。",
+    "target": "RandomEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:DISCARD_PILE"
+    ]
+  },
+  {
+    "id": "THE_HUNT",
+    "name": "狩猎",
+    "en": "The Hunt",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "造成10点伤害。\n斩杀时，额外获得一次卡牌奖励。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "damage": "+5"
+    },
+    "upgradedDescription": "造成15点伤害。\n斩杀时，额外获得一次卡牌奖励。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "glossary:FATAL"
+    ]
+  },
+  {
+    "id": "EXPERTISE",
+    "name": "独门技术",
+    "en": "Expertise",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "抽2张牌。\n这些牌在本回合获得保留。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "cards": "+1"
+    },
+    "upgradedDescription": "抽3张牌。\n这些牌在本回合获得保留。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:RETAIN"
+    ]
+  },
+  {
+    "id": "PREDATOR",
+    "name": "猎杀者",
+    "en": "Predator",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "造成15点伤害。\n在下个回合抽2张牌。",
+    "type": "攻击",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+5"
+    },
+    "upgradedDescription": "造成20点伤害。\n在下个回合抽2张牌。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "POUNCE",
+    "name": "猛扑",
+    "en": "Pounce",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "造成14点伤害。\n你的下一张技能牌耗能变为0[energy:1]。",
+    "type": "攻击",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+6"
+    },
+    "upgradedDescription": "造成20点伤害。\n你的下一张技能牌耗能变为0[energy:1]。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "DISINTEGRATION",
+    "name": "瓦解",
+    "en": "Disintegration",
+    "pool": "token",
+    "rarity": "状态",
+    "description": "在你的回合结束时，受到6点伤害。",
+    "type": "状态",
+    "cost": -1,
+    "keywords": [],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "PRODUCTION",
+    "name": "生产制造",
+    "en": "Production",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "获得[energy:2]。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "energy": "+1"
+    },
+    "upgradedDescription": "获得[energy:3]。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "SURVIVOR",
+    "name": "生存者",
+    "en": "Survivor",
+    "pool": "silent",
+    "rarity": "基础",
+    "description": "获得8点格挡。\n丢弃1张牌。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "block": "+3"
+    },
+    "upgradedDescription": "获得11点格挡。\n丢弃1张牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "DOUBT",
+    "name": "疑虑",
+    "en": "Doubt",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "在你的回合结束时，如果这张牌在你的手牌中，获得1层虚弱。",
+    "type": "诅咒",
+    "cost": -1,
+    "keywords": [
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE",
+      "powers:WEAK"
+    ]
+  },
+  {
+    "id": "MAD_SCIENCE",
+    "name": "疯狂科学",
+    "en": "Mad Science",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "造成12点伤害。\n？？？",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "add_innate": 1
+    },
+    "upgradedDescription": null,
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "FEEDING_FRENZY",
+    "name": "疯狂进食",
+    "en": "Feeding Frenzy",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "在本回合内获得5点力量。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "strength": "+2"
+    },
+    "upgradedDescription": "在本回合内获得7点力量。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:STRENGTH"
+    ]
+  },
+  {
+    "id": "BELIEVE_IN_YOU",
+    "name": "相信着你",
+    "en": "Believe in You",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "另一名玩家获得[energy:2]。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "energy": "+1"
+    },
+    "upgradedDescription": "另一名玩家获得[energy:3]。",
+    "target": "AnyAlly",
+    "multiplayerOnly": true,
+    "references": []
+  },
+  {
+    "id": "POOR_SLEEP",
+    "name": "睡眠不佳",
+    "en": "Poor Sleep",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "",
+    "type": "诅咒",
+    "cost": -1,
+    "keywords": [
+      "保留",
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:RETAIN",
+      "keywords:UNPLAYABLE"
+    ]
+  },
+  {
+    "id": "DEBRIS",
+    "name": "碎屑",
+    "en": "Debris",
+    "pool": "status",
+    "rarity": "状态",
+    "description": "",
+    "type": "状态",
+    "cost": 1,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "ABRASIVE",
+    "name": "磨蚀",
+    "en": "Abrasive",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "获得1点敏捷。\n获得4点荆棘。",
+    "type": "能力",
+    "cost": 3,
+    "keywords": [
+      "奇巧"
+    ],
+    "upgrade": {
+      "thornspower": "+2"
+    },
+    "upgradedDescription": "获得1点敏捷。\n获得6点荆棘。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:SLY",
+      "powers:DEXTERITY",
+      "powers:THORNS"
+    ]
+  },
+  {
+    "id": "APOTHEOSIS",
+    "name": "神化",
+    "en": "Apotheosis",
+    "pool": "event",
+    "rarity": "先古",
+    "description": "升级你的全部卡牌。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [
+      "消耗",
+      "固有"
+    ],
+    "upgrade": {
+      "cost": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "keywords:INNATE"
+    ]
+  },
+  {
+    "id": "PANACHE",
+    "name": "神气制胜",
+    "en": "Panache",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "每当你在一回合内打出五张牌时，对所有敌人造成10点伤害。",
+    "type": "能力",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "panachedamage": "+4"
+    },
+    "upgradedDescription": "每当你在一回合内打出五张牌时，对所有敌人造成14点伤害。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "SECRET_TECHNIQUE",
+    "name": "秘密技法",
+    "en": "Secret Technique",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "从抽牌堆中选择一张技能牌放入你的手牌。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "remove_exhaust": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "glossary:DRAW_PILE"
+    ]
+  },
+  {
+    "id": "SECRET_WEAPON",
+    "name": "秘密武器",
+    "en": "Secret Weapon",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "从抽牌堆中选择一张攻击牌放入你的手牌。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "remove_exhaust": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "glossary:DRAW_PILE"
+    ]
+  },
+  {
+    "id": "ULTIMATE_STRIKE",
+    "name": "究极打击",
+    "en": "Ultimate Strike",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "造成14点伤害。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+6"
+    },
+    "upgradedDescription": "造成20点伤害。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "ULTIMATE_DEFEND",
+    "name": "究极防御",
+    "en": "Ultimate Defend",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "获得11点格挡。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "block": "+4"
+    },
+    "upgradedDescription": "获得15点格挡。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "SUCKER_PUNCH",
+    "name": "突然一拳",
+    "en": "Sucker Punch",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "造成8点伤害。\n给予1层虚弱。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+2",
+      "weak": "+1"
+    },
+    "upgradedDescription": "造成10点伤害。\n给予2层虚弱。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:WEAK"
+    ]
+  },
+  {
+    "id": "CLUMSY",
+    "name": "笨拙",
+    "en": "Clumsy",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "",
+    "type": "诅咒",
+    "cost": -1,
+    "keywords": [
+      "虚无",
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:ETHEREAL",
+      "keywords:UNPLAYABLE"
+    ]
+  },
+  {
+    "id": "SALVO",
+    "name": "箭雨",
+    "en": "Salvo",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "造成12点伤害。\n在本回合保留你的手牌。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+4"
+    },
+    "upgradedDescription": "造成16点伤害。\n在本回合保留你的手牌。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:RETAIN"
+    ]
+  },
+  {
+    "id": "ACCURACY",
+    "name": "精准",
+    "en": "Accuracy",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "小刀额外造成4点伤害。",
+    "type": "能力",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "accuracypower": "+2"
+    },
+    "upgradedDescription": "小刀额外造成6点伤害。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "card:SHIV"
+    ]
+  },
+  {
+    "id": "PINPOINT",
+    "name": "精密瞄准",
+    "en": "Pinpoint",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "造成15点伤害。\n你在本回合中每打出过一张技能牌，其耗能减少1[energy:1]。",
+    "type": "攻击",
+    "cost": 3,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+4"
+    },
+    "upgradedDescription": "造成19点伤害。\n你在本回合中每打出过一张技能牌，其耗能减少1[energy:1]。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "PRECISE_CUT",
+    "name": "精确切击",
+    "en": "Precise Cut",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "造成13点伤害。\n你的手牌中每有一张牌，此牌的伤害就降低2点。",
+    "type": "攻击",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "calculationbase": "+3"
+    },
+    "upgradedDescription": null,
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "STRANGLE",
+    "name": "紧勒",
+    "en": "Strangle",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "造成8点伤害。\n你在这个回合内每出一张牌，该名敌人都会失去2点生命。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+2",
+      "stranglepower": "+1"
+    },
+    "upgradedDescription": "造成10点伤害。\n你在这个回合内每出一张牌，该名敌人都会失去3点生命。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "FINISHER",
+    "name": "终结技",
+    "en": "Finisher",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "在这个回合内每打出过一张攻击牌，就造成6点伤害一次。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+2"
+    },
+    "upgradedDescription": "在这个回合内每打出过一张攻击牌，就造成8点伤害一次。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "SHAME",
+    "name": "羞耻",
+    "en": "Shame",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "在你的回合结束时，如果这张牌在你的手牌中，则获得1层脆弱。",
+    "type": "诅咒",
+    "cost": -1,
+    "keywords": [
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE",
+      "powers:FRAIL"
+    ]
+  },
+  {
+    "id": "SERPENT_FORM",
+    "name": "群蛇形态",
+    "en": "Serpent Form",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "你每打出一张牌，就对随机一名敌人造成4点伤害。",
+    "type": "能力",
+    "cost": 3,
+    "keywords": [],
+    "upgrade": {
+      "serpentformpower": "+2"
+    },
+    "upgradedDescription": "你每打出一张牌，就对随机一名敌人造成6点伤害。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "GANG_UP",
+    "name": "群起攻之",
+    "en": "Gang Up",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "造成5点伤害。\n本回合其他玩家每攻击过一次该敌人，该牌造成的伤害就额外增加5点。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "extradamage": "+2"
+    },
+    "upgradedDescription": "造成5点伤害。\n本回合其他玩家每攻击过一次该敌人，该牌造成的伤害就额外增加7点。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": true,
+    "references": []
+  },
+  {
+    "id": "METAMORPHOSIS",
+    "name": "羽化",
+    "en": "Metamorphosis",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "在你的抽牌堆中加入3张随机攻击牌。它们在本场战斗中可以被免费打出。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "cards": "+2"
+    },
+    "upgradedDescription": "在你的抽牌堆中加入5张随机攻击牌。它们在本场战斗中可以被免费打出。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "glossary:DRAW_PILE"
+    ]
+  },
+  {
+    "id": "FLICK_FLACK",
+    "name": "翻越撑击",
+    "en": "Flick-Flack",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "对所有敌人造成7点伤害。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [
+      "奇巧"
+    ],
+    "upgrade": {
+      "damage": "+2"
+    },
+    "upgradedDescription": "对所有敌人造成9点伤害。",
+    "target": "AllEnemies",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:SLY"
+    ]
+  },
+  {
+    "id": "ADRENALINE",
+    "name": "肾上腺素",
+    "en": "Adrenaline",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "获得[energy:1]。\n抽2张牌。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "energy": "+1"
+    },
+    "upgradedDescription": "获得[energy:2]。\n抽2张牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "BACKSTAB",
+    "name": "背刺",
+    "en": "Backstab",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "造成11点伤害。",
+    "type": "攻击",
+    "cost": 0,
+    "keywords": [
+      "消耗",
+      "固有"
+    ],
+    "upgrade": {
+      "damage": "+4"
+    },
+    "upgradedDescription": "造成15点伤害。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "keywords:INNATE"
+    ]
+  },
+  {
+    "id": "DECAY",
+    "name": "腐朽",
+    "en": "Decay",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "在你的回合结束时，如果这张牌在你的手牌中, 你受到2点伤害。",
+    "type": "诅咒",
+    "cost": -1,
+    "keywords": [
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE"
+    ]
+  },
+  {
+    "id": "CORROSIVE_WAVE",
+    "name": "腐蚀波",
+    "en": "Corrosive Wave",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "打出此牌后，你在本回合每抽到一张牌，就给予所有敌人2层中毒。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "corrosivewave": "+1"
+    },
+    "upgradedDescription": "打出此牌后，你在本回合每抽到一张牌，就给予所有敌人3层中毒。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:POISON"
+    ]
+  },
+  {
+    "id": "AUTOMATION",
+    "name": "自动化",
+    "en": "Automation",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "你每抽10张牌，获得[energy:1]。",
+    "type": "能力",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "cost": 0
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "BRIGHTEST_FLAME",
+    "name": "至亮之焰",
+    "en": "Brightest Flame",
+    "pool": "event",
+    "rarity": "先古",
+    "description": "获得[energy:2]。\n抽2张牌。\n失去2点最大生命。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "energy": "+1",
+      "cards": "+1"
+    },
+    "upgradedDescription": "获得[energy:3]。\n抽3张牌。\n失去2点最大生命。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "DEADLY_POISON",
+    "name": "致命毒药",
+    "en": "Deadly Poison",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "给予5层中毒。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "poison": "+2"
+    },
+    "upgradedDescription": "给予7层中毒。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:POISON"
+    ]
+  },
+  {
+    "id": "JACK_OF_ALL_TRADES",
+    "name": "花样百出",
+    "en": "Jack of All Trades",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "将1张随机无色牌加入你的手牌。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "cards": "+1"
+    },
+    "upgradedDescription": "将2张随机无色牌加入你的手牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "WRITHE",
+    "name": "苦恼",
+    "en": "Writhe",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "",
+    "type": "诅咒",
+    "cost": -1,
+    "keywords": [
+      "固有",
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:INNATE",
+      "keywords:UNPLAYABLE"
+    ]
+  },
+  {
+    "id": "MALAISE",
+    "name": "萎靡",
+    "en": "Malaise",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "敌人失去X点力量。给予X层虚弱。",
+    "type": "技能",
+    "cost": "X",
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "description_changed": 1
+    },
+    "upgradedDescription": "敌人失去X+1点力量。给予X+1层虚弱。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "powers:STRENGTH",
+      "powers:WEAK"
+    ]
+  },
+  {
+    "id": "SPOILS_MAP",
+    "name": "藏宝图",
+    "en": "Spoils Map",
+    "pool": "quest",
+    "rarity": "任务",
+    "description": "在下一阶段的地图上，标记一个有600额外金币的地点。",
+    "type": "任务",
+    "cost": -1,
+    "keywords": [
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE",
+      "glossary:MONEY_POUCH"
+    ]
+  },
+  {
+    "id": "VOID",
+    "name": "虚空",
+    "en": "Void",
+    "pool": "status",
+    "rarity": "状态",
+    "description": "每当你抽到这张牌时，失去[energy:1]。",
+    "type": "状态",
+    "cost": -1,
+    "keywords": [
+      "虚无",
+      "不能被打出"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:ETHEREAL",
+      "keywords:UNPLAYABLE"
+    ]
+  },
+  {
+    "id": "SNAKEBITE",
+    "name": "蛇咬",
+    "en": "Snakebite",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "给予7层中毒。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [
+      "保留"
+    ],
+    "upgrade": {
+      "poison": "+3"
+    },
+    "upgradedDescription": "给予10层中毒。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:RETAIN",
+      "powers:POISON"
+    ]
+  },
+  {
+    "id": "MIRAGE",
+    "name": "蜃景",
+    "en": "Mirage",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "获得等量于所有敌人中毒层数总和的格挡。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "remove_exhaust": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "powers:POISON",
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "SHADOWMELD",
+    "name": "融入暗影",
+    "en": "Shadowmeld",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "本回合你获得的格挡值翻倍。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "cost": 0
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "WASTE_AWAY",
+    "name": "衰朽",
+    "en": "Waste Away",
+    "pool": "token",
+    "rarity": "状态",
+    "description": "每回合失去1点[energy:1]。",
+    "type": "状态",
+    "cost": -1,
+    "keywords": [],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "UP_MY_SLEEVE",
+    "name": "袖里乾坤",
+    "en": "Up My Sleeve",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "将3张小刀加入你的手牌。\n这张牌的耗能减少1。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "cards": "+1"
+    },
+    "upgradedDescription": "将4张小刀加入你的手牌。\n这张牌的耗能减少1。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "card:SHIV"
+    ]
+  },
+  {
+    "id": "UNTOUCHABLE",
+    "name": "触不可及",
+    "en": "Untouchable",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "获得6点格挡。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [
+      "奇巧"
+    ],
+    "upgrade": {
+      "block": "+3"
+    },
+    "upgradedDescription": "获得9点格挡。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:SLY",
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "ACCELERANT",
+    "name": "触媒",
+    "en": "Accelerant",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "中毒会额外触发1次。",
+    "type": "能力",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "accelerant": "+1"
+    },
+    "upgradedDescription": "中毒会额外触发2次。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:POISON"
+    ]
+  },
+  {
+    "id": "WELL_LAID_PLANS",
+    "name": "计划妥当",
+    "en": "Well-Laid Plans",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "在你的回合结束时，你不再丢弃你的手牌。",
+    "type": "能力",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "cost": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "STRATAGEM",
+    "name": "计策",
+    "en": "Stratagem",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "每当你的抽牌堆打乱洗牌时，选择一张牌放入你的手牌。",
+    "type": "能力",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "cost": 0
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:DRAW_PILE"
+    ]
+  },
+  {
+    "id": "CALCULATED_GAMBLE",
+    "name": "计算下注",
+    "en": "Calculated Gamble",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "丢弃你的所有手牌,\n然后抽相同数量的牌。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "add_retain": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "WISH",
+    "name": "许愿",
+    "en": "Wish",
+    "pool": "event",
+    "rarity": "先古",
+    "description": "将你抽牌堆中的一张牌放入你的手牌。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "add_retain": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "glossary:DRAW_PILE"
+    ]
+  },
+  {
+    "id": "CONCOCT",
+    "name": "调制",
+    "en": "Concoct",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "选择另一名玩家，他在本回合内造成未被格挡的伤害时，给予3层中毒。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "concoctpower": "+1"
+    },
+    "upgradedDescription": "选择另一名玩家，他在本回合内造成未被格挡的伤害时，给予4层中毒。",
+    "target": "AnyAlly",
+    "multiplayerOnly": true,
+    "references": [
+      "powers:POISON"
+    ]
+  },
+  {
+    "id": "MASTER_PLANNER",
+    "name": "谋划专家",
+    "en": "Master Planner",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "当你打出技能牌时，该牌获得奇巧。",
+    "type": "能力",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "cost": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:SLY"
+    ]
+  },
+  {
+    "id": "MURDER",
+    "name": "谋杀",
+    "en": "Murder",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "造成1点伤害。\n你在本场战斗中每抽过一张牌，此牌就额外造成1点伤害。",
+    "type": "攻击",
+    "cost": 3,
+    "keywords": [],
+    "upgrade": {
+      "cost": 2
+    },
+    "upgradedDescription": null,
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "GREED",
+    "name": "贪婪",
+    "en": "Greed",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "",
+    "type": "诅咒",
+    "cost": -1,
+    "keywords": [
+      "不能被打出",
+      "永恒"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE",
+      "keywords:ETERNAL"
+    ]
+  },
+  {
+    "id": "HAND_OF_GREED",
+    "name": "贪婪之手",
+    "en": "Hand of Greed",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "造成20点伤害。\n斩杀时，获得20金币。",
+    "type": "攻击",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+5",
+      "gold": "+5"
+    },
+    "upgradedDescription": "造成25点伤害。\n斩杀时，获得25金币。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:FATAL",
+      "glossary:MONEY_POUCH"
+    ]
+  },
+  {
+    "id": "TRACKING",
+    "name": "跟踪",
+    "en": "Tracking",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "处于虚弱状态的敌人受到的攻击伤害增加50%。",
+    "type": "能力",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "cost": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:WEAK"
+    ]
+  },
+  {
+    "id": "ASCENDERS_BANE",
+    "name": "进阶之灾",
+    "en": "Ascender's Bane",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "",
+    "type": "诅咒",
+    "cost": -1,
+    "keywords": [
+      "虚无",
+      "不能被打出",
+      "永恒"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:ETHEREAL",
+      "keywords:UNPLAYABLE",
+      "keywords:ETERNAL"
+    ]
+  },
+  {
+    "id": "VOLLEY",
+    "name": "连射",
+    "en": "Volley",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "随机对敌人造成10点伤害X次。",
+    "type": "攻击",
+    "cost": "X",
+    "keywords": [],
+    "upgrade": {
+      "damage": "+4"
+    },
+    "upgradedDescription": "随机对敌人造成14点伤害X次。",
+    "target": "RandomEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "RICOCHET",
+    "name": "连续反弹",
+    "en": "Ricochet",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "随机对敌人造成3点伤害4次。",
+    "type": "攻击",
+    "cost": 2,
+    "keywords": [
+      "奇巧"
+    ],
+    "upgrade": {
+      "repeat": "+1"
+    },
+    "upgradedDescription": "随机对敌人造成3点伤害5次。",
+    "target": "RandomEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:SLY"
+    ]
+  },
+  {
+    "id": "HAZE",
+    "name": "迷雾",
+    "en": "Haze",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "给予所有敌人4层中毒和1层虚弱。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "poison": "+2",
+      "weak": "+1"
+    },
+    "upgradedDescription": "给予所有敌人6层中毒和2层虚弱。",
+    "target": "AllEnemies",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:POISON",
+      "powers:WEAK"
+    ]
+  },
+  {
+    "id": "ESCAPE_PLAN",
+    "name": "逃脱计划",
+    "en": "Escape Plan",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "抽1张牌。\n如果抽到的是技能牌，则获得3点格挡。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "block": "+2"
+    },
+    "upgradedDescription": "抽1张牌。\n如果抽到的是技能牌，则获得5点格挡。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "SPEEDSTER",
+    "name": "速行者",
+    "en": "Speedster",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "每当你在回合进行中抽到一张牌时，对所有敌人造成2点伤害。",
+    "type": "能力",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "add_innate": 1
+    },
+    "upgradedDescription": null,
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "GOLD_AXE",
+    "name": "金斧",
+    "en": "Gold Axe",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "造成本场战斗中所打出牌数的伤害。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "add_retain": 1
+    },
+    "upgradedDescription": null,
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "STORM_OF_STEEL",
+    "name": "钢铁风暴",
+    "en": "Storm of Steel",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "丢弃所有手牌。\n每丢弃一张牌，就将一张小刀添加至你的手牌。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "description_changed": 1
+    },
+    "upgradedDescription": "丢弃所有手牌。\n每丢弃一张牌，就将一张小刀+添加至你的手牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "card:SHIV"
+    ]
+  },
+  {
+    "id": "CALTROPS",
+    "name": "铁蒺藜",
+    "en": "Caltrops",
+    "pool": "event",
+    "rarity": "事件",
+    "description": "每当你被攻击时，对攻击者造成3点伤害。",
+    "type": "能力",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "thornspower": "+2"
+    },
+    "upgradedDescription": "每当你被攻击时，对攻击者造成5点伤害。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "CURSE_OF_THE_BELL",
+    "name": "铃铛的诅咒",
+    "en": "Curse of the Bell",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "",
+    "type": "诅咒",
+    "cost": -1,
+    "keywords": [
+      "不能被打出",
+      "永恒"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE",
+      "keywords:ETERNAL"
+    ]
+  },
+  {
+    "id": "MEMENTO_MORI",
+    "name": "铭记死亡",
+    "en": "Memento Mori",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "造成9点伤害。\n本回合每丢弃过一张牌，则增加4点额外伤害。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "calculationbase": "+2",
+      "extradamage": "+1"
+    },
+    "upgradedDescription": "造成9点伤害。\n本回合每丢弃过一张牌，则增加5点额外伤害。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "DRAMATIC_ENTRANCE",
+    "name": "闪亮登场",
+    "en": "Dramatic Entrance",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "对所有敌人造成11点伤害。",
+    "type": "攻击",
+    "cost": 0,
+    "keywords": [
+      "消耗",
+      "固有"
+    ],
+    "upgrade": {
+      "damage": "+4"
+    },
+    "upgradedDescription": "对所有敌人造成15点伤害。",
+    "target": "AllEnemies",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "keywords:INNATE"
+    ]
+  },
+  {
+    "id": "DODGE_AND_ROLL",
+    "name": "闪躲翻滚",
+    "en": "Dodge and Roll",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "获得4点格挡。\n在下个回合，获得4点格挡。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "block": "+2"
+    },
+    "upgradedDescription": "获得6点格挡。\n在下个回合，获得6点格挡。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "DEFEND_SILENT",
+    "name": "防御",
+    "en": "Defend",
+    "pool": "silent",
+    "rarity": "基础",
+    "description": "获得5点格挡。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "block": "+3"
+    },
+    "upgradedDescription": "获得8点格挡。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "HIDDEN_DAGGERS",
+    "name": "隐秘匕首",
+    "en": "Hidden Daggers",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "丢弃2张牌。\n将2张小刀加入你的手牌。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "description_changed": 1
+    },
+    "upgradedDescription": "丢弃2张牌。\n将2张小刀+加入你的手牌。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "card:SHIV"
+    ]
+  },
+  {
+    "id": "RALLY",
+    "name": "集结",
+    "en": "Rally",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "所有玩家获得12点格挡。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [],
+    "upgrade": {
+      "block": "+5"
+    },
+    "upgradedDescription": "所有玩家获得17点格挡。",
+    "target": "AllAllies",
+    "multiplayerOnly": true,
+    "references": [
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "SHOCKWAVE",
+    "name": "震荡波",
+    "en": "Shockwave",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "给予所有敌人3层虚弱和易伤。",
+    "type": "技能",
+    "cost": 2,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "power": "+2"
+    },
+    "upgradedDescription": "给予所有敌人5层虚弱和易伤。",
+    "target": "AllEnemies",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "powers:WEAK",
+      "powers:VULNERABLE"
+    ]
+  },
+  {
+    "id": "BAD_LUCK",
+    "name": "霉运",
+    "en": "Bad Luck",
+    "pool": "curse",
+    "rarity": "诅咒",
+    "description": "在你的回合结束时，如果这张牌在你的手牌中，你失去13点生命。",
+    "type": "诅咒",
+    "cost": -1,
+    "keywords": [
+      "不能被打出",
+      "永恒"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:UNPLAYABLE",
+      "keywords:ETERNAL"
+    ]
+  },
+  {
+    "id": "PROWESS",
+    "name": "非凡技艺",
+    "en": "Prowess",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "获得1点力量。\n获得1点敏捷。",
+    "type": "能力",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "dexterity": "+1",
+      "strength": "+1"
+    },
+    "upgradedDescription": "获得2点力量。\n获得2点敏捷。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:STRENGTH",
+      "powers:DEXTERITY"
+    ]
+  },
+  {
+    "id": "ANTICIPATE",
+    "name": "预判",
+    "en": "Anticipate",
+    "pool": "silent",
+    "rarity": "普通",
+    "description": "在本回合获得2点敏捷。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [],
+    "upgrade": {
+      "dexterity": "+2"
+    },
+    "upgradedDescription": "在本回合获得4点敏捷。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": [
+      "powers:DEXTERITY"
+    ]
+  },
+  {
+    "id": "SPLASH",
+    "name": "飞溅",
+    "en": "Splash",
+    "pool": "colorless",
+    "rarity": "稀有",
+    "description": "从3张其他角色的攻击牌中选择1张加入你的手牌。这张牌在本回合免费打出。",
+    "type": "技能",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "description_changed": 1
+    },
+    "upgradedDescription": "从3张其他角色的升级过的攻击牌中选择1张加入你的手牌。这张牌在本回合免费打出。",
+    "target": "Self",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "FLECHETTES",
+    "name": "飞镖",
+    "en": "Flechettes",
+    "pool": "silent",
+    "rarity": "罕见",
+    "description": "手牌中每有一张技能牌，造成5点伤害。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "damage": "+2"
+    },
+    "upgradedDescription": "手牌中每有一张技能牌，造成7点伤害。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": []
+  },
+  {
+    "id": "SNEAKY",
+    "name": "鬼祟",
+    "en": "Sneaky",
+    "pool": "silent",
+    "rarity": "稀有",
+    "description": "每当其他玩家攻击一名敌人时，获得1点格挡。",
+    "type": "能力",
+    "cost": 2,
+    "keywords": [
+      "奇巧"
+    ],
+    "upgrade": {
+      "sneakypower": "+1"
+    },
+    "upgradedDescription": "每当其他玩家攻击一名敌人时，获得2点格挡。",
+    "target": "Self",
+    "multiplayerOnly": true,
+    "references": [
+      "keywords:SLY",
+      "glossary:BLOCK"
+    ]
+  },
+  {
+    "id": "THE_BALL",
+    "name": "魔球",
+    "en": "The Ball",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "造成10点伤害。\n将这张牌在本场战斗中的伤害增加10，然后将其交给一名随机盟友。",
+    "type": "攻击",
+    "cost": 1,
+    "keywords": [],
+    "upgrade": {
+      "increase": "+5"
+    },
+    "upgradedDescription": "造成10点伤害。\n将这张牌在本场战斗中的伤害增加15，然后将其交给一名随机盟友。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": true,
+    "references": []
+  },
+  {
+    "id": "SLIMED",
+    "name": "黏液",
+    "en": "Slimed",
+    "pool": "status",
+    "rarity": "状态",
+    "description": "抽1张牌。",
+    "type": "状态",
+    "cost": 1,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": null,
+    "upgradedDescription": null,
+    "target": "None",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST"
+    ]
+  },
+  {
+    "id": "DARK_SHACKLES",
+    "name": "黑暗镣铐",
+    "en": "Dark Shackles",
+    "pool": "colorless",
+    "rarity": "罕见",
+    "description": "使一名敌人在本回合失去9点力量。",
+    "type": "技能",
+    "cost": 0,
+    "keywords": [
+      "消耗"
+    ],
+    "upgrade": {
+      "strengthloss": "+6"
+    },
+    "upgradedDescription": "使一名敌人在本回合失去15点力量。",
+    "target": "AnyEnemy",
+    "multiplayerOnly": false,
+    "references": [
+      "keywords:EXHAUST",
+      "powers:STRENGTH"
+    ]
+  }
+]

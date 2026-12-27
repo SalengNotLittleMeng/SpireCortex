@@ -1,0 +1,5257 @@
+[
+  {
+    "id": "OMNISLICE",
+    "name": "万向斩",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "造成8点伤害。\n对所有其他敌人造成等量的伤害。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "造成11点伤害。\n对所有其他敌人造成等量的伤害。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+3"
+      }
+    ],
+    "summary": "伤害 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "NEUTRALIZE",
+    "name": "中和",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "造成3点伤害。\n给予1层虚弱。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "造成4点伤害。\n给予2层虚弱。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+1"
+      },
+      {
+        "field": "weak",
+        "label": "虚弱",
+        "value": "+1"
+      }
+    ],
+    "summary": "伤害 +1 · 虚弱 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "SKEWER",
+    "name": "串刺",
+    "pool": "silent",
+    "before": {
+      "cost": "X",
+      "keywords": [],
+      "description": "造成8点伤害X次。"
+    },
+    "after": {
+      "cost": "X",
+      "keywords": [],
+      "description": "造成11点伤害X次。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+3"
+      }
+    ],
+    "summary": "伤害 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "MAYHEM",
+    "name": "乱战",
+    "pool": "colorless",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "在你的回合开始时，打出你抽牌堆顶部的牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在你的回合开始时，打出你抽牌堆顶部的牌。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "2 → 1"
+      }
+    ],
+    "summary": "费用 2 → 1",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "CLASH",
+    "name": "交锋",
+    "pool": "event",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "只有在手牌中每一张牌都是攻击牌时才能被打出。\n造成14点伤害。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "只有在手牌中每一张牌都是攻击牌时才能被打出。\n造成18点伤害。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+4"
+      }
+    ],
+    "summary": "伤害 +4",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "FLASH_OF_STEEL",
+    "name": "亮剑",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "造成5点伤害。\n抽1张牌。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "造成8点伤害。\n抽1张牌。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+3"
+      }
+    ],
+    "summary": "伤害 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "MINION_DIVE_BOMB",
+    "name": "仆从俯冲",
+    "pool": "token",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "造成13点伤害。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "造成16点伤害。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+3"
+      }
+    ],
+    "summary": "伤害 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "MINION_STRIKE",
+    "name": "仆从打击",
+    "pool": "token",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "造成6点伤害。\n抽1张牌。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "造成9点伤害。\n抽1张牌。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+3"
+      }
+    ],
+    "summary": "伤害 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "MINION_SACRIFICE",
+    "name": "仆从捐躯",
+    "pool": "token",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "获得7点格挡。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "获得10点格挡。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+3"
+      }
+    ],
+    "summary": "格挡 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "AFTERIMAGE",
+    "name": "余像",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "你每打出一张牌，都获得1点格挡。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [
+        "固有"
+      ],
+      "description": "你每打出一张牌，都获得1点格挡。"
+    },
+    "changes": [
+      {
+        "field": "add_innate",
+        "label": "新增",
+        "value": "固有"
+      }
+    ],
+    "summary": "新增 固有",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "HELLO_WORLD",
+    "name": "你好世界",
+    "pool": "event",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在你的回合开始时，将一张随机普通牌加入你的手牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [
+        "固有"
+      ],
+      "description": "在你的回合开始时，将一张随机普通牌加入你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "add_innate",
+        "label": "新增",
+        "value": "固有"
+      }
+    ],
+    "summary": "新增 固有",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "SIDESTEP",
+    "name": "侧步",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "下回合，获得[energy:1]。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "下回合，获得[energy:2]。"
+    },
+    "changes": [
+      {
+        "field": "energy",
+        "label": "能量",
+        "value": "+1"
+      }
+    ],
+    "summary": "能量 +1",
+    "source": "imported",
+    "note": "额外能量在下回合获得。"
+  },
+  {
+    "id": "DEFLECT",
+    "name": "偏折",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "获得4点格挡。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "获得7点格挡。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+3"
+      }
+    ],
+    "summary": "格挡 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "LEADING_STRIKE",
+    "name": "先制打击",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成3点伤害。\n将2张小刀加入你的手牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成6点伤害。\n将2张小刀加入你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+3"
+      }
+    ],
+    "summary": "伤害 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "DASH",
+    "name": "冲刺",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "获得10点格挡。\n造成10点伤害。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "获得13点格挡。\n造成13点伤害。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+3"
+      },
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+3"
+      }
+    ],
+    "summary": "伤害 +3 · 格挡 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "LUMINESCE",
+    "name": "冷光",
+    "pool": "token",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗",
+        "保留"
+      ],
+      "description": "获得[energy:2]。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗",
+        "保留"
+      ],
+      "description": "获得[energy:3]。"
+    },
+    "changes": [
+      {
+        "field": "energy",
+        "label": "能量",
+        "value": "+1"
+      }
+    ],
+    "summary": "能量 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "PURITY",
+    "name": "净化",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗",
+        "保留"
+      ],
+      "description": "从手牌中选择最多3张牌消耗。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗",
+        "保留"
+      ],
+      "description": "从手牌中选择最多5张牌消耗。"
+    },
+    "changes": [
+      {
+        "field": "cards",
+        "label": "消耗上限",
+        "value": "+2"
+      }
+    ],
+    "summary": "消耗上限 +2",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "PREP_TIME",
+    "name": "准备时间",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在你的回合开始时，获得4点活力。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在你的回合开始时，获得6点活力。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "在你的回合开始时，获得6点活力。"
+      }
+    ],
+    "summary": "效果 在你的回合开始时，获得6点活力。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "WITHER",
+    "name": "凋萎",
+    "pool": "status",
+    "before": {
+      "cost": -1,
+      "keywords": [
+        "不能被打出"
+      ],
+      "description": "在你的回合结束时，如果这张牌在你的手牌中，你受到3点伤害。"
+    },
+    "after": {
+      "cost": -1,
+      "keywords": [
+        "不能被打出"
+      ],
+      "description": "在你的回合结束时，如果这张牌在你的手牌中，你受到6点伤害。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+3"
+      }
+    ],
+    "summary": "伤害 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "KNOCKDOWN",
+    "name": "击倒",
+    "pool": "colorless",
+    "before": {
+      "cost": 3,
+      "keywords": [],
+      "description": "造成10点伤害。\n该敌人在本回合受到的来自其他玩家的伤害变为两倍。"
+    },
+    "after": {
+      "cost": 3,
+      "keywords": [],
+      "description": "造成14点伤害。\n该敌人在本回合受到的来自其他玩家的伤害变为三倍。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+4"
+      },
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "造成14点伤害。\n该敌人在本回合受到的来自其他玩家的伤害变为三倍。"
+      }
+    ],
+    "summary": "伤害 +4 · 效果 造成14点伤害。\n该敌人在本回合受到的来自其他玩家的伤害变为三倍。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "BLADE_DANCE",
+    "name": "刀刃之舞",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "添加3张小刀到你的手牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "添加4张小刀到你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "cards",
+        "label": "小刀",
+        "value": "+1"
+      }
+    ],
+    "summary": "小刀 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "BLADE_SYMPHONY",
+    "name": "刀刃交响曲",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "将2张小刀加入所有玩家的手牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "将2张小刀加入所有玩家的手牌。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "2 → 1"
+      }
+    ],
+    "summary": "费用 2 → 1",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "KNIFE_TRAP",
+    "name": "刀刃陷阱",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "将你消耗牌堆中的所有小刀对一名敌人打出。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "将你消耗牌堆中的所有小刀升级然后对一名敌人打出。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "将你消耗牌堆中的所有小刀升级然后对一名敌人打出。"
+      }
+    ],
+    "summary": "效果 将你消耗牌堆中的所有小刀升级然后对一名敌人打出。",
+    "source": "imported",
+    "note": "先升级消耗牌堆里的小刀再打出，需要已有消耗的小刀。"
+  },
+  {
+    "id": "FAN_OF_KNIVES",
+    "name": "刀扇",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "小刀现在会攻击所有敌人。\n将4张小刀添加到你的手牌。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "小刀现在会攻击所有敌人。\n将5张小刀添加到你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "shivs",
+        "label": "小刀",
+        "value": "+1"
+      }
+    ],
+    "summary": "小刀 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "SLICE",
+    "name": "切割",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "造成6点伤害。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "造成9点伤害。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+3"
+      }
+    ],
+    "summary": "伤害 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "ASSASSINATE",
+    "name": "刺杀",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗",
+        "固有"
+      ],
+      "description": "造成10点伤害。\n给予1层易伤。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗",
+        "固有"
+      ],
+      "description": "造成13点伤害。\n给予2层易伤。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+3"
+      },
+      {
+        "field": "vulnerable",
+        "label": "易伤",
+        "value": "+1"
+      }
+    ],
+    "summary": "伤害 +3 · 易伤 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "CALAMITY",
+    "name": "劫难",
+    "pool": "colorless",
+    "before": {
+      "cost": 3,
+      "keywords": [],
+      "description": "每当你打出一张攻击牌时，将一张随机攻击牌添加到你的手牌。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "每当你打出一张攻击牌时，将一张随机攻击牌添加到你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "3 → 2"
+      }
+    ],
+    "summary": "费用 3 → 2",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "FASTEN",
+    "name": "勒紧",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "从“防御”牌中额外获得4点格挡。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "从“防御”牌中额外获得6点格挡。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "从“防御”牌中额外获得6点格挡。"
+      }
+    ],
+    "summary": "效果 从“防御”牌中额外获得6点格挡。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "DAGGER_SPRAY",
+    "name": "匕首雨",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "对所有敌人造成4点伤害两次。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "对所有敌人造成6点伤害两次。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+2"
+      }
+    ],
+    "summary": "伤害 +2",
+    "source": "imported",
+    "note": "每段伤害均提高，作用于所有敌人。"
+  },
+  {
+    "id": "GRAND_FINALE",
+    "name": "华丽收场",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "只有当你的抽牌堆中没有牌时才能打出。对所有敌人造成60点伤害。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "只有当你的抽牌堆中没有牌时才能打出。对所有敌人造成75点伤害。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+15"
+      }
+    ],
+    "summary": "伤害 +15",
+    "source": "imported",
+    "note": "仍需抽牌堆为空才能使用。"
+  },
+  {
+    "id": "COORDINATE",
+    "name": "协同配合",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在本回合给予其他玩家5点力量。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在本回合给予其他玩家8点力量。"
+    },
+    "changes": [
+      {
+        "field": "strength",
+        "label": "力量",
+        "value": "+3"
+      }
+    ],
+    "summary": "力量 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "SUPPRESS",
+    "name": "压制",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "固有"
+      ],
+      "description": "造成11点伤害。\n给予3层虚弱。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "固有"
+      ],
+      "description": "造成17点伤害。\n给予5层虚弱。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+6"
+      },
+      {
+        "field": "weak",
+        "label": "虚弱",
+        "value": "+2"
+      }
+    ],
+    "summary": "伤害 +6 · 虚弱 +2",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "SQUASH",
+    "name": "压扁",
+    "pool": "event",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成10点伤害。\n给予2层易伤。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成12点伤害。\n给予3层易伤。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+2"
+      },
+      {
+        "field": "vulnerable",
+        "label": "易伤",
+        "value": "+1"
+      }
+    ],
+    "summary": "伤害 +2 · 易伤 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "TAG_TEAM",
+    "name": "双打组合",
+    "pool": "colorless",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "造成11点伤害。\n其他玩家的下一张攻击牌将在该名敌人身上额外生效一次。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "造成15点伤害。\n其他玩家的下一张攻击牌将在该名敌人身上额外生效一次。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+4"
+      }
+    ],
+    "summary": "伤害 +4",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "DUAL_WIELD",
+    "name": "双持",
+    "pool": "event",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "选择一张攻击牌或能力牌。将该牌的一张复制品加入你的手牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "选择一张攻击牌或能力牌。将该牌的2张复制品加入你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "cards",
+        "label": "复制",
+        "value": "+1"
+      }
+    ],
+    "summary": "复制 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "DISCOVERY",
+    "name": "发现",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "从3张随机牌中选择1张加入你的手牌。这张牌在本回合可以免费打出。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "从3张随机牌中选择1张加入你的手牌。这张牌在本回合可以免费打出。"
+    },
+    "changes": [
+      {
+        "field": "remove_exhaust",
+        "label": "移除",
+        "value": "消耗"
+      }
+    ],
+    "summary": "移除 消耗",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "BACKFLIP",
+    "name": "后空翻",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得5点格挡。\n抽2张牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得8点格挡。\n抽2张牌。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+3"
+      }
+    ],
+    "summary": "格挡 +3",
+    "source": "imported",
+    "note": "只提高格挡，抽牌数量不变。"
+  },
+  {
+    "id": "SOVEREIGN_BLADE",
+    "name": "君王之剑",
+    "pool": "token",
+    "before": {
+      "cost": 2,
+      "keywords": [
+        "保留"
+      ],
+      "description": "造成10点伤害。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [
+        "保留"
+      ],
+      "description": "造成10点伤害。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "2 → 1"
+      }
+    ],
+    "summary": "费用 2 → 1",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "WHISTLE",
+    "name": "吹哨",
+    "pool": "event",
+    "before": {
+      "cost": 2,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "造成33点伤害。\n击晕该敌人。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "造成44点伤害。\n击晕该敌人。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+11"
+      }
+    ],
+    "summary": "伤害 +11",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "BUBBLE_BUBBLE",
+    "name": "咕嘟冒泡",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "如果敌方拥有中毒，则给予9层中毒。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "如果敌方拥有中毒，则给予12层中毒。"
+    },
+    "changes": [
+      {
+        "field": "poison",
+        "label": "中毒",
+        "value": "+3"
+      }
+    ],
+    "summary": "中毒 +3",
+    "source": "imported",
+    "note": "需要目标已经中毒。"
+  },
+  {
+    "id": "PECK",
+    "name": "啄击",
+    "pool": "event",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成2点伤害3次。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成2点伤害4次。"
+    },
+    "changes": [
+      {
+        "field": "repeat",
+        "label": "次数",
+        "value": "+1"
+      }
+    ],
+    "summary": "次数 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "ECHOING_SLASH",
+    "name": "回响斩击",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "对所有敌人造成10点伤害。\n每有一名敌人被击杀，就重复此效果。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "对所有敌人造成13点伤害。\n每有一名敌人被击杀，就重复此效果。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+3"
+      }
+    ],
+    "summary": "伤害 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "EQUILIBRIUM",
+    "name": "均衡",
+    "pool": "colorless",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "获得13点格挡。\n在本回合保留你的手牌。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "获得16点格挡。\n在本回合保留你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+3"
+      }
+    ],
+    "summary": "格挡 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "TORIC_TOUGHNESS",
+    "name": "坚韧之环",
+    "pool": "event",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "获得5点格挡。\n在接下来的2个回合开始时，获得5点格挡。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "获得7点格挡。\n在接下来的2个回合开始时，获得7点格挡。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+2"
+      }
+    ],
+    "summary": "格挡 +2",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "STACK",
+    "name": "堆栈",
+    "pool": "event",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得等量于与你当前弃牌堆中牌数的格挡值。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得等量于与你当前弃牌堆中牌数+3的格挡值。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "获得等量于与你当前弃牌堆中牌数+3的格挡值。"
+      }
+    ],
+    "summary": "效果 获得等量于与你当前弃牌堆中牌数+3的格挡值。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "BLADE_OF_INK",
+    "name": "墨之刃",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "添加2张墨影小刀到你的手牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "添加3张墨影小刀到你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "cards",
+        "label": "墨影小刀",
+        "value": "+1"
+      }
+    ],
+    "summary": "墨影小刀 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "DISTRACTION",
+    "name": "声东击西",
+    "pool": "event",
+    "before": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "将一张随机技能牌添加到你的手牌中。这张牌在本回合内可以免费打出。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "将一张随机技能牌添加到你的手牌中。这张牌在本回合内可以免费打出。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "1 → 0"
+      }
+    ],
+    "summary": "费用 1 → 0",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "NIGHTMARE",
+    "name": "夜魇",
+    "pool": "silent",
+    "before": {
+      "cost": 3,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "选择一张牌。\n在下个回合将这张牌的3张复制品加入你的手牌。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "选择一张牌。\n在下个回合将这张牌的3张复制品加入你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "3 → 2"
+      }
+    ],
+    "summary": "费用 3 → 2",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "JACKPOT",
+    "name": "大奖",
+    "pool": "colorless",
+    "before": {
+      "cost": 3,
+      "keywords": [],
+      "description": "造成25点伤害。\n将3张随机0[energy:1]的牌加入你的手牌。"
+    },
+    "after": {
+      "cost": 3,
+      "keywords": [],
+      "description": "造成30点伤害。\n将3张随机升级过的0[energy:1]的牌加入你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+5"
+      },
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "造成30点伤害。\n将3张随机升级过的0[energy:1]的牌加入你的手牌。"
+      }
+    ],
+    "summary": "伤害 +5 · 效果 造成30点伤害。\n将3张随机升级过的0[energy:1]的牌加入你的手牌。",
+    "source": "imported",
+    "note": "同时提高伤害并将生成的随机牌改为升级牌。"
+  },
+  {
+    "id": "ANOINTED",
+    "name": "天选",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "将你抽牌堆中的所有稀有牌放入你的手牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [
+        "消耗",
+        "保留"
+      ],
+      "description": "将你抽牌堆中的所有稀有牌放入你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "add_retain",
+        "label": "新增",
+        "value": "保留"
+      }
+    ],
+    "summary": "新增 保留",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "FLANKING",
+    "name": "夹击",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "一名敌人在本回合受到的来自其他玩家的攻击伤害翻倍。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "一名敌人在本回合受到的来自其他玩家的攻击伤害翻倍。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "2 → 1"
+      }
+    ],
+    "summary": "费用 2 → 1",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "FINESSE",
+    "name": "妙计",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "获得4点格挡。\n抽1张牌。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "获得7点格挡。\n抽1张牌。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+3"
+      }
+    ],
+    "summary": "格挡 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "BULLET_TIME",
+    "name": "子弹时间",
+    "pool": "silent",
+    "before": {
+      "cost": 3,
+      "keywords": [],
+      "description": "你在本回合内不能再抽牌。你手牌中的所有牌在本回合免费打出。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "你在本回合内不能再抽牌。你手牌中的所有牌在本回合免费打出。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "3 → 2"
+      }
+    ],
+    "summary": "费用 3 → 2",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "THE_GAMBIT",
+    "name": "孤注一掷",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "获得50点格挡。\n如果你在本场战斗中受到未被格挡的攻击伤害，则立刻死亡。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "获得75点格挡。\n如果你在本场战斗中受到未被格挡的攻击伤害，则立刻死亡。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+25"
+      }
+    ],
+    "summary": "格挡 +25",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "ABUNDANCE",
+    "name": "富足",
+    "pool": "event",
+    "before": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "从3张升级过的能力牌中选择1张加入你的手牌。这张牌在本回合可以免费打出。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "从3张升级过的能力牌中选择1张加入你的手牌。这张牌在本回合可以免费打出。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "1 → 0"
+      }
+    ],
+    "summary": "费用 1 → 0",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "SHIV",
+    "name": "小刀",
+    "pool": "token",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "造成4点伤害。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "造成6点伤害。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+2"
+      }
+    ],
+    "summary": "伤害 +2",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "PIERCING_WAIL",
+    "name": "尖啸",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "所有敌人在本回合失去6点力量。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "所有敌人在本回合失去8点力量。"
+    },
+    "changes": [
+      {
+        "field": "strengthloss",
+        "label": "力量削减",
+        "value": "+2"
+      }
+    ],
+    "summary": "力量削减 +2",
+    "source": "imported",
+    "note": "仅本回合削减敌方力量，多段攻击受影响更明显。"
+  },
+  {
+    "id": "GIANT_ROCK",
+    "name": "巨石",
+    "pool": "token",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成20点伤害。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成24点伤害。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+4"
+      }
+    ],
+    "summary": "伤害 +4",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "ENTRENCH",
+    "name": "巩固",
+    "pool": "event",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "将你当前的格挡翻倍。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "将你当前的格挡翻倍。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "2 → 1"
+      }
+    ],
+    "summary": "费用 2 → 1",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "BEACON_OF_HOPE",
+    "name": "希望灯塔",
+    "pool": "colorless",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "每当你在你的回合获得格挡时，其他玩家获得相应一半的格挡。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [
+        "固有"
+      ],
+      "description": "每当你在你的回合获得格挡时，其他玩家获得相应一半的格挡。"
+    },
+    "changes": [
+      {
+        "field": "add_innate",
+        "label": "新增",
+        "value": "固有"
+      }
+    ],
+    "summary": "新增 固有",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "POISONED_STAB",
+    "name": "带毒刺击",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成6点伤害。\n给予3层中毒。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成8点伤害。\n给予4层中毒。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+2"
+      },
+      {
+        "field": "poison",
+        "label": "中毒",
+        "value": "+1"
+      }
+    ],
+    "summary": "伤害 +2 · 中毒 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "PHANTOM_BLADES",
+    "name": "幻影之刃",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "小刀获得保留。\n你在每回合打出的第一张小刀额外造成9点伤害。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "小刀获得保留。\n你在每回合打出的第一张小刀额外造成12点伤害。"
+    },
+    "changes": [
+      {
+        "field": "phantombladespower",
+        "label": "首把小刀额外伤害",
+        "value": "+3"
+      }
+    ],
+    "summary": "首把小刀额外伤害 +3",
+    "source": "imported",
+    "note": "只强化每回合第一把小刀，需要小刀来源。"
+  },
+  {
+    "id": "WRAITH_FORM",
+    "name": "幽魂形态",
+    "pool": "silent",
+    "before": {
+      "cost": 3,
+      "keywords": [],
+      "description": "获得2无实体。\n在你的回合开始时，失去1点敏捷。"
+    },
+    "after": {
+      "cost": 3,
+      "keywords": [],
+      "description": "获得3无实体。\n在你的回合开始时，失去1点敏捷。"
+    },
+    "changes": [
+      {
+        "field": "intangiblepower",
+        "label": "无实体",
+        "value": "+1"
+      }
+    ],
+    "summary": "无实体 +1",
+    "source": "imported",
+    "note": "无实体持续时间增加，失去敏捷的代价仍然存在。"
+  },
+  {
+    "id": "PANIC_BUTTON",
+    "name": "应急按钮",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "获得30点格挡。\n你在接下来的2回合内无法再从卡牌中获得格挡。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "获得40点格挡。\n你在接下来的2回合内无法再从卡牌中获得格挡。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+10"
+      }
+    ],
+    "summary": "格挡 +10",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "PROLONG",
+    "name": "延伸",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "在下个回合获得等量于你当前格挡值的格挡。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "在下个回合获得等量于你当前格挡值的格挡。"
+    },
+    "changes": [
+      {
+        "field": "remove_exhaust",
+        "label": "移除",
+        "value": "消耗"
+      }
+    ],
+    "summary": "移除 消耗",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "ENLIGHTENMENT",
+    "name": "开悟",
+    "pool": "event",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "在这个回合，你当前手牌中所有牌的耗能降低至1。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "在这场战斗，你当前手牌中所有牌的耗能降低至1。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "在这场战斗，你当前手牌中所有牌的耗能降低至1。"
+      }
+    ],
+    "summary": "效果 在这场战斗，你当前手牌中所有牌的耗能降低至1。",
+    "source": "imported",
+    "note": "降费持续时间从当前回合延长至本场战斗，作用对象仍为当前手牌。"
+  },
+  {
+    "id": "BYRD_SWOOP",
+    "name": "异鸟扑击",
+    "pool": "event",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "造成14点伤害。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "造成18点伤害。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+4"
+      }
+    ],
+    "summary": "伤害 +4",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "REBOUND",
+    "name": "弹回",
+    "pool": "event",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成9点伤害。\n将你在本回合打出的下一张牌放置到你的抽牌堆顶部。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成12点伤害。\n将你在本回合打出的下一张牌放置到你的抽牌堆顶部。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+3"
+      }
+    ],
+    "summary": "伤害 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "BOUNCING_FLASK",
+    "name": "弹跳药瓶",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "随机给予敌人3层中毒3次。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "随机给予敌人3层中毒4次。"
+    },
+    "changes": [
+      {
+        "field": "repeat",
+        "label": "次数",
+        "value": "+1"
+      }
+    ],
+    "summary": "次数 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "MIND_BLAST",
+    "name": "心灵震慑",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [
+        "固有"
+      ],
+      "description": "造成你抽牌堆中剩余牌数的伤害。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "固有"
+      ],
+      "description": "造成你抽牌堆中剩余牌数的伤害。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "1 → 0"
+      }
+    ],
+    "summary": "费用 1 → 0",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "RESTLESSNESS",
+    "name": "心神不宁",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "保留"
+      ],
+      "description": "如果你的手牌为空，则抽2张牌并获得[energy:2]。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "保留"
+      ],
+      "description": "如果你的手牌为空，则抽3张牌并获得[energy:3]。"
+    },
+    "changes": [
+      {
+        "field": "draw",
+        "label": "抽牌",
+        "value": "+1"
+      },
+      {
+        "field": "energy",
+        "label": "能量",
+        "value": "+1"
+      }
+    ],
+    "summary": "抽牌 +1 · 能量 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "TOOLS_OF_THE_TRADE",
+    "name": "必备工具",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在你的回合开始时，抽1张牌，丢弃1张牌。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "在你的回合开始时，抽1张牌，丢弃1张牌。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "1 → 0"
+      }
+    ],
+    "summary": "费用 1 → 0",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "NOSTALGIA",
+    "name": "怀旧",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "每回合首次打出攻击或技能牌时，将其置于你的抽牌堆顶端。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "每回合首次打出攻击或技能牌时，将其置于你的抽牌堆顶端。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "1 → 0"
+      }
+    ],
+    "summary": "费用 1 → 0",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "IMPATIENCE",
+    "name": "急躁",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "如果你的手牌中没有攻击牌，抽2张牌。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "如果你的手牌中没有攻击牌，抽3张牌。"
+    },
+    "changes": [
+      {
+        "field": "draw",
+        "label": "抽牌",
+        "value": "+1"
+      }
+    ],
+    "summary": "抽牌 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "TACTICIAN",
+    "name": "战术大师",
+    "pool": "silent",
+    "before": {
+      "cost": 3,
+      "keywords": [
+        "奇巧"
+      ],
+      "description": "获得[energy:1]。"
+    },
+    "after": {
+      "cost": 3,
+      "keywords": [
+        "奇巧"
+      ],
+      "description": "获得[energy:2]。"
+    },
+    "changes": [
+      {
+        "field": "energy",
+        "label": "能量",
+        "value": "+1"
+      }
+    ],
+    "summary": "能量 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "MASTER_OF_STRATEGY",
+    "name": "战略大师",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "抽3张牌。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "抽4张牌。"
+    },
+    "changes": [
+      {
+        "field": "draw",
+        "label": "抽牌",
+        "value": "+1"
+      }
+    ],
+    "summary": "抽牌 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "HAND_TRICK",
+    "name": "手上技法",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得7点格挡。\n在本回合给你手牌中的一张技能牌添加奇巧。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得10点格挡。\n在本回合给你手牌中的一张技能牌添加奇巧。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+3"
+      }
+    ],
+    "summary": "格挡 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "STRIKE_SILENT",
+    "name": "打击",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成6点伤害。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成9点伤害。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+3"
+      }
+    ],
+    "summary": "伤害 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "LIFT",
+    "name": "托举",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "给另一名玩家11点格挡。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "给另一名玩家16点格挡。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+5"
+      }
+    ],
+    "summary": "格挡 +5",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "LEG_SWEEP",
+    "name": "扫腿",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "给予2层虚弱。\n获得11点格挡。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "给予3层虚弱。\n获得14点格挡。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+3"
+      },
+      {
+        "field": "weak",
+        "label": "虚弱",
+        "value": "+1"
+      }
+    ],
+    "summary": "格挡 +3 · 虚弱 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "SWEEPING_GAZE",
+    "name": "扫荡凝视",
+    "pool": "token",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗",
+        "虚无"
+      ],
+      "description": "奥斯提对随机一名敌人造成10点伤害。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗",
+        "虚无"
+      ],
+      "description": "奥斯提对随机一名敌人造成15点伤害。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "奥斯提对随机一名敌人造成15点伤害。"
+      }
+    ],
+    "summary": "效果 奥斯提对随机一名敌人造成15点伤害。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "DAGGER_THROW",
+    "name": "投掷匕首",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成9点伤害。\n抽1张牌。\n丢弃1张牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成12点伤害。\n抽1张牌。\n丢弃1张牌。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+3"
+      }
+    ],
+    "summary": "伤害 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "OUTMANEUVER",
+    "name": "抢占先机",
+    "pool": "event",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在下个回合获得[energy:2]。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在下个回合获得[energy:3]。"
+    },
+    "changes": [
+      {
+        "field": "energy",
+        "label": "能量",
+        "value": "+1"
+      }
+    ],
+    "summary": "能量 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "HUDDLE_UP",
+    "name": "抱团",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "所有玩家抽2张牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "所有玩家抽3张牌。"
+    },
+    "changes": [
+      {
+        "field": "draw",
+        "label": "抽牌",
+        "value": "+1"
+      }
+    ],
+    "summary": "抽牌 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "MIMIC",
+    "name": "拟态",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "获得等同于另一位玩家格挡值的格挡。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得等同于另一位玩家格挡值的格挡。"
+    },
+    "changes": [
+      {
+        "field": "remove_exhaust",
+        "label": "移除",
+        "value": "消耗"
+      }
+    ],
+    "summary": "移除 消耗",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "INTERCEPT",
+    "name": "拦截",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得9点格挡。\n将本回合所有要对另一名玩家发起的攻击转移到你的身上。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得13点格挡。\n将本回合所有要对另一名玩家发起的攻击转移到你的身上。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+4"
+      }
+    ],
+    "summary": "格挡 +4",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "FISTICUFFS",
+    "name": "拳斗",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成7点伤害。\n获得等量于所造成伤害的格挡。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成9点伤害。\n获得等量于所造成伤害的格挡。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+2"
+      }
+    ],
+    "summary": "伤害 +2",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "SEEKER_STRIKE",
+    "name": "探寻打击",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成9点伤害。\n从抽牌堆的随机3张牌中选择一张加入你的手牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成12点伤害。\n从抽牌堆的随机3张牌中选择一张加入你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+3"
+      }
+    ],
+    "summary": "伤害 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "MAUL",
+    "name": "撕咬",
+    "pool": "event",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成5点伤害两次。\n在这场战斗中，将所有“撕咬”牌的伤害增加2。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成6点伤害两次。\n在这场战斗中，将所有“撕咬”牌的伤害增加3。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+1"
+      },
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "造成6点伤害两次。\n在这场战斗中，将所有“撕咬”牌的伤害增加3。"
+      }
+    ],
+    "summary": "伤害 +1 · 效果 造成6点伤害两次。\n在这场战斗中，将所有“撕咬”牌的伤害增加3。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "REND",
+    "name": "撕碎",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成10点伤害。\n该名敌人身上每有一种负面效果，就额外造成5点伤害。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成10点伤害。\n该名敌人身上每有一种负面效果，就额外造成8点伤害。"
+    },
+    "changes": [
+      {
+        "field": "extradamage",
+        "label": "额外伤害",
+        "value": "+3"
+      },
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "造成10点伤害。\n该名敌人身上每有一种负面效果，就额外造成8点伤害。"
+      }
+    ],
+    "summary": "额外伤害 +3 · 效果 造成10点伤害。\n该名敌人身上每有一种负面效果，就额外造成8点伤害。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "RELAX",
+    "name": "放松",
+    "pool": "event",
+    "before": {
+      "cost": 3,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "获得16点格挡。\n下个回合，抽2张牌并获得[energy:2]。"
+    },
+    "after": {
+      "cost": 3,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "获得18点格挡。\n下个回合，抽3张牌并获得[energy:3]。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+2"
+      },
+      {
+        "field": "draw",
+        "label": "抽牌",
+        "value": "+1"
+      },
+      {
+        "field": "energy",
+        "label": "能量",
+        "value": "+1"
+      }
+    ],
+    "summary": "格挡 +2 · 抽牌 +1 · 能量 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "CLOAK_AND_DAGGER",
+    "name": "斗篷与匕首",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得6点格挡。\n将1张小刀添加到你的手牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得6点格挡。\n将2张小刀添加到你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "cards",
+        "label": "小刀",
+        "value": "+1"
+      }
+    ],
+    "summary": "小刀 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "THRUMMING_HATCHET",
+    "name": "无休手斧",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成11点伤害。\n在你的下个回合开始时，将此卡返回你的手牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成14点伤害。\n在你的下个回合开始时，将此卡返回你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+3"
+      }
+    ],
+    "summary": "伤害 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "INFINITE_BLADES",
+    "name": "无尽刀刃",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在你的回合开始时，在你的手牌中加入1张小刀。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [
+        "固有"
+      ],
+      "description": "在你的回合开始时，在你的手牌中加入1张小刀。"
+    },
+    "changes": [
+      {
+        "field": "add_innate",
+        "label": "新增",
+        "value": "固有"
+      }
+    ],
+    "summary": "新增 固有",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "PREPARED",
+    "name": "早有准备",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "抽1张牌。\n丢弃1张牌。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "抽2张牌。\n丢弃2张牌。"
+    },
+    "changes": [
+      {
+        "field": "draw",
+        "label": "抽牌",
+        "value": "+1"
+      },
+      {
+        "field": "discard",
+        "label": "弃牌",
+        "value": "+1"
+      }
+    ],
+    "summary": "抽牌 +1 · 弃牌 +1",
+    "source": "imported",
+    "note": "多抽 1 张也多弃 1 张，改善筛选，不增加净手牌。"
+  },
+  {
+    "id": "SHADOW_STEP",
+    "name": "暗影步",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "丢弃所有手牌。\n在下个回合，你所有的攻击伤害翻倍。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "丢弃所有手牌。\n在下个回合，你所有的攻击伤害翻倍。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "1 → 0"
+      }
+    ],
+    "summary": "费用 1 → 0",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "EXPOSE",
+    "name": "暴露",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "去除敌人身上的所有格挡值和人工制品。\n并给予2层易伤。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "去除敌人身上的所有格挡值和人工制品。\n并给予3层易伤。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "去除敌人身上的所有格挡值和人工制品。\n并给予3层易伤。"
+      }
+    ],
+    "summary": "效果 去除敌人身上的所有格挡值和人工制品。\n并给予3层易伤。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "HIDDEN_GEM",
+    "name": "未掘宝石",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "你抽牌堆中的一张没有重放的随机牌获得2层重放。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "你抽牌堆中的一张没有重放的随机牌获得3层重放。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "你抽牌堆中的一张没有重放的随机牌获得3层重放。"
+      }
+    ],
+    "summary": "效果 你抽牌堆中的一张没有重放的随机牌获得3层重放。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "REFLEX",
+    "name": "本能反应",
+    "pool": "silent",
+    "before": {
+      "cost": 3,
+      "keywords": [
+        "奇巧"
+      ],
+      "description": "抽2张牌。"
+    },
+    "after": {
+      "cost": 3,
+      "keywords": [
+        "奇巧"
+      ],
+      "description": "抽3张牌。"
+    },
+    "changes": [
+      {
+        "field": "draw",
+        "label": "抽牌",
+        "value": "+1"
+      }
+    ],
+    "summary": "抽牌 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "EXTERMINATE",
+    "name": "杀灭",
+    "pool": "event",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "对所有敌人造成3点伤害4次。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "对所有敌人造成4点伤害4次。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+1"
+      }
+    ],
+    "summary": "伤害 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "ACROBATICS",
+    "name": "杂技",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "抽3张牌。\n丢弃1张牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "抽4张牌。\n丢弃1张牌。"
+    },
+    "changes": [
+      {
+        "field": "draw",
+        "label": "抽牌",
+        "value": "+1"
+      }
+    ],
+    "summary": "抽牌 +1",
+    "source": "imported",
+    "note": "抽牌增加，弃牌仍为 1 张。注意剩余能量和手牌上限。"
+  },
+  {
+    "id": "CATASTROPHE",
+    "name": "横祸",
+    "pool": "colorless",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "从你的抽牌堆中随机打出2张牌。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "从你的抽牌堆中随机打出3张牌。"
+    },
+    "changes": [
+      {
+        "field": "cards",
+        "label": "随机打出",
+        "value": "+1"
+      }
+    ],
+    "summary": "随机打出 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "BLUR",
+    "name": "残影",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得5点格挡。\n你的下一回合开始时格挡不会消失。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得8点格挡。\n你的下一回合开始时格挡不会消失。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+3"
+      }
+    ],
+    "summary": "格挡 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "OUTBREAK",
+    "name": "毒性爆发",
+    "pool": "silent",
+    "before": {
+      "cost": 3,
+      "keywords": [],
+      "description": "给予所有敌人9层中毒。\n立即触发中毒。"
+    },
+    "after": {
+      "cost": 3,
+      "keywords": [],
+      "description": "给予所有敌人12层中毒。\n立即触发中毒。"
+    },
+    "changes": [
+      {
+        "field": "poison",
+        "label": "中毒",
+        "value": "+3"
+      }
+    ],
+    "summary": "中毒 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "NOXIOUS_FUMES",
+    "name": "毒雾",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在你的回合开始时，给予所有敌人2层中毒。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在你的回合开始时，给予所有敌人3层中毒。"
+    },
+    "changes": [
+      {
+        "field": "poisonperturn",
+        "label": "每回合中毒",
+        "value": "+1"
+      }
+    ],
+    "summary": "每回合中毒 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "ETERNAL_ARMOR",
+    "name": "永恒铠甲",
+    "pool": "colorless",
+    "before": {
+      "cost": 3,
+      "keywords": [],
+      "description": "获得9层覆甲。"
+    },
+    "after": {
+      "cost": 3,
+      "keywords": [],
+      "description": "获得12层覆甲。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "获得12层覆甲。"
+      }
+    ],
+    "summary": "效果 获得12层覆甲。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "BOLAS",
+    "name": "流星锤",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "造成3点伤害。\n在你的下个回合开始时，将此卡返回你的手牌。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "造成4点伤害。\n在你的下个回合开始时，将此卡返回你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+1"
+      }
+    ],
+    "summary": "伤害 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "ENVENOM",
+    "name": "涂毒",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "每有一次攻击造成未被格挡的伤害，就给予1层中毒。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "每有一次攻击造成未被格挡的伤害，就给予2层中毒。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "每有一次攻击造成未被格挡的伤害，就给予2层中毒。"
+      }
+    ],
+    "summary": "效果 每有一次攻击造成未被格挡的伤害，就给予2层中毒。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "NEOWS_FURY",
+    "name": "涅奥之怒",
+    "pool": "event",
+    "before": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "造成10点伤害。\n将你弃牌堆中的至多2张牌放入你的手牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "造成14点伤害。\n将你弃牌堆中的至多3张牌放入你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+4"
+      },
+      {
+        "field": "cards",
+        "label": "弃牌回收",
+        "value": "+1"
+      }
+    ],
+    "summary": "伤害 +4 · 弃牌回收 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "FADE",
+    "name": "消影",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "保留"
+      ],
+      "description": "另一名玩家在本回合获得6点敏捷。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "保留"
+      ],
+      "description": "另一名玩家在本回合获得9点敏捷。"
+    },
+    "changes": [
+      {
+        "field": "dexterity",
+        "label": "敏捷",
+        "value": "+3"
+      }
+    ],
+    "summary": "敏捷 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "THINKING_AHEAD",
+    "name": "深谋远虑",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "抽2张牌。\n将手牌中的一张牌放到你的抽牌堆的顶端。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "抽2张牌。\n将手牌中的一张牌放到你的抽牌堆的顶端。"
+    },
+    "changes": [
+      {
+        "field": "remove_exhaust",
+        "label": "移除",
+        "value": "消耗"
+      }
+    ],
+    "summary": "移除 消耗",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "ROLLING_BOULDER",
+    "name": "滚石",
+    "pool": "colorless",
+    "before": {
+      "cost": 3,
+      "keywords": [],
+      "description": "在你的回合开始时，对所有敌人造成5点伤害，然后将该伤害增加5点。"
+    },
+    "after": {
+      "cost": 3,
+      "keywords": [],
+      "description": "在你的回合开始时，对所有敌人造成10点伤害，然后将该伤害增加5点。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "在你的回合开始时，对所有敌人造成10点伤害，然后将该伤害增加5点。"
+      }
+    ],
+    "summary": "效果 在你的回合开始时，对所有敌人造成10点伤害，然后将该伤害增加5点。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "SCRAWL",
+    "name": "潦草急就",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "抽牌直到抽满手牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [
+        "消耗",
+        "保留"
+      ],
+      "description": "抽牌直到抽满手牌。"
+    },
+    "changes": [
+      {
+        "field": "add_retain",
+        "label": "新增",
+        "value": "保留"
+      }
+    ],
+    "summary": "新增 保留",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "APPARITION",
+    "name": "灵体",
+    "pool": "event",
+    "before": {
+      "cost": 1,
+      "keywords": [
+        "消耗",
+        "虚无"
+      ],
+      "description": "获得1层无实体。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "获得1层无实体。"
+    },
+    "changes": [
+      {
+        "field": "remove_ethereal",
+        "label": "移除",
+        "value": "虚无"
+      }
+    ],
+    "summary": "移除 虚无",
+    "source": "unchangedText",
+    "note": "移除虚无，仍然消耗。"
+  },
+  {
+    "id": "FOOTWORK",
+    "name": "灵动步法",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得2点敏捷。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得3点敏捷。"
+    },
+    "changes": [
+      {
+        "field": "dexterity",
+        "label": "敏捷",
+        "value": "+1"
+      }
+    ],
+    "summary": "敏捷 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "SOUL",
+    "name": "灵魂",
+    "pool": "token",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "抽2张牌。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "抽3张牌。"
+    },
+    "changes": [
+      {
+        "field": "draw",
+        "label": "抽牌",
+        "value": "+1"
+      }
+    ],
+    "summary": "抽牌 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "THE_BOMB",
+    "name": "炸弹",
+    "pool": "colorless",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "在3回合结束后，对所有敌人造成40点伤害。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "在3回合结束后，对所有敌人造成50点伤害。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "在3回合结束后，对所有敌人造成50点伤害。"
+      }
+    ],
+    "summary": "效果 在3回合结束后，对所有敌人造成50点伤害。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "ALCHEMIZE",
+    "name": "炼制药水",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "获得一瓶随机药水。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "获得一瓶随机药水。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "1 → 0"
+      }
+    ],
+    "summary": "费用 1 → 0",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "ENTROPY",
+    "name": "熵",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在你的回合开始时，变化你手牌中的1张牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [
+        "固有"
+      ],
+      "description": "在你的回合开始时，变化你手牌中的1张牌。"
+    },
+    "changes": [
+      {
+        "field": "add_innate",
+        "label": "新增",
+        "value": "固有"
+      }
+    ],
+    "summary": "新增 固有",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "FUEL",
+    "name": "燃料",
+    "pool": "token",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "获得[energy:1]。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "获得[energy:2]。"
+    },
+    "changes": [
+      {
+        "field": "energy",
+        "label": "能量",
+        "value": "+1"
+      }
+    ],
+    "summary": "能量 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "BURST",
+    "name": "爆发",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在这个回合，你打出的下一张技能牌会被额外打出一次。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在这个回合，你打出的下2张技能牌会被额外打出一次。"
+    },
+    "changes": [
+      {
+        "field": "skills",
+        "label": "技能牌数量",
+        "value": "+1"
+      }
+    ],
+    "summary": "技能牌数量 +1",
+    "source": "derived",
+    "note": "本回合可额外打出的技能牌数量从 1 张变为 2 张。需要有第二张可用技能。"
+  },
+  {
+    "id": "RIP_AND_TEAR",
+    "name": "狂乱撕扯",
+    "pool": "event",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "随机对敌人造成7点伤害两次。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "随机对敌人造成9点伤害两次。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+2"
+      }
+    ],
+    "summary": "伤害 +2",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "BEAT_DOWN",
+    "name": "狠揍",
+    "pool": "colorless",
+    "before": {
+      "cost": 3,
+      "keywords": [],
+      "description": "打出你弃牌堆中的3张随机攻击牌。"
+    },
+    "after": {
+      "cost": 3,
+      "keywords": [],
+      "description": "打出你弃牌堆中的4张随机攻击牌。"
+    },
+    "changes": [
+      {
+        "field": "cards",
+        "label": "随机打出",
+        "value": "+1"
+      }
+    ],
+    "summary": "随机打出 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "THE_HUNT",
+    "name": "狩猎",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "造成10点伤害。\n斩杀时，额外获得一次卡牌奖励。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "造成15点伤害。\n斩杀时，额外获得一次卡牌奖励。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+5"
+      }
+    ],
+    "summary": "伤害 +5",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "EXPERTISE",
+    "name": "独门技术",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "抽2张牌。\n这些牌在本回合获得保留。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "抽3张牌。\n这些牌在本回合获得保留。"
+    },
+    "changes": [
+      {
+        "field": "draw",
+        "label": "抽牌",
+        "value": "+1"
+      }
+    ],
+    "summary": "抽牌 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "PREDATOR",
+    "name": "猎杀者",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "造成15点伤害。\n在下个回合抽2张牌。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "造成20点伤害。\n在下个回合抽2张牌。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+5"
+      }
+    ],
+    "summary": "伤害 +5",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "POUNCE",
+    "name": "猛扑",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "造成14点伤害。\n你的下一张技能牌耗能变为0[energy:1]。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "造成20点伤害。\n你的下一张技能牌耗能变为0[energy:1]。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+6"
+      }
+    ],
+    "summary": "伤害 +6",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "PRODUCTION",
+    "name": "生产制造",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "获得[energy:2]。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "获得[energy:3]。"
+    },
+    "changes": [
+      {
+        "field": "energy",
+        "label": "能量",
+        "value": "+1"
+      }
+    ],
+    "summary": "能量 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "SURVIVOR",
+    "name": "生存者",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得8点格挡。\n丢弃1张牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得11点格挡。\n丢弃1张牌。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+3"
+      }
+    ],
+    "summary": "格挡 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "MAD_SCIENCE",
+    "name": "疯狂科学",
+    "pool": "event",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成12点伤害。\n？？？"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [
+        "固有"
+      ],
+      "description": "造成12点伤害。\n？？？"
+    },
+    "changes": [
+      {
+        "field": "add_innate",
+        "label": "新增",
+        "value": "固有"
+      }
+    ],
+    "summary": "新增 固有",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "FEEDING_FRENZY",
+    "name": "疯狂进食",
+    "pool": "event",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "在本回合内获得5点力量。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "在本回合内获得7点力量。"
+    },
+    "changes": [
+      {
+        "field": "strength",
+        "label": "力量",
+        "value": "+2"
+      }
+    ],
+    "summary": "力量 +2",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "BELIEVE_IN_YOU",
+    "name": "相信着你",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "另一名玩家获得[energy:2]。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "另一名玩家获得[energy:3]。"
+    },
+    "changes": [
+      {
+        "field": "energy",
+        "label": "能量",
+        "value": "+1"
+      }
+    ],
+    "summary": "能量 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "ABRASIVE",
+    "name": "磨蚀",
+    "pool": "silent",
+    "before": {
+      "cost": 3,
+      "keywords": [
+        "奇巧"
+      ],
+      "description": "获得1点敏捷。\n获得4点荆棘。"
+    },
+    "after": {
+      "cost": 3,
+      "keywords": [
+        "奇巧"
+      ],
+      "description": "获得1点敏捷。\n获得6点荆棘。"
+    },
+    "changes": [
+      {
+        "field": "thornspower",
+        "label": "荆棘",
+        "value": "+2"
+      }
+    ],
+    "summary": "荆棘 +2",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "APOTHEOSIS",
+    "name": "神化",
+    "pool": "event",
+    "before": {
+      "cost": 2,
+      "keywords": [
+        "消耗",
+        "固有"
+      ],
+      "description": "升级你的全部卡牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [
+        "消耗",
+        "固有"
+      ],
+      "description": "升级你的全部卡牌。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "2 → 1"
+      }
+    ],
+    "summary": "费用 2 → 1",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "PANACHE",
+    "name": "神气制胜",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "每当你在一回合内打出五张牌时，对所有敌人造成10点伤害。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "每当你在一回合内打出五张牌时，对所有敌人造成14点伤害。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "每当你在一回合内打出五张牌时，对所有敌人造成14点伤害。"
+      }
+    ],
+    "summary": "效果 每当你在一回合内打出五张牌时，对所有敌人造成14点伤害。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "SECRET_TECHNIQUE",
+    "name": "秘密技法",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "从抽牌堆中选择一张技能牌放入你的手牌。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "从抽牌堆中选择一张技能牌放入你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "remove_exhaust",
+        "label": "移除",
+        "value": "消耗"
+      }
+    ],
+    "summary": "移除 消耗",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "SECRET_WEAPON",
+    "name": "秘密武器",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "从抽牌堆中选择一张攻击牌放入你的手牌。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "从抽牌堆中选择一张攻击牌放入你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "remove_exhaust",
+        "label": "移除",
+        "value": "消耗"
+      }
+    ],
+    "summary": "移除 消耗",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "ULTIMATE_STRIKE",
+    "name": "究极打击",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成14点伤害。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成20点伤害。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+6"
+      }
+    ],
+    "summary": "伤害 +6",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "ULTIMATE_DEFEND",
+    "name": "究极防御",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得11点格挡。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得15点格挡。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+4"
+      }
+    ],
+    "summary": "格挡 +4",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "SUCKER_PUNCH",
+    "name": "突然一拳",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成8点伤害。\n给予1层虚弱。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成10点伤害。\n给予2层虚弱。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+2"
+      },
+      {
+        "field": "weak",
+        "label": "虚弱",
+        "value": "+1"
+      }
+    ],
+    "summary": "伤害 +2 · 虚弱 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "SALVO",
+    "name": "箭雨",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成12点伤害。\n在本回合保留你的手牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成16点伤害。\n在本回合保留你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+4"
+      }
+    ],
+    "summary": "伤害 +4",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "ACCURACY",
+    "name": "精准",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "小刀额外造成4点伤害。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "小刀额外造成6点伤害。"
+    },
+    "changes": [
+      {
+        "field": "accuracypower",
+        "label": "小刀伤害",
+        "value": "+2"
+      }
+    ],
+    "summary": "小刀伤害 +2",
+    "source": "imported",
+    "note": "每把小刀的伤害提高，卡组需有小刀来源。"
+  },
+  {
+    "id": "PINPOINT",
+    "name": "精密瞄准",
+    "pool": "silent",
+    "before": {
+      "cost": 3,
+      "keywords": [],
+      "description": "造成15点伤害。\n你在本回合中每打出过一张技能牌，其耗能减少1[energy:1]。"
+    },
+    "after": {
+      "cost": 3,
+      "keywords": [],
+      "description": "造成19点伤害。\n你在本回合中每打出过一张技能牌，其耗能减少1[energy:1]。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+4"
+      }
+    ],
+    "summary": "伤害 +4",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "PRECISE_CUT",
+    "name": "精确切击",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "造成13点伤害。\n你的手牌中每有一张牌，此牌的伤害就降低2点。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "造成16点伤害。\n你的手牌中每有一张牌，此牌的伤害就降低2点。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "基础伤害",
+        "value": "+3"
+      }
+    ],
+    "summary": "基础伤害 +3",
+    "source": "derived",
+    "note": null
+  },
+  {
+    "id": "STRANGLE",
+    "name": "紧勒",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成8点伤害。\n你在这个回合内每出一张牌，该名敌人都会失去2点生命。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成10点伤害。\n你在这个回合内每出一张牌，该名敌人都会失去3点生命。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+2"
+      },
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "造成10点伤害。\n你在这个回合内每出一张牌，该名敌人都会失去3点生命。"
+      }
+    ],
+    "summary": "伤害 +2 · 效果 造成10点伤害。\n你在这个回合内每出一张牌，该名敌人都会失去3点生命。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "FINISHER",
+    "name": "终结技",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在这个回合内每打出过一张攻击牌，就造成6点伤害一次。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在这个回合内每打出过一张攻击牌，就造成8点伤害一次。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+2"
+      }
+    ],
+    "summary": "伤害 +2",
+    "source": "imported",
+    "note": "每次命中的收益取决于本回合之前打出的攻击牌数。"
+  },
+  {
+    "id": "SERPENT_FORM",
+    "name": "群蛇形态",
+    "pool": "silent",
+    "before": {
+      "cost": 3,
+      "keywords": [],
+      "description": "你每打出一张牌，就对随机一名敌人造成4点伤害。"
+    },
+    "after": {
+      "cost": 3,
+      "keywords": [],
+      "description": "你每打出一张牌，就对随机一名敌人造成6点伤害。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "你每打出一张牌，就对随机一名敌人造成6点伤害。"
+      }
+    ],
+    "summary": "效果 你每打出一张牌，就对随机一名敌人造成6点伤害。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "GANG_UP",
+    "name": "群起攻之",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成5点伤害。\n本回合其他玩家每攻击过一次该敌人，该牌造成的伤害就额外增加5点。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成5点伤害。\n本回合其他玩家每攻击过一次该敌人，该牌造成的伤害就额外增加7点。"
+    },
+    "changes": [
+      {
+        "field": "extradamage",
+        "label": "额外伤害",
+        "value": "+2"
+      }
+    ],
+    "summary": "额外伤害 +2",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "METAMORPHOSIS",
+    "name": "羽化",
+    "pool": "event",
+    "before": {
+      "cost": 2,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "在你的抽牌堆中加入3张随机攻击牌。它们在本场战斗中可以被免费打出。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "在你的抽牌堆中加入5张随机攻击牌。它们在本场战斗中可以被免费打出。"
+    },
+    "changes": [
+      {
+        "field": "cards",
+        "label": "生成攻击牌",
+        "value": "+2"
+      }
+    ],
+    "summary": "生成攻击牌 +2",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "FLICK_FLACK",
+    "name": "翻越撑击",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [
+        "奇巧"
+      ],
+      "description": "对所有敌人造成7点伤害。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [
+        "奇巧"
+      ],
+      "description": "对所有敌人造成9点伤害。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+2"
+      }
+    ],
+    "summary": "伤害 +2",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "ADRENALINE",
+    "name": "肾上腺素",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "获得[energy:1]。\n抽2张牌。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "获得[energy:2]。\n抽2张牌。"
+    },
+    "changes": [
+      {
+        "field": "energy",
+        "label": "能量",
+        "value": "+1"
+      }
+    ],
+    "summary": "能量 +1",
+    "source": "imported",
+    "note": "只增加能量，抽牌数量不变。"
+  },
+  {
+    "id": "BACKSTAB",
+    "name": "背刺",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗",
+        "固有"
+      ],
+      "description": "造成11点伤害。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗",
+        "固有"
+      ],
+      "description": "造成15点伤害。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+4"
+      }
+    ],
+    "summary": "伤害 +4",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "CORROSIVE_WAVE",
+    "name": "腐蚀波",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "打出此牌后，你在本回合每抽到一张牌，就给予所有敌人2层中毒。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "打出此牌后，你在本回合每抽到一张牌，就给予所有敌人3层中毒。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "打出此牌后，你在本回合每抽到一张牌，就给予所有敌人3层中毒。"
+      }
+    ],
+    "summary": "效果 打出此牌后，你在本回合每抽到一张牌，就给予所有敌人3层中毒。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "AUTOMATION",
+    "name": "自动化",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "你每抽10张牌，获得[energy:1]。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "你每抽10张牌，获得[energy:1]。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "1 → 0"
+      }
+    ],
+    "summary": "费用 1 → 0",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "BRIGHTEST_FLAME",
+    "name": "至亮之焰",
+    "pool": "event",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "获得[energy:2]。\n抽2张牌。\n失去2点最大生命。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "获得[energy:3]。\n抽3张牌。\n失去2点最大生命。"
+    },
+    "changes": [
+      {
+        "field": "energy",
+        "label": "能量",
+        "value": "+1"
+      },
+      {
+        "field": "draw",
+        "label": "抽牌",
+        "value": "+1"
+      }
+    ],
+    "summary": "能量 +1 · 抽牌 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "DEADLY_POISON",
+    "name": "致命毒药",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "给予5层中毒。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "给予7层中毒。"
+    },
+    "changes": [
+      {
+        "field": "poison",
+        "label": "中毒",
+        "value": "+2"
+      }
+    ],
+    "summary": "中毒 +2",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "JACK_OF_ALL_TRADES",
+    "name": "花样百出",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "将1张随机无色牌加入你的手牌。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "将2张随机无色牌加入你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "cards",
+        "label": "生成无色牌",
+        "value": "+1"
+      }
+    ],
+    "summary": "生成无色牌 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "MALAISE",
+    "name": "萎靡",
+    "pool": "silent",
+    "before": {
+      "cost": "X",
+      "keywords": [
+        "消耗"
+      ],
+      "description": "敌人失去X点力量。给予X层虚弱。"
+    },
+    "after": {
+      "cost": "X",
+      "keywords": [
+        "消耗"
+      ],
+      "description": "敌人失去X+1点力量。给予X+1层虚弱。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "敌人失去X+1点力量。给予X+1层虚弱。"
+      }
+    ],
+    "summary": "效果 敌人失去X+1点力量。给予X+1层虚弱。",
+    "source": "imported",
+    "note": "力量削减和虚弱都从 X 变为 X+1，零能量也有效果。"
+  },
+  {
+    "id": "SNAKEBITE",
+    "name": "蛇咬",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [
+        "保留"
+      ],
+      "description": "给予7层中毒。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [
+        "保留"
+      ],
+      "description": "给予10层中毒。"
+    },
+    "changes": [
+      {
+        "field": "poison",
+        "label": "中毒",
+        "value": "+3"
+      }
+    ],
+    "summary": "中毒 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "MIRAGE",
+    "name": "蜃景",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "获得等量于所有敌人中毒层数总和的格挡。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得等量于所有敌人中毒层数总和的格挡。"
+    },
+    "changes": [
+      {
+        "field": "remove_exhaust",
+        "label": "移除",
+        "value": "消耗"
+      }
+    ],
+    "summary": "移除 消耗",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "SHADOWMELD",
+    "name": "融入暗影",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "本回合你获得的格挡值翻倍。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "本回合你获得的格挡值翻倍。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "1 → 0"
+      }
+    ],
+    "summary": "费用 1 → 0",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "UP_MY_SLEEVE",
+    "name": "袖里乾坤",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "将3张小刀加入你的手牌。\n这张牌的耗能减少1。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "将4张小刀加入你的手牌。\n这张牌的耗能减少1。"
+    },
+    "changes": [
+      {
+        "field": "cards",
+        "label": "小刀",
+        "value": "+1"
+      }
+    ],
+    "summary": "小刀 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "UNTOUCHABLE",
+    "name": "触不可及",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [
+        "奇巧"
+      ],
+      "description": "获得6点格挡。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [
+        "奇巧"
+      ],
+      "description": "获得9点格挡。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+3"
+      }
+    ],
+    "summary": "格挡 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "ACCELERANT",
+    "name": "触媒",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "中毒会额外触发1次。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "中毒会额外触发2次。"
+    },
+    "changes": [
+      {
+        "field": "accelerant",
+        "label": "额外中毒触发",
+        "value": "+1"
+      }
+    ],
+    "summary": "额外中毒触发 +1",
+    "source": "imported",
+    "note": "强化中毒触发次数，需要中毒来源。"
+  },
+  {
+    "id": "WELL_LAID_PLANS",
+    "name": "计划妥当",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "在你的回合结束时，你不再丢弃你的手牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "在你的回合结束时，你不再丢弃你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "2 → 1"
+      }
+    ],
+    "summary": "费用 2 → 1",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "STRATAGEM",
+    "name": "计策",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "每当你的抽牌堆打乱洗牌时，选择一张牌放入你的手牌。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "每当你的抽牌堆打乱洗牌时，选择一张牌放入你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "1 → 0"
+      }
+    ],
+    "summary": "费用 1 → 0",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "CALCULATED_GAMBLE",
+    "name": "计算下注",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "丢弃你的所有手牌,\n然后抽相同数量的牌。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗",
+        "保留"
+      ],
+      "description": "丢弃你的所有手牌,\n然后抽相同数量的牌。"
+    },
+    "changes": [
+      {
+        "field": "add_retain",
+        "label": "新增",
+        "value": "保留"
+      }
+    ],
+    "summary": "新增 保留",
+    "source": "unchangedText",
+    "note": "新增保留，仍然消耗。可以等待合适的手牌再换牌。"
+  },
+  {
+    "id": "WISH",
+    "name": "许愿",
+    "pool": "event",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "将你抽牌堆中的一张牌放入你的手牌。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗",
+        "保留"
+      ],
+      "description": "将你抽牌堆中的一张牌放入你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "add_retain",
+        "label": "新增",
+        "value": "保留"
+      }
+    ],
+    "summary": "新增 保留",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "CONCOCT",
+    "name": "调制",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "选择另一名玩家，他在本回合内造成未被格挡的伤害时，给予3层中毒。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "选择另一名玩家，他在本回合内造成未被格挡的伤害时，给予4层中毒。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "选择另一名玩家，他在本回合内造成未被格挡的伤害时，给予4层中毒。"
+      }
+    ],
+    "summary": "效果 选择另一名玩家，他在本回合内造成未被格挡的伤害时，给予4层中毒。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "MASTER_PLANNER",
+    "name": "谋划专家",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "当你打出技能牌时，该牌获得奇巧。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "当你打出技能牌时，该牌获得奇巧。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "2 → 1"
+      }
+    ],
+    "summary": "费用 2 → 1",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "MURDER",
+    "name": "谋杀",
+    "pool": "silent",
+    "before": {
+      "cost": 3,
+      "keywords": [],
+      "description": "造成1点伤害。\n你在本场战斗中每抽过一张牌，此牌就额外造成1点伤害。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "造成1点伤害。\n你在本场战斗中每抽过一张牌，此牌就额外造成1点伤害。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "3 → 2"
+      }
+    ],
+    "summary": "费用 3 → 2",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "HAND_OF_GREED",
+    "name": "贪婪之手",
+    "pool": "colorless",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "造成20点伤害。\n斩杀时，获得20金币。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "造成25点伤害。\n斩杀时，获得25金币。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+5"
+      },
+      {
+        "field": "gold",
+        "label": "金币",
+        "value": "+5"
+      }
+    ],
+    "summary": "伤害 +5 · 金币 +5",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "TRACKING",
+    "name": "跟踪",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "处于虚弱状态的敌人受到的攻击伤害增加50%。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "处于虚弱状态的敌人受到的攻击伤害增加50%。"
+    },
+    "changes": [
+      {
+        "field": "cost",
+        "label": "费用",
+        "value": "2 → 1"
+      }
+    ],
+    "summary": "费用 2 → 1",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "VOLLEY",
+    "name": "连射",
+    "pool": "colorless",
+    "before": {
+      "cost": "X",
+      "keywords": [],
+      "description": "随机对敌人造成10点伤害X次。"
+    },
+    "after": {
+      "cost": "X",
+      "keywords": [],
+      "description": "随机对敌人造成14点伤害X次。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+4"
+      }
+    ],
+    "summary": "伤害 +4",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "RICOCHET",
+    "name": "连续反弹",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [
+        "奇巧"
+      ],
+      "description": "随机对敌人造成3点伤害4次。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [
+        "奇巧"
+      ],
+      "description": "随机对敌人造成3点伤害5次。"
+    },
+    "changes": [
+      {
+        "field": "repeat",
+        "label": "次数",
+        "value": "+1"
+      }
+    ],
+    "summary": "次数 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "HAZE",
+    "name": "迷雾",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "给予所有敌人4层中毒和1层虚弱。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "给予所有敌人6层中毒和2层虚弱。"
+    },
+    "changes": [
+      {
+        "field": "poison",
+        "label": "中毒",
+        "value": "+2"
+      },
+      {
+        "field": "weak",
+        "label": "虚弱",
+        "value": "+1"
+      }
+    ],
+    "summary": "中毒 +2 · 虚弱 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "ESCAPE_PLAN",
+    "name": "逃脱计划",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "抽1张牌。\n如果抽到的是技能牌，则获得3点格挡。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "抽1张牌。\n如果抽到的是技能牌，则获得5点格挡。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+2"
+      }
+    ],
+    "summary": "格挡 +2",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "SPEEDSTER",
+    "name": "速行者",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "每当你在回合进行中抽到一张牌时，对所有敌人造成2点伤害。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [
+        "固有"
+      ],
+      "description": "每当你在回合进行中抽到一张牌时，对所有敌人造成2点伤害。"
+    },
+    "changes": [
+      {
+        "field": "add_innate",
+        "label": "新增",
+        "value": "固有"
+      }
+    ],
+    "summary": "新增 固有",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "GOLD_AXE",
+    "name": "金斧",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成本场战斗中所打出牌数的伤害。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [
+        "保留"
+      ],
+      "description": "造成本场战斗中所打出牌数的伤害。"
+    },
+    "changes": [
+      {
+        "field": "add_retain",
+        "label": "新增",
+        "value": "保留"
+      }
+    ],
+    "summary": "新增 保留",
+    "source": "unchangedText",
+    "note": null
+  },
+  {
+    "id": "STORM_OF_STEEL",
+    "name": "钢铁风暴",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "丢弃所有手牌。\n每丢弃一张牌，就将一张小刀添加至你的手牌。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "丢弃所有手牌。\n每丢弃一张牌，就将一张小刀+添加至你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "丢弃所有手牌。\n每丢弃一张牌，就将一张小刀+添加至你的手牌。"
+      }
+    ],
+    "summary": "效果 丢弃所有手牌。\n每丢弃一张牌，就将一张小刀+添加至你的手牌。",
+    "source": "imported",
+    "note": "生成升级小刀，数量仍取决于弃掉的手牌。"
+  },
+  {
+    "id": "CALTROPS",
+    "name": "铁蒺藜",
+    "pool": "event",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "每当你被攻击时，对攻击者造成3点伤害。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "每当你被攻击时，对攻击者造成5点伤害。"
+    },
+    "changes": [
+      {
+        "field": "thornspower",
+        "label": "荆棘",
+        "value": "+2"
+      }
+    ],
+    "summary": "荆棘 +2",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "MEMENTO_MORI",
+    "name": "铭记死亡",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成9点伤害。\n本回合每丢弃过一张牌，则增加4点额外伤害。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成9点伤害。\n本回合每丢弃过一张牌，则增加5点额外伤害。"
+    },
+    "changes": [
+      {
+        "field": "extradamage",
+        "label": "额外伤害",
+        "value": "+1"
+      },
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "造成9点伤害。\n本回合每丢弃过一张牌，则增加5点额外伤害。"
+      }
+    ],
+    "summary": "额外伤害 +1 · 效果 造成9点伤害。\n本回合每丢弃过一张牌，则增加5点额外伤害。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "DRAMATIC_ENTRANCE",
+    "name": "闪亮登场",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗",
+        "固有"
+      ],
+      "description": "对所有敌人造成11点伤害。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗",
+        "固有"
+      ],
+      "description": "对所有敌人造成15点伤害。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+4"
+      }
+    ],
+    "summary": "伤害 +4",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "DODGE_AND_ROLL",
+    "name": "闪躲翻滚",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得4点格挡。\n在下个回合，获得4点格挡。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得6点格挡。\n在下个回合，获得6点格挡。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+2"
+      }
+    ],
+    "summary": "格挡 +2",
+    "source": "imported",
+    "note": "本回合和下回合的格挡都提高。"
+  },
+  {
+    "id": "DEFEND_SILENT",
+    "name": "防御",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得5点格挡。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得8点格挡。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+3"
+      }
+    ],
+    "summary": "格挡 +3",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "HIDDEN_DAGGERS",
+    "name": "隐秘匕首",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "丢弃2张牌。\n将2张小刀加入你的手牌。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "丢弃2张牌。\n将2张小刀+加入你的手牌。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "丢弃2张牌。\n将2张小刀+加入你的手牌。"
+      }
+    ],
+    "summary": "效果 丢弃2张牌。\n将2张小刀+加入你的手牌。",
+    "source": "imported",
+    "note": "生成升级小刀，弃牌与生成数量不变。"
+  },
+  {
+    "id": "RALLY",
+    "name": "集结",
+    "pool": "colorless",
+    "before": {
+      "cost": 2,
+      "keywords": [],
+      "description": "所有玩家获得12点格挡。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [],
+      "description": "所有玩家获得17点格挡。"
+    },
+    "changes": [
+      {
+        "field": "block",
+        "label": "格挡",
+        "value": "+5"
+      }
+    ],
+    "summary": "格挡 +5",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "SHOCKWAVE",
+    "name": "震荡波",
+    "pool": "colorless",
+    "before": {
+      "cost": 2,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "给予所有敌人3层虚弱和易伤。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "给予所有敌人5层虚弱和易伤。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "给予所有敌人5层虚弱和易伤。"
+      }
+    ],
+    "summary": "效果 给予所有敌人5层虚弱和易伤。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "PROWESS",
+    "name": "非凡技艺",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得1点力量。\n获得1点敏捷。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "获得2点力量。\n获得2点敏捷。"
+    },
+    "changes": [
+      {
+        "field": "dexterity",
+        "label": "敏捷",
+        "value": "+1"
+      },
+      {
+        "field": "strength",
+        "label": "力量",
+        "value": "+1"
+      }
+    ],
+    "summary": "敏捷 +1 · 力量 +1",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "ANTICIPATE",
+    "name": "预判",
+    "pool": "silent",
+    "before": {
+      "cost": 0,
+      "keywords": [],
+      "description": "在本回合获得2点敏捷。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [],
+      "description": "在本回合获得4点敏捷。"
+    },
+    "changes": [
+      {
+        "field": "dexterity",
+        "label": "敏捷",
+        "value": "+2"
+      }
+    ],
+    "summary": "敏捷 +2",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "SPLASH",
+    "name": "飞溅",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "从3张其他角色的攻击牌中选择1张加入你的手牌。这张牌在本回合免费打出。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "从3张其他角色的升级过的攻击牌中选择1张加入你的手牌。这张牌在本回合免费打出。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "从3张其他角色的升级过的攻击牌中选择1张加入你的手牌。这张牌在本回合免费打出。"
+      }
+    ],
+    "summary": "效果 从3张其他角色的升级过的攻击牌中选择1张加入你的手牌。这张牌在本回合免费打出。",
+    "source": "imported",
+    "note": "提供升级过的攻击牌，选择数量不变。"
+  },
+  {
+    "id": "FLECHETTES",
+    "name": "飞镖",
+    "pool": "silent",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "手牌中每有一张技能牌，造成5点伤害。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "手牌中每有一张技能牌，造成7点伤害。"
+    },
+    "changes": [
+      {
+        "field": "damage",
+        "label": "伤害",
+        "value": "+2"
+      }
+    ],
+    "summary": "伤害 +2",
+    "source": "imported",
+    "note": "伤害次数取决于手牌中的技能牌数量。"
+  },
+  {
+    "id": "SNEAKY",
+    "name": "鬼祟",
+    "pool": "silent",
+    "before": {
+      "cost": 2,
+      "keywords": [
+        "奇巧"
+      ],
+      "description": "每当其他玩家攻击一名敌人时，获得1点格挡。"
+    },
+    "after": {
+      "cost": 2,
+      "keywords": [
+        "奇巧"
+      ],
+      "description": "每当其他玩家攻击一名敌人时，获得2点格挡。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "每当其他玩家攻击一名敌人时，获得2点格挡。"
+      }
+    ],
+    "summary": "效果 每当其他玩家攻击一名敌人时，获得2点格挡。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "THE_BALL",
+    "name": "魔球",
+    "pool": "colorless",
+    "before": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成10点伤害。\n将这张牌在本场战斗中的伤害增加10，然后将其交给一名随机盟友。"
+    },
+    "after": {
+      "cost": 1,
+      "keywords": [],
+      "description": "造成10点伤害。\n将这张牌在本场战斗中的伤害增加15，然后将其交给一名随机盟友。"
+    },
+    "changes": [
+      {
+        "field": "text",
+        "label": "效果",
+        "value": "造成10点伤害。\n将这张牌在本场战斗中的伤害增加15，然后将其交给一名随机盟友。"
+      }
+    ],
+    "summary": "效果 造成10点伤害。\n将这张牌在本场战斗中的伤害增加15，然后将其交给一名随机盟友。",
+    "source": "imported",
+    "note": null
+  },
+  {
+    "id": "DARK_SHACKLES",
+    "name": "黑暗镣铐",
+    "pool": "colorless",
+    "before": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "使一名敌人在本回合失去9点力量。"
+    },
+    "after": {
+      "cost": 0,
+      "keywords": [
+        "消耗"
+      ],
+      "description": "使一名敌人在本回合失去15点力量。"
+    },
+    "changes": [
+      {
+        "field": "strengthloss",
+        "label": "力量削减",
+        "value": "+6"
+      }
+    ],
+    "summary": "力量削减 +6",
+    "source": "imported",
+    "note": null
+  }
+]

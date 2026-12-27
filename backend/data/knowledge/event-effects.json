@@ -1,0 +1,5260 @@
+{
+  "ABYSSAL_BATHS.pages.ALL.options.LINGER": {
+    "title": "沉溺",
+    "description": "获得[green]{MaxHp}[/green]点最大生命值。受到[red]{Damage}[/red]点伤害。",
+    "gains": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "MaxHp"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "DAMAGE",
+        "amount": {
+          "variable": "Damage"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "ABYSSAL_BATHS.pages.INITIAL.options.ABSTAIN": {
+    "title": "敬而远之",
+    "description": "回复[green]{Heal}[/green]点生命。",
+    "gains": [
+      {
+        "resource": "HEAL",
+        "amount": {
+          "variable": "Heal"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "ABYSSAL_BATHS.pages.INITIAL.options.IMMERSE": {
+    "title": "投身其中",
+    "description": "获得[green]{MaxHp}[/green]点最大生命值。受到[red]{Damage}[/red]点伤害。",
+    "gains": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "MaxHp"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "DAMAGE",
+        "amount": {
+          "variable": "Damage"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "AMALGAMATOR.pages.INITIAL.options.COMBINE_DEFENDS": {
+    "title": "融合防御",
+    "description": "移除[blue]2[/blue]张[gold]防御[/gold]。并将一张[gold]{Card2}[/gold]添加到你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "REMOVE",
+        "amount": 2,
+        "target": "防御"
+      }
+    ],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "ADD_CARD",
+        "amount": 1,
+        "target": "Card2"
+      }
+    ]
+  },
+  "AMALGAMATOR.pages.INITIAL.options.COMBINE_STRIKES": {
+    "title": "融合打击",
+    "description": "移除[blue]2[/blue]张[gold]打击[/gold]。并将一张[gold]{Card1}[/gold]添加到你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "REMOVE",
+        "amount": 2,
+        "target": "打击"
+      }
+    ],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "ADD_CARD",
+        "amount": 1,
+        "target": "Card1"
+      }
+    ]
+  },
+  "AROMA_OF_CHAOS.pages.INITIAL.options.LET_GO": {
+    "title": "放任自流",
+    "description": "[gold]变化[/gold]你[gold]牌组[/gold]中的一张牌。",
+    "gains": [
+      {
+        "resource": "TRANSFORM",
+        "amount": 1
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "AROMA_OF_CHAOS.pages.INITIAL.options.MAINTAIN_CONTROL": {
+    "title": "维持理智",
+    "description": "[gold]升级[/gold]你[gold]牌组[/gold]中的一张牌。",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": 1
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "BATTLEWORN_DUMMY.pages.INITIAL.options.SETTING_1": {
+    "title": "第1档",
+    "description": "与一个[blue]{Setting1Hp}[/blue]点生命值的假人战斗。随机获取[blue]1[/blue]瓶[gold]药水[/gold]。",
+    "gains": [
+      {
+        "resource": "POTION",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "COMBAT",
+        "amount": 1
+      }
+    ]
+  },
+  "BATTLEWORN_DUMMY.pages.INITIAL.options.SETTING_2": {
+    "title": "第2档",
+    "description": "与一个[blue]{Setting2Hp}[/blue]点生命值的假人战斗。随机[gold]升级[/gold][blue]2[/blue]张牌。",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": 2,
+        "target": "随机"
+      }
+    ],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "COMBAT",
+        "amount": 1
+      }
+    ]
+  },
+  "BATTLEWORN_DUMMY.pages.INITIAL.options.SETTING_3": {
+    "title": "第3档",
+    "description": "与一个[blue]{Setting3Hp}[/blue]点生命值的假人战斗。获取一件随机[gold]遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "COMBAT",
+        "amount": 1
+      }
+    ]
+  },
+  "BRAIN_LEECH.pages.INITIAL.options.RIP": {
+    "title": "把它扯下来",
+    "description": "失去[red]{RipHpLoss}[/red]点生命。获得一次无色卡牌奖励。",
+    "gains": [
+      {
+        "resource": "CARD_REWARD",
+        "amount": 1,
+        "target": "无色"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "RipHpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE": {
+    "title": "分享知识",
+    "description": "从[blue]{FromCardChoiceCount}[/blue]张随机牌中选择[blue]{CardChoiceCount}[/blue]张加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "CHOOSE_CARD",
+        "amount": {
+          "variable": "CardChoiceCount"
+        },
+        "target": "FromCardChoiceCount"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "BUGSLAYER.pages.INITIAL.options.EXTERMINATION": {
+    "title": "学习杀灭的技巧",
+    "description": "将一张[gold]{Card1}[/gold]添加到你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "Card1"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "BUGSLAYER.pages.INITIAL.options.SQUASH": {
+    "title": "学习压扁的技巧",
+    "description": "将一张[gold]{Card2}[/gold]添加到你的[gold]牌组[/gold]",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "Card2"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "BYRDONIS_NEST.pages.INITIAL.options.EAT": {
+    "title": "吃掉这颗蛋",
+    "description": "获得[blue]{MaxHp}[/blue]点最大生命值。",
+    "gains": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "MaxHp"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "BYRDONIS_NEST.pages.INITIAL.options.TAKE": {
+    "title": "带走这颗蛋",
+    "description": "将一张[gold]{Card}[/gold]加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "Card"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.DEFECT": {
+    "title": "蓝色",
+    "description": "获得[blue]{Cards}[/blue]张故障机器人的卡牌。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": {
+          "variable": "Cards"
+        },
+        "target": "故障机器人"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.EQUALITY": {
+    "title": "平等",
+    "description": "获得[gold]棱镜碎片[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "棱镜碎片"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.FOOL": {
+    "title": "黄色",
+    "description": "获得[blue]{Cards}[/blue]张愚者的卡牌。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": {
+          "variable": "Cards"
+        },
+        "target": "愚者"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.IRONCLAD": {
+    "title": "红色",
+    "description": "获得[blue]{Cards}[/blue]张铁甲战士的卡牌。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": {
+          "variable": "Cards"
+        },
+        "target": "铁甲战士"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.NECROBINDER": {
+    "title": "粉色",
+    "description": "获得[blue]{Cards}[/blue]张亡灵契约师的卡牌。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": {
+          "variable": "Cards"
+        },
+        "target": "亡灵契约师"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.REGENT": {
+    "title": "橙色",
+    "description": "获得[blue]{Cards}[/blue]张储君的卡牌。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": {
+          "variable": "Cards"
+        },
+        "target": "储君"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.SILENT": {
+    "title": "绿色",
+    "description": "获得[blue]{Cards}[/blue]张静默猎手的卡牌。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": {
+          "variable": "Cards"
+        },
+        "target": "静默猎手"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "COLOSSAL_FLOWER.pages.INITIAL.options.EXTRACT_CURRENT_PRIZE_1": {
+    "title": "采集花蜜",
+    "description": "获得[blue]{Prize1}[/blue][gold]金币[/gold]。",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Prize1"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "COLOSSAL_FLOWER.pages.INITIAL.options.REACH_DEEPER_1": {
+    "title": "深入探索",
+    "description": "深入。失去[red]5[/red]点生命。",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": 5
+      }
+    ],
+    "effects": [
+      {
+        "resource": "NEXT_PAGE",
+        "amount": 1
+      }
+    ]
+  },
+  "COLOSSAL_FLOWER.pages.REACH_DEEPER_1.options.EXTRACT_CURRENT_PRIZE_2": {
+    "title": "采集花蜜",
+    "description": "获得[blue]{Prize2}[/blue][gold]金币[/gold]。",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Prize2"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "COLOSSAL_FLOWER.pages.REACH_DEEPER_1.options.REACH_DEEPER_2": {
+    "title": "深入探索",
+    "description": "再深入一点。失去[red]6[/red]点生命。",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": 6
+      }
+    ],
+    "effects": [
+      {
+        "resource": "NEXT_PAGE",
+        "amount": 1
+      }
+    ]
+  },
+  "COLOSSAL_FLOWER.pages.REACH_DEEPER_2.options.EXTRACT_INSTEAD": {
+    "title": "采集花蜜",
+    "description": "获得[blue]{Prize3}[/blue][gold]金币[/gold]。",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Prize3"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "COLOSSAL_FLOWER.pages.REACH_DEEPER_2.options.POLLINOUS_CORE": {
+    "title": "抵达核心",
+    "description": "失去[red]7[/red]点生命。 获得[gold]花粉核心[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "花粉核心"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": 7
+      }
+    ],
+    "effects": []
+  },
+  "CRYSTAL_SPHERE.pages.INITIAL.options.PAYMENT_PLAN": {
+    "title": "分期付款",
+    "description": "获得一张[red]{CurseTitle}[/red]。[purple]占卜[/purple][blue]{PaymentPlanCount}[/blue]次。",
+    "gains": [
+      {
+        "resource": "DIVINATION",
+        "amount": {
+          "variable": "PaymentPlanCount"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "CurseTitle"
+      }
+    ],
+    "effects": []
+  },
+  "CRYSTAL_SPHERE.pages.INITIAL.options.UNCOVER_FUTURE": {
+    "title": "揭幕未来",
+    "description": "支付[red]{UncoverFutureCost}[/red][gold]金币[/gold]。[purple]占卜[/purple][blue]{UncoverFutureProphesizeCount}[/blue]次。",
+    "gains": [
+      {
+        "resource": "DIVINATION",
+        "amount": {
+          "variable": "UncoverFutureProphesizeCount"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "UncoverFutureCost"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "DENSE_VEGETATION.pages.INITIAL.options.REST": {
+    "title": "休息",
+    "description": "回复[green]{Heal}[/green]点生命。[red]进入战斗[/red]。",
+    "gains": [
+      {
+        "resource": "HEAL",
+        "amount": {
+          "variable": "Heal"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "COMBAT",
+        "amount": 1
+      }
+    ]
+  },
+  "DENSE_VEGETATION.pages.INITIAL.options.TRUDGE_ON": {
+    "title": "坚持跋涉",
+    "description": "获得[blue]{Gold}[/blue] [gold]金币[/gold]。失去[red]{HpLoss}[/red]点生命。",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "HpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "DOLL_ROOM.pages.INITIAL.options.EXAMINE": {
+    "title": "仔细检查然后挑选最好的那个",
+    "description": "失去[red]{ExamineHpLoss}[/red]点生命。从[blue]3[/blue]尊[gold]玩偶遗物[/gold]中选择[blue]1[/blue]尊带走。",
+    "gains": [
+      {
+        "resource": "CHOOSE_RELIC",
+        "amount": 1,
+        "target": "三选一"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "ExamineHpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "DOLL_ROOM.pages.INITIAL.options.RANDOM": {
+    "title": "随机拿走一尊",
+    "description": "获取一尊[gold]玩偶遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "随机玩偶"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "DOLL_ROOM.pages.INITIAL.options.TAKE_SOME_TIME": {
+    "title": "花点时间慢慢来",
+    "description": "失去[red]{TakeTimeHpLoss}[/red]点生命。从[blue]2[/blue]尊[gold]玩偶遗物[/gold]中选择[blue]1[/blue]尊带走。",
+    "gains": [
+      {
+        "resource": "CHOOSE_RELIC",
+        "amount": 1,
+        "target": "二选一"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "TakeTimeHpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "DOLL_ROOM.pages.TAKE.options.TAKE": {
+    "title": "",
+    "description": "获得[gold]{RelicName}[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "RelicName"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "DOORS_OF_LIGHT_AND_DARK.pages.INITIAL.options.DARK": {
+    "title": "暗之门",
+    "description": "从你的[gold]牌组[/gold]中选择[blue]1[/blue]张牌移除。",
+    "gains": [
+      {
+        "resource": "REMOVE",
+        "amount": 1
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "DOORS_OF_LIGHT_AND_DARK.pages.INITIAL.options.LIGHT": {
+    "title": "光之门",
+    "description": "[gold]升级[/gold]一张牌。",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": 1
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "DROWNING_BEACON.pages.INITIAL.options.BOTTLE": {
+    "title": "装瓶",
+    "description": "获得一瓶[aqua]{Potion}[/aqua]。",
+    "gains": [
+      {
+        "resource": "POTION",
+        "amount": 1,
+        "target": "Potion"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "DROWNING_BEACON.pages.INITIAL.options.CLIMB": {
+    "title": "攀爬",
+    "description": "获得[gold]{Relic}[/gold]。失去[red]{HpLoss}[/red]点最大生命。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "Relic"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "HpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "ENDLESS_CONVEYOR.pages.ALL.options.CAVIAR": {
+    "title": "从传送带上拿份鱼子酱",
+    "description": "支付[red]{Gold}[/red][gold]金币[/gold]。获得[green]{CaviarMaxHp}[/green]点最大生命。接着吃！",
+    "gains": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "CaviarMaxHp"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "REPEAT",
+        "amount": 1
+      }
+    ]
+  },
+  "ENDLESS_CONVEYOR.pages.ALL.options.CLAM_ROLL": {
+    "title": "从传送带上拿份蚌肉卷",
+    "description": "支付[red]{Gold}[/red][gold]金币[/gold]。回复[green]{ClamRollHeal}[/green]点生命。接着吃！",
+    "gains": [
+      {
+        "resource": "HEAL",
+        "amount": {
+          "variable": "ClamRollHeal"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "REPEAT",
+        "amount": 1
+      }
+    ]
+  },
+  "ENDLESS_CONVEYOR.pages.ALL.options.FRIED_EEL": {
+    "title": "从传送带上拿份炸鳗鱼",
+    "description": "支付[red]{Gold}[/red][gold]金币[/gold]。将一张随机无色牌添加到你的[gold]牌组[/gold]。接着吃！",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "随机无色"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "REPEAT",
+        "amount": 1
+      }
+    ]
+  },
+  "ENDLESS_CONVEYOR.pages.ALL.options.GOLDEN_FYSH": {
+    "title": "从传送带上拿份金色异鱼",
+    "description": "[green]幸运头奖！[/green]获得[blue]{GoldenFyshGold}[/blue][gold]金币[/gold]。",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "GoldenFyshGold"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "ENDLESS_CONVEYOR.pages.ALL.options.JELLY_LIVER": {
+    "title": "从传送带上拿份果冻肝",
+    "description": "支付[red]{Gold}[/red][gold]金币[/gold]。[gold]变化[/gold]一张牌。接着吃！",
+    "gains": [
+      {
+        "resource": "TRANSFORM",
+        "amount": 1
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "REPEAT",
+        "amount": 1
+      }
+    ]
+  },
+  "ENDLESS_CONVEYOR.pages.ALL.options.LOCKED": {
+    "title": "破产了",
+    "description": "你还能吃得下更多，但是兜里没[gold]金币[/gold]了。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "ENDLESS_CONVEYOR.pages.ALL.options.SEAPUNK_SALAD": {
+    "title": "从传送带上拿份海洋混混沙拉",
+    "description": "支付[red]{Gold}[/red][gold]金币[/gold]。将一张[gold]疯狂进食[/gold]添加到你的[gold]牌组[/gold]。 接着吃！",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "ADD_CARD",
+        "amount": 1,
+        "target": "疯狂进食"
+      },
+      {
+        "resource": "REPEAT",
+        "amount": 1
+      }
+    ]
+  },
+  "ENDLESS_CONVEYOR.pages.ALL.options.SPICY_SNAPPY": {
+    "title": "从传送带上拿份香辣薄脆",
+    "description": "支付[red]{Gold}[/red][gold]金币[/gold]。 随机[gold]升级[/gold]一张牌。接着吃！",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "REPEAT",
+        "amount": 1
+      }
+    ]
+  },
+  "ENDLESS_CONVEYOR.pages.ALL.options.SUSPICIOUS_CONDIMENT": {
+    "title": "从传送带上拿份可疑调味料",
+    "description": "支付[red]{Gold}[/red][gold]金币[/gold]。随机获得一瓶[gold]药水[/gold]。接着吃！",
+    "gains": [
+      {
+        "resource": "POTION",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "REPEAT",
+        "amount": 1
+      }
+    ]
+  },
+  "ENDLESS_CONVEYOR.pages.INITIAL.options.OBSERVE_CHEF": {
+    "title": "观察主厨",
+    "description": "从[gold]牌组[/gold]中随机[gold]升级[/gold]一张牌。",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "FIELD_OF_MAN_SIZED_HOLES.pages.INITIAL.options.ENTER_YOUR_HOLE": {
+    "title": "进入你的洞",
+    "description": "为一张牌[gold]附魔[/gold]：[purple]{Enchantment}[/purple]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": 1,
+        "target": "Enchantment"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "FIELD_OF_MAN_SIZED_HOLES.pages.INITIAL.options.RESIST": {
+    "title": "抵抗诱惑",
+    "description": "从你的[gold]牌组[/gold]中移除[blue]{Cards}[/blue]张牌。将一张[red]{ResistCurse}[/red]添加到你的[gold]牌组[/gold]中。",
+    "gains": [
+      {
+        "resource": "REMOVE",
+        "amount": {
+          "variable": "Cards"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "ResistCurse"
+      }
+    ],
+    "effects": []
+  },
+  "GRAVE_OF_THE_FORGOTTEN.pages.INITIAL.options.ACCEPT": {
+    "title": "接受这颗{Relic}",
+    "description": "获得[gold]{Relic}[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "Relic"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "GRAVE_OF_THE_FORGOTTEN.pages.INITIAL.options.CONFRONT": {
+    "title": "让它直面真相",
+    "description": "将一张[red]{Curse}[/red]到你的[gold]牌组[/gold]。 为一张带有[gold]消耗[/gold]的牌[gold]附魔[/gold]：[purple]{Enchantment}[/purple]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": 1,
+        "target": "Enchantment"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "Curse"
+      }
+    ],
+    "effects": []
+  },
+  "GRAVE_OF_THE_FORGOTTEN.pages.INITIAL.options.CONFRONT_LOCKED": {
+    "title": "已锁定",
+    "description": "你没有可被[purple]附魔[/purple]的带有[gold]消耗[/gold]的卡牌。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "INFESTED_AUTOMATON.pages.INITIAL.options.STUDY": {
+    "title": "学习",
+    "description": "随机获得一张[gold]能力牌[/gold]。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "随机能力"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "INFESTED_AUTOMATON.pages.INITIAL.options.TOUCH_CORE": {
+    "title": "触碰核心",
+    "description": "随机获得一张[gold]耗能为0的牌[/gold]。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "随机零费"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "JUNGLE_MAZE_ADVENTURE.pages.INITIAL.options.JOIN_FORCES": {
+    "title": "结伴同行",
+    "description": "获得[blue]{JoinForcesGold}[/blue][gold]金币[/gold]。",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "JoinForcesGold"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "JUNGLE_MAZE_ADVENTURE.pages.INITIAL.options.SOLO_QUEST": {
+    "title": "独自挑战",
+    "description": "获得[blue]{SoloGold}[/blue][gold]金币[/gold]。失去[red]{SoloHp}[/red]点生命。",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "SoloGold"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "SoloHp"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "LOST_WISP.pages.INITIAL.options.CLAIM": {
+    "title": "抓住这团鬼火",
+    "description": "将一张[red]{Curse}[/red]添加到你的[gold]牌组[/gold]。获得[gold]{Relic}[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "Relic"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "Curse"
+      }
+    ],
+    "effects": []
+  },
+  "LOST_WISP.pages.INITIAL.options.CLAIM_LOCKED": {
+    "title": "已锁定",
+    "description": "你的最大生命值太低了。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "LOST_WISP.pages.INITIAL.options.SEARCH": {
+    "title": "搜索附近的区域",
+    "description": "获得[blue]{Gold}[/blue][gold]金币[/gold]。",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "LUMINOUS_CHOIR.pages.INITIAL.options.OFFER_TRIBUTE": {
+    "title": "供奉",
+    "description": "支付[red]{Gold}[/red][gold]金币[/gold]。获取一件随机[gold]遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "LUMINOUS_CHOIR.pages.INITIAL.options.OFFER_TRIBUTE_LOCKED": {
+    "title": "已锁定",
+    "description": "需要[blue]{Gold}[/blue][gold]金币[/gold]。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "LUMINOUS_CHOIR.pages.INITIAL.options.REACH_INTO_THE_FLESH": {
+    "title": "探入菌肉",
+    "description": "从你的[gold]牌组[/gold]移除[blue]2[/blue]张牌。将一张[red]孢子心灵[/red]添加到你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "REMOVE",
+        "amount": 2
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "孢子心灵"
+      }
+    ],
+    "effects": []
+  },
+  "MOCK_EVENT_MODEL.pages.INITIAL.options.TEST": {
+    "title": "样品选项",
+    "description": "这是一个样品选项。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "UNKNOWN",
+        "amount": 1
+      }
+    ]
+  },
+  "MORPHIC_GROVE.pages.INITIAL.options.GROUP": {
+    "title": "大群变形灵",
+    "description": "{IsMultiplayer:所有人|}失去[red]所有[/red][gold]金币[/gold]。[gold]变化[/gold][blue]2[/blue]张牌。",
+    "gains": [
+      {
+        "resource": "TRANSFORM",
+        "amount": 2
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": "ALL"
+      }
+    ],
+    "effects": []
+  },
+  "MORPHIC_GROVE.pages.INITIAL.options.LONER": {
+    "title": "落单变形灵",
+    "description": "获得[green]{MaxHp}[/green]点最大生命。",
+    "gains": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "MaxHp"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "MUSEUM_OF_TORTURE.pages.DISPLAY.options.BREAK_OUT": {
+    "title": "逃出",
+    "description": "失去[red]{MaxHp}点最大生命值[/red]。",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "MaxHp"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "MUSEUM_OF_TORTURE.pages.DISPLAY.options.TAKE": {
+    "title": "拿走",
+    "description": "获得[gold]{Relic}[/gold]。将一张随机[red]诅咒[/red]牌加入你的牌组。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "Relic"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "effects": []
+  },
+  "POTION_COURIER.pages.INITIAL.options.GRAB_POTIONS": {
+    "title": "拿走这批药水",
+    "description": "获得[blue]{FoulPotions}[/blue]瓶[gold]污浊药水[/gold]。",
+    "gains": [
+      {
+        "resource": "POTION",
+        "amount": {
+          "variable": "FoulPotions"
+        },
+        "target": "污浊药水"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "POTION_COURIER.pages.INITIAL.options.RANSACK": {
+    "title": "洗劫",
+    "description": "获得[blue]1[/blue]瓶随机[gold]罕见药水[/gold]。",
+    "gains": [
+      {
+        "resource": "POTION",
+        "amount": 1,
+        "target": "随机罕见"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "PUNCH_OFF.pages.INITIAL.options.I_CAN_TAKE_THEM": {
+    "title": "我能打两个",
+    "description": "和它们战斗以得到[gold]更好的奖励[/gold]。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "COMBAT",
+        "amount": 1
+      },
+      {
+        "resource": "CONDITIONAL_REWARD",
+        "amount": 1
+      }
+    ]
+  },
+  "PUNCH_OFF.pages.INITIAL.options.NAB": {
+    "title": "顺走",
+    "description": "将一张[red]受伤[/red]加入到你的[gold]牌组[/gold]。获得一件随机[gold]遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "STATUS",
+        "amount": 1,
+        "target": "受伤"
+      }
+    ],
+    "effects": []
+  },
+  "RANWID_THE_ELDER.pages.INITIAL.options.GOLD": {
+    "title": "给他{Gold}金币",
+    "description": "获得一件随机[gold]遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "RANWID_THE_ELDER.pages.INITIAL.options.POTION": {
+    "title": "给他{Potion}",
+    "description": "获得一件随机[gold]遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "POTION",
+        "amount": 1,
+        "target": "Potion"
+      }
+    ],
+    "effects": []
+  },
+  "RANWID_THE_ELDER.pages.INITIAL.options.POTION_LOCKED": {
+    "title": "锁定",
+    "description": "你没有任何可以给他的药水。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "RANWID_THE_ELDER.pages.INITIAL.options.RELIC": {
+    "title": "给他{Relic}",
+    "description": "获得[blue]2[/blue]件随机[gold]遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 2,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "Relic"
+      }
+    ],
+    "effects": []
+  },
+  "RANWID_THE_ELDER.pages.INITIAL.options.RELIC_LOCKED": {
+    "title": "锁定",
+    "description": "你没有任何可以给他的遗物。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "REFLECTIONS.pages.INITIAL.options.SHATTER": {
+    "title": "打碎",
+    "description": "复制你的整个[gold]牌组[/gold]。获得[purple]霉运[/purple]。",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "霉运"
+      }
+    ],
+    "effects": [
+      {
+        "resource": "DUPLICATE_DECK",
+        "amount": 1
+      }
+    ]
+  },
+  "REFLECTIONS.pages.INITIAL.options.TOUCH_A_MIRROR": {
+    "title": "触碰镜子",
+    "description": "[red]降级[/red][blue]2[/blue]张随机卡牌。[green]升级[/green][blue]4[/blue]张随机卡牌。",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": 4,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "DOWNGRADE",
+        "amount": 2,
+        "target": "随机"
+      }
+    ],
+    "effects": []
+  },
+  "RELIC_TRADER.pages.INITIAL.options.BOTTOM": {
+    "title": "拿下面那件",
+    "description": "用[gold]{BottomRelicOwned}[/gold]换[gold]{BottomRelicNew}[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "BottomRelicNew"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "BottomRelicOwned"
+      }
+    ],
+    "effects": []
+  },
+  "RELIC_TRADER.pages.INITIAL.options.MIDDLE": {
+    "title": "拿中间这件",
+    "description": "用[gold]{MiddleRelicOwned}[/gold]换[gold]{MiddleRelicNew}[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "MiddleRelicNew"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "MiddleRelicOwned"
+      }
+    ],
+    "effects": []
+  },
+  "RELIC_TRADER.pages.INITIAL.options.TOP": {
+    "title": "拿上面那件",
+    "description": "用[gold]{TopRelicOwned}[/gold]换[gold]{TopRelicNew}[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "TopRelicNew"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "TopRelicOwned"
+      }
+    ],
+    "effects": []
+  },
+  "ROOM_FULL_OF_CHEESE.pages.INITIAL.options.GORGE": {
+    "title": "大快朵颐",
+    "description": "从[blue]8[/blue]张随机[gold]普通[/gold]牌中选择[blue]2[/blue]张加入到你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "CHOOSE_CARD",
+        "amount": 2,
+        "target": "八选二"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "ROOM_FULL_OF_CHEESE.pages.INITIAL.options.SEARCH": {
+    "title": "仔细翻找",
+    "description": "失去[red]{Damage}[/red]点生命，获得[gold]天选芝士[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "天选芝士"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "Damage"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "ROUND_TEA_PARTY.pages.INITIAL.options.ENJOY_TEA": {
+    "title": "喝杯好茶",
+    "description": "获得[red]{Relic}[/red]。[green]回复全部生命。[/green]",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "Relic"
+      },
+      {
+        "resource": "HEAL",
+        "amount": "ALL"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "ROUND_TEA_PARTY.pages.INITIAL.options.PICK_FIGHT": {
+    "title": "挑事斗殴",
+    "description": "失去[red]{Damage}[/red]点生命。获得一件随机[gold]遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "Damage"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "SAPPHIRE_SEED.pages.INITIAL.options.EAT": {
+    "title": "吃下",
+    "description": "回复[green]{Heal}[/green]生命。[gold]升级[/gold]你[gold]牌组[/gold]中的一张牌。",
+    "gains": [
+      {
+        "resource": "HEAL",
+        "amount": {
+          "variable": "Heal"
+        }
+      },
+      {
+        "resource": "UPGRADE",
+        "amount": 1
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SAPPHIRE_SEED.pages.INITIAL.options.PLANT": {
+    "title": "种植培育",
+    "description": "给一张牌[gold]附魔[/gold]：[purple]{Enchantment}[/purple]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": 1,
+        "target": "Enchantment"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SELF_HELP_BOOK.pages.INITIAL.options.NO_OPTIONS": {
+    "title": "离开",
+    "description": "你没有任何可以附魔的牌。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LEAVE",
+        "amount": 1
+      }
+    ]
+  },
+  "SELF_HELP_BOOK.pages.INITIAL.options.READ_ENTIRE_BOOK": {
+    "title": "读完整本书",
+    "description": "选择一张能力牌[gold]附魔[/gold]：[purple]{Enchantment3}[/purple][blue]{Enchantment3Amount}[/blue]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": 1,
+        "target": "Enchantment3"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SELF_HELP_BOOK.pages.INITIAL.options.READ_ENTIRE_BOOK_LOCKED": {
+    "title": "锁定",
+    "description": "你没有任何可以[gold]附魔[/gold]的能力牌。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "SELF_HELP_BOOK.pages.INITIAL.options.READ_PASSAGE": {
+    "title": "随便读个一段",
+    "description": "选择一张技能牌[gold]附魔[/gold]：[purple]{Enchantment2}[/purple][blue]{Enchantment2Amount}[/blue]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": 1,
+        "target": "Enchantment2"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SELF_HELP_BOOK.pages.INITIAL.options.READ_PASSAGE_LOCKED": {
+    "title": "锁定",
+    "description": "你没有任何可以[gold]附魔[/gold]的技能牌。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "SELF_HELP_BOOK.pages.INITIAL.options.READ_THE_BACK": {
+    "title": "读下封底",
+    "description": "选择一张攻击牌[gold]附魔[/gold]：[purple]{Enchantment1}[/purple][blue]{Enchantment1Amount}[/blue]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": 1,
+        "target": "Enchantment1"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SELF_HELP_BOOK.pages.INITIAL.options.READ_THE_BACK_LOCKED": {
+    "title": "锁定",
+    "description": "你没有任何可以[gold]附魔[/gold]的攻击牌。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "SHRINE_OF_THE_WARLORD.pages.INITIAL.options.TAKE_SHIELD": {
+    "title": "拿走盾牌",
+    "description": "将[gold]{ShieldTitle}[/gold]加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "ShieldTitle"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SHRINE_OF_THE_WARLORD.pages.INITIAL.options.TAKE_WEAPON": {
+    "title": "拿走武器",
+    "description": "将[gold]{WeaponTitle}[/gold]加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "WeaponTitle"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SHRINE_OF_THE_WARLORD.pages.INITIAL.options.TAKE_WINGS": {
+    "title": "拿走翅膀",
+    "description": "将一张[red]笨拙[/red]加入你的[gold]牌组[/gold]。获得[gold]{WingsTitle}[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "WingsTitle"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "笨拙"
+      }
+    ],
+    "effects": []
+  },
+  "SLIPPERY_BRIDGE.pages.HOLD_ON_0.options.HOLD_ON_1": {
+    "title": "再撑一会",
+    "description": "失去[red]{HpLoss}[/red]点生命。重新随机上方选项中的卡牌。",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "HpLoss"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "REROLL",
+        "amount": 1
+      }
+    ]
+  },
+  "SLIPPERY_BRIDGE.pages.HOLD_ON_1.options.HOLD_ON_2": {
+    "title": "再撑一会",
+    "description": "失去[red]{HpLoss}[/red]点生命。重新随机上方选项中的卡牌。",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "HpLoss"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "REROLL",
+        "amount": 1
+      }
+    ]
+  },
+  "SLIPPERY_BRIDGE.pages.HOLD_ON_2.options.HOLD_ON_3": {
+    "title": "再撑一会",
+    "description": "失去[red]{HpLoss}[/red]点生命。重新随机上方选项中的卡牌。",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "HpLoss"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "REROLL",
+        "amount": 1
+      }
+    ]
+  },
+  "SLIPPERY_BRIDGE.pages.HOLD_ON_3.options.HOLD_ON_4": {
+    "title": "再撑一会",
+    "description": "失去[red]{HpLoss}[/red]点生命。重新随机上方选项中的卡牌。",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "HpLoss"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "REROLL",
+        "amount": 1
+      }
+    ]
+  },
+  "SLIPPERY_BRIDGE.pages.HOLD_ON_4.options.HOLD_ON_5": {
+    "title": "再撑一会",
+    "description": "失去[red]{HpLoss}[/red]点生命。重新随机上方选项中的卡牌。",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "HpLoss"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "REROLL",
+        "amount": 1
+      }
+    ]
+  },
+  "SLIPPERY_BRIDGE.pages.HOLD_ON_5.options.HOLD_ON_6": {
+    "title": "再撑一会",
+    "description": "失去[red]{HpLoss}[/red]点生命。重新随机上方选项中的卡牌。",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "HpLoss"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "REROLL",
+        "amount": 1
+      }
+    ]
+  },
+  "SLIPPERY_BRIDGE.pages.HOLD_ON_6.options.HOLD_ON_LOOP": {
+    "title": "再撑一会",
+    "description": "失去[red]{HpLoss}[/red]点生命。重新随机上方选项中的卡牌。",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "HpLoss"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "REROLL",
+        "amount": 1
+      }
+    ]
+  },
+  "SLIPPERY_BRIDGE.pages.HOLD_ON_LOOP.options.HOLD_ON_LOOP": {
+    "title": "再撑一会",
+    "description": "失去[red]{HpLoss}[/red]点生命。重新随机上方选项中的卡牌。",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "HpLoss"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "REROLL",
+        "amount": 1
+      }
+    ]
+  },
+  "SLIPPERY_BRIDGE.pages.INITIAL.options.HOLD_ON_0": {
+    "title": "再撑一会",
+    "description": "失去[red]{HpLoss}[/red]点生命。重新随机上方选项中的卡牌。",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "HpLoss"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "REROLL",
+        "amount": 1
+      }
+    ]
+  },
+  "SLIPPERY_BRIDGE.pages.INITIAL.options.OVERCOME": {
+    "title": "跨越",
+    "description": "[red]{RandomCard}[/red]将从你的[gold]牌组[/gold]中被移除。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "REMOVE",
+        "amount": 1,
+        "target": "RandomCard"
+      }
+    ]
+  },
+  "SPIRALING_WHIRLPOOL.pages.INITIAL.options.DRINK": {
+    "title": "饮用",
+    "description": "回复[green]{Heal}[/green]点生命。",
+    "gains": [
+      {
+        "resource": "HEAL",
+        "amount": {
+          "variable": "Heal"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SPIRALING_WHIRLPOOL.pages.INITIAL.options.OBSERVE": {
+    "title": "观察",
+    "description": "为一张基础“[gold]打击[/gold]”或“[gold]防御[/gold]”[gold]附魔[/gold]：[purple]涡旋[/purple]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": 1,
+        "target": "涡旋"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SPIRALING_WHIRLPOOL.pages.INITIAL.options.REACH_IN": {
+    "title": "Reach In",
+    "description": "获得一件随机[gold]遗物[/gold]。 Add [red]Writhe[/red]到你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "Writhe"
+      }
+    ],
+    "effects": []
+  },
+  "SPIRIT_GRAFTER.pages.INITIAL.options.LET_IT_IN": {
+    "title": "接纳",
+    "description": "回复[green]{LetItInHealAmount}[/green]点生命。将一张[gold]羽化[/gold]添加到你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "HEAL",
+        "amount": {
+          "variable": "LetItInHealAmount"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "ADD_CARD",
+        "amount": 1,
+        "target": "羽化"
+      }
+    ]
+  },
+  "SPIRIT_GRAFTER.pages.INITIAL.options.REJECTION": {
+    "title": "拒绝",
+    "description": "失去[red]{RejectionHpLoss}[/red]点生命。[gold]升级[/gold]一张牌。",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": 1
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "RejectionHpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "STONE_OF_ALL_TIME.pages.INITIAL.options.LIFT": {
+    "title": "喝药抬起",
+    "description": "失去[red]{DrinkRandomPotion}[/red]。获得[blue]{DrinkMaxHpGain}[/blue]最大生命。",
+    "gains": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "DrinkMaxHpGain"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "POTION",
+        "amount": 1,
+        "target": "DrinkRandomPotion"
+      }
+    ],
+    "effects": []
+  },
+  "STONE_OF_ALL_TIME.pages.INITIAL.options.LIFT_LOCKED": {
+    "title": "锁定",
+    "description": "需要药水。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "STONE_OF_ALL_TIME.pages.INITIAL.options.PUSH": {
+    "title": "用力去推",
+    "description": "失去[red]{PushHpLoss}[/red]点生命。[gold]附魔[/gold]一张攻击牌：[purple]活力[/purple][blue]{PushVigorousAmount}[/blue]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": 1,
+        "target": "活力"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "PushHpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "STONE_OF_ALL_TIME.pages.INITIAL.options.PUSH_LOCKED": {
+    "title": "锁定",
+    "description": "需要一张攻击牌。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "SUNKEN_STATUE.pages.INITIAL.options.DIVE_INTO_WATER": {
+    "title": "潜水",
+    "description": "获得[blue]{Gold}[/blue][gold]金币[/gold]。失去[red]{HpLoss}[/red]点生命.",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "HpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "SUNKEN_STATUE.pages.INITIAL.options.GRAB_SWORD": {
+    "title": "拿起石剑",
+    "description": "获得[gold]{Relic}[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "Relic"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SUNKEN_TREASURY.pages.INITIAL.options.FIRST_CHEST": {
+    "title": "第一个箱子",
+    "description": "获得[blue]{SmallChestGold}[/blue][gold]金币[/gold]。",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "SmallChestGold"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SUNKEN_TREASURY.pages.INITIAL.options.SECOND_CHEST": {
+    "title": "第二个箱子",
+    "description": "获得[blue]{LargeChestGold}[/blue][gold]金币[/gold]。得到[red]贪婪[/red]。",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "LargeChestGold"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "贪婪"
+      }
+    ],
+    "effects": []
+  },
+  "SYMBIOTE.pages.INITIAL.options.APPROACH": {
+    "title": "靠近",
+    "description": "将一张攻击牌[gold]附魔[/gold]：[purple]{Enchantment}[/purple]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": 1,
+        "target": "Enchantment"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SYMBIOTE.pages.INITIAL.options.APPROACH_LOCKED": {
+    "title": "锁定",
+    "description": "你没有可以附魔的攻击牌。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "SYMBIOTE.pages.INITIAL.options.KILL_WITH_FIRE": {
+    "title": "用火烧杀",
+    "description": "选择一张牌[gold]变化[/gold]。",
+    "gains": [
+      {
+        "resource": "TRANSFORM",
+        "amount": 1
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "TABLET_OF_TRUTH.pages.DECIPHER.options.GIVE_UP": {
+    "title": "放弃",
+    "description": "停止阅读文字，就这样离开。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LEAVE",
+        "amount": 1
+      }
+    ]
+  },
+  "TABLET_OF_TRUTH.pages.DECIPHER_1.options.DECIPHER": {
+    "title": "继续解读",
+    "description": "失去[red]{DecipherMaxHpLoss}[/red]点最大生命。随机[gold]升级[/gold]一张牌。",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "DecipherMaxHpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "TABLET_OF_TRUTH.pages.DECIPHER_2.options.DECIPHER": {
+    "title": "继续解读",
+    "description": "失去[red]{DecipherMaxHpLoss}[/red]点最大生命。随机[gold]升级[/gold]一张牌。",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "DecipherMaxHpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "TABLET_OF_TRUTH.pages.DECIPHER_3.options.DECIPHER": {
+    "title": "继 续 解 读",
+    "description": "失去[red]{DecipherMaxHpLoss}[/red]点最大生命。随机[gold]升级[/gold]一张牌。",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "DecipherMaxHpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "TABLET_OF_TRUTH.pages.DECIPHER_4.options.DECIPHER": {
+    "title": "抛下一切",
+    "description": "失去[red]{DecipherMaxHpLoss}[/red]点最大生命。[gold]升级[/gold]你的所有卡牌。",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": "ALL"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "DecipherMaxHpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "TABLET_OF_TRUTH.pages.INITIAL.options.DECIPHER_1": {
+    "title": "解读",
+    "description": "失去[red]{DecipherMaxHpLoss}[/red]点最大生命。随机[gold]升级[/gold]一张牌。",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "DecipherMaxHpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "TABLET_OF_TRUTH.pages.INITIAL.options.SMASH": {
+    "title": "砸碎",
+    "description": "回复[green]{SmashHPGain}[/green]点生命。",
+    "gains": [
+      {
+        "resource": "HEAL",
+        "amount": {
+          "variable": "SmashHPGain"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "TEA_MASTER.pages.INITIAL.options.BONE_TEA": {
+    "title": "骨茶",
+    "description": "支付[red]{BoneTeaCost}[/red][gold]金币[/gold]。{BoneTeaDescription}",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "BoneTeaCost"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "DYNAMIC",
+        "amount": 1,
+        "target": "BoneTeaDescription"
+      }
+    ]
+  },
+  "TEA_MASTER.pages.INITIAL.options.BONE_TEA_LOCKED": {
+    "title": "锁定",
+    "description": "需要[blue]{BoneTeaCost}[/blue][gold]金币[/gold]。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "TEA_MASTER.pages.INITIAL.options.EMBER_TEA": {
+    "title": "余烬茶",
+    "description": "支付[red]{EmberTeaCost}[/red][gold]金币[/gold]。{EmberTeaDescription}",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "EmberTeaCost"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "DYNAMIC",
+        "amount": 1,
+        "target": "EmberTeaDescription"
+      }
+    ]
+  },
+  "TEA_MASTER.pages.INITIAL.options.EMBER_TEA_LOCKED": {
+    "title": "锁定",
+    "description": "需要[blue]{EmberTeaCost}[/blue][gold]金币[/gold]。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "TEA_MASTER.pages.INITIAL.options.TEA_OF_DISCOURTESY": {
+    "title": "无礼之茶",
+    "description": "{TeaOfDiscourtesyDescription}",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "DYNAMIC",
+        "amount": 1,
+        "target": "TeaOfDiscourtesyDescription"
+      }
+    ]
+  },
+  "THERMAE_NONUPEIPE.pages.INITIAL.options.DRINK_WATERS": {
+    "title": "喝浴池里的水",
+    "description": "失去[red]{DrinkHpLoss}[/red]点生命。将[blue]{DrinkGuiltyCount}[/blue]张[red]愧疚[/red]加入你的[gold]牌组[/gold]。获得[gold]{DrinkRelicName}[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "DrinkRelicName"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "DrinkHpLoss"
+        }
+      },
+      {
+        "resource": "CURSE",
+        "amount": {
+          "variable": "DrinkGuiltyCount"
+        },
+        "target": "愧疚"
+      }
+    ],
+    "effects": []
+  },
+  "THERMAE_NONUPEIPE.pages.INITIAL.options.PRIVATE_OASIS": {
+    "title": "私享绿洲",
+    "description": "失去你的[red]所有[/red][gold]金币[/gold]。{BathRobesDescription}",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": "ALL"
+      }
+    ],
+    "effects": [
+      {
+        "resource": "DYNAMIC",
+        "amount": 1,
+        "target": "BathRobesDescription"
+      }
+    ]
+  },
+  "THERMAE_NONUPEIPE.pages.INITIAL.options.THERMAL_BATHS": {
+    "title": "地热浴池",
+    "description": "支付[red]{ThermalBathsCost}[/red][gold]金币[/gold]。{BathTowelDescription}",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "ThermalBathsCost"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "resource": "DYNAMIC",
+        "amount": 1,
+        "target": "BathTowelDescription"
+      }
+    ]
+  },
+  "THE_FUTURE_OF_POTIONS.pages.INITIAL.options.POTION": {
+    "title": "放入{Rarity}药水",
+    "description": "失去[gold]{Potion}[/gold]。获得一张[gold]升级过[/gold]的[gold]{Rarity}{Type}牌[/gold]。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "升级牌"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "POTION",
+        "amount": 1,
+        "target": "Potion"
+      }
+    ],
+    "effects": []
+  },
+  "THE_LANTERN_KEY.pages.DONE.options.RETURN_THE_KEY": {
+    "title": "",
+    "description": "陌生人感谢了你的帮助，给了你许多奖赏。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "REWARD_SUMMARY",
+        "amount": 1
+      }
+    ]
+  },
+  "THE_LANTERN_KEY.pages.INITIAL.options.KEEP_THE_KEY": {
+    "title": "留下钥匙",
+    "description": "战斗来取得钥匙。",
+    "gains": [
+      {
+        "resource": "KEY",
+        "amount": 1
+      }
+    ],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "COMBAT",
+        "amount": 1
+      }
+    ]
+  },
+  "THE_LANTERN_KEY.pages.INITIAL.options.RETURN_THE_KEY": {
+    "title": "交还钥匙",
+    "description": "获得[blue]{Gold}[/blue][gold]金币[/gold]。",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "THE_LEGENDS_WERE_TRUE.pages.INITIAL.options.NAB_THE_MAP": {
+    "title": "顺走地图",
+    "description": "获得[gold]藏宝图[/gold]。",
+    "gains": [
+      {
+        "resource": "QUEST_CARD",
+        "amount": 1,
+        "target": "藏宝图"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "THE_LEGENDS_WERE_TRUE.pages.INITIAL.options.SLOWLY_FIND_AN_EXIT": {
+    "title": "耐心寻找出口",
+    "description": "失去[red]{Damage}[/red]点生命。获得[blue]1[/blue]瓶随机[gold]药水[/gold]。",
+    "gains": [
+      {
+        "resource": "POTION",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "Damage"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "THIS_OR_THAT.pages.INITIAL.options.ORNATE": {
+    "title": "那个",
+    "description": "将一张[red]{Curse}[/red]加入你的[gold]牌组[/gold]。获得一件随机[gold]遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "Curse"
+      }
+    ],
+    "effects": []
+  },
+  "THIS_OR_THAT.pages.INITIAL.options.PLAIN": {
+    "title": "这个",
+    "description": "失去[red]{HpLoss}[/red]点生命。获得[blue]{Gold}[/blue][gold]金币[/gold]。",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "HpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "TINKER_TIME.pages.CHOOSE_CARD_TYPE.options.ATTACK": {
+    "title": "武器",
+    "description": "制作一张攻击牌。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "CUSTOMIZE_CARD",
+        "amount": 1,
+        "target": "武器"
+      }
+    ]
+  },
+  "TINKER_TIME.pages.CHOOSE_CARD_TYPE.options.POWER": {
+    "title": "装置",
+    "description": "制作一张能力牌。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "CUSTOMIZE_CARD",
+        "amount": 1,
+        "target": "装置"
+      }
+    ]
+  },
+  "TINKER_TIME.pages.CHOOSE_CARD_TYPE.options.SKILL": {
+    "title": "护具",
+    "description": "制作一张技能牌。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "CUSTOMIZE_CARD",
+        "amount": 1,
+        "target": "护具"
+      }
+    ]
+  },
+  "TINKER_TIME.pages.CHOOSE_RIDER.options.CHAOS": {
+    "title": "混沌",
+    "description": "将一张随机牌放入你的[gold]手牌[/gold]。这张牌在本回合可以免费打出。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "CUSTOMIZE_CARD",
+        "amount": 1,
+        "target": "混沌"
+      }
+    ]
+  },
+  "TINKER_TIME.pages.CHOOSE_RIDER.options.CHOKING": {
+    "title": "扼杀",
+    "description": "本回合，你每打出一张牌，该敌人失去[blue]{ChokingDamage}[/blue]点生命。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "CUSTOMIZE_CARD",
+        "amount": 1,
+        "target": "扼杀"
+      }
+    ]
+  },
+  "TINKER_TIME.pages.CHOOSE_RIDER.options.CURIOUS": {
+    "title": "好奇",
+    "description": "能力牌的耗能减少[blue]{CuriousReduction}[/blue]{energyPrefix:energyIcons(1)}。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "CUSTOMIZE_CARD",
+        "amount": 1,
+        "target": "好奇"
+      }
+    ]
+  },
+  "TINKER_TIME.pages.CHOOSE_RIDER.options.ENERGIZED": {
+    "title": "充能",
+    "description": "获得{EnergizedEnergy:energyIcons()}。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "CUSTOMIZE_CARD",
+        "amount": 1,
+        "target": "充能"
+      }
+    ]
+  },
+  "TINKER_TIME.pages.CHOOSE_RIDER.options.EXPERTISE": {
+    "title": "专长",
+    "description": "获得[blue]{ExpertiseStrength}[/blue]点[gold]力量[/gold]。获得[blue]{ExpertiseDexterity}[/blue]点[gold]敏捷[/gold]。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "CUSTOMIZE_CARD",
+        "amount": 1,
+        "target": "专长"
+      }
+    ]
+  },
+  "TINKER_TIME.pages.CHOOSE_RIDER.options.IMPROVEMENT": {
+    "title": "精进",
+    "description": "在战斗结束时，随机[gold]升级[/gold]一张牌。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "CUSTOMIZE_CARD",
+        "amount": 1,
+        "target": "精进"
+      }
+    ]
+  },
+  "TINKER_TIME.pages.CHOOSE_RIDER.options.SAPPING": {
+    "title": "削弱",
+    "description": "给予[blue]{SappingWeak}[/blue]层[gold]虚弱[/gold]。给予[blue]{SappingVulnerable}[/blue]层[gold]易伤[/gold]。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "CUSTOMIZE_CARD",
+        "amount": 1,
+        "target": "削弱"
+      }
+    ]
+  },
+  "TINKER_TIME.pages.CHOOSE_RIDER.options.VIOLENCE": {
+    "title": "暴力",
+    "description": "额外命中[blue]2[/blue]次。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "CUSTOMIZE_CARD",
+        "amount": 1,
+        "target": "暴力"
+      }
+    ]
+  },
+  "TINKER_TIME.pages.CHOOSE_RIDER.options.WISDOM": {
+    "title": "智慧",
+    "description": "抽[blue]{WisdomCards}[/blue]张牌。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "CUSTOMIZE_CARD",
+        "amount": 1,
+        "target": "智慧"
+      }
+    ]
+  },
+  "TINKER_TIME.pages.INITIAL.options.CHOOSE_CARD_TYPE": {
+    "title": "接受",
+    "description": "制作一张定制卡牌加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "定制"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "TRASH_HEAP.pages.INITIAL.options.DIVE_IN": {
+    "title": "扎进垃圾堆",
+    "description": "失去[red]{HpLoss}[/red]点生命。获得一件被遗忘的旧日[gold]遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "旧日"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "HpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "TRASH_HEAP.pages.INITIAL.options.GRAB": {
+    "title": "随便拿点垃圾",
+    "description": "获得[blue]{Gold}[/blue][gold]金币[/gold]。获得一张被遗忘的旧日卡牌。",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      },
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "旧日"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "TRIAL.pages.INITIAL.options.ACCEPT": {
+    "title": "接受",
+    "description": "担当今天的判决者",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "NEXT_PAGE",
+        "amount": 1
+      }
+    ]
+  },
+  "TRIAL.pages.INITIAL.options.REJECT": {
+    "title": "拒绝",
+    "description": "[red]拒绝是不被允许的。[/red]",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "NEXT_PAGE",
+        "amount": 1
+      }
+    ]
+  },
+  "TRIAL.pages.MERCHANT.options.GUILTY": {
+    "title": "判决：有罪",
+    "description": "将一张[red]悔恨[/red]加入你的[gold]牌组[/gold]。获得[blue]2[/blue]件随机[gold]遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 2,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "悔恨"
+      }
+    ],
+    "effects": []
+  },
+  "TRIAL.pages.MERCHANT.options.INNOCENT": {
+    "title": "判决：无罪",
+    "description": "将一张[red]羞耻[/red]加入你的[gold]牌组[/gold]。[gold]升级[/gold][blue]2[/blue]张牌。",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": 2
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "羞耻"
+      }
+    ],
+    "effects": []
+  },
+  "TRIAL.pages.NOBLE.options.GUILTY": {
+    "title": "判决：有罪",
+    "description": "回复[green]10[/green]点生命。",
+    "gains": [
+      {
+        "resource": "HEAL",
+        "amount": 10
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "TRIAL.pages.NOBLE.options.INNOCENT": {
+    "title": "判决：无罪",
+    "description": "将一张[red]悔恨[/red]加入你的[gold]牌组[/gold]。获得[blue]300[/blue][gold]金币[/gold]。",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": 300
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "悔恨"
+      }
+    ],
+    "effects": []
+  },
+  "TRIAL.pages.NONDESCRIPT.options.GUILTY": {
+    "title": "判决：有罪",
+    "description": "将一张[red]疑虑[/red]加入你的[gold]牌组[/gold]。获得[blue]2[/blue]次卡牌奖励。",
+    "gains": [
+      {
+        "resource": "CARD_REWARD",
+        "amount": 2
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "疑虑"
+      }
+    ],
+    "effects": []
+  },
+  "TRIAL.pages.NONDESCRIPT.options.INNOCENT": {
+    "title": "判决：无罪",
+    "description": "将一张[red]疑虑[/red]加入你的[gold]牌组[/gold]。[gold]变化[/gold][blue]2[/blue]张牌。",
+    "gains": [
+      {
+        "resource": "TRANSFORM",
+        "amount": 2
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "疑虑"
+      }
+    ],
+    "effects": []
+  },
+  "TRIAL.pages.REJECT.options.ACCEPT": {
+    "title": "接受",
+    "description": "放弃。担当今天的判决者。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "NEXT_PAGE",
+        "amount": 1
+      }
+    ]
+  },
+  "TRIAL.pages.REJECT.options.DOUBLE_DOWN": {
+    "title": "坚持到底",
+    "description": "[red]直面致命的后果。[/red]",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LETHAL_RISK",
+        "amount": 1
+      }
+    ]
+  },
+  "UNREST_SITE.pages.INITIAL.options.KILL": {
+    "title": "杀死树木",
+    "description": "失去[red]{MaxHpLoss}[/red]点最大生命。获得一件随机[gold]遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "MaxHpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "UNREST_SITE.pages.INITIAL.options.REST": {
+    "title": "就这样休息",
+    "description": "[green]回复全部生命值。[/green]获得[red]睡眠不佳[/red]。",
+    "gains": [
+      {
+        "resource": "HEAL",
+        "amount": "ALL"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "睡眠不佳"
+      }
+    ],
+    "effects": []
+  },
+  "WAR_HISTORIAN_REPY.pages.INITIAL.options.UNLOCK_CAGE": {
+    "title": "打开笼子",
+    "description": "失去[gold]灯火钥匙[/gold]。获得[gold]历史课[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "历史课"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "KEY",
+        "amount": 1,
+        "target": "灯火钥匙"
+      }
+    ],
+    "effects": []
+  },
+  "WAR_HISTORIAN_REPY.pages.INITIAL.options.UNLOCK_CHEST": {
+    "title": "打开宝箱",
+    "description": "失去[gold]灯火钥匙[/gold]。获得[blue]2[/blue]瓶随机[gold]药水[/gold]和[blue]2[/blue]件随机[gold]遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "POTION",
+        "amount": 2,
+        "target": "随机"
+      },
+      {
+        "resource": "RELIC",
+        "amount": 2,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "KEY",
+        "amount": 1,
+        "target": "灯火钥匙"
+      }
+    ],
+    "effects": []
+  },
+  "WATERFALL_OF_OBVIOUS_SECRETS.pages.ENTER.options.BEAT_UP": {
+    "title": "揍他一顿",
+    "description": "获得一件随机遗物。将[blue]{BeatUpCurseCount}[/blue]张[red]愧疚[/red]加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": {
+          "variable": "BeatUpCurseCount"
+        },
+        "target": "愧疚"
+      }
+    ],
+    "effects": []
+  },
+  "WATERFALL_OF_OBVIOUS_SECRETS.pages.ENTER.options.BE_NICE": {
+    "title": "温柔以待",
+    "description": "获得[gold]黯淡匕首[/gold]。",
+    "gains": [
+      {
+        "resource": "ITEM",
+        "amount": 1,
+        "target": "黯淡匕首"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "WATERFALL_OF_OBVIOUS_SECRETS.pages.ENTER.options.NEGOTIATE": {
+    "title": "交涉",
+    "description": "失去[blue]{NegotiateCostKey}[/blue] [gold]金币[/gold]，获得一张随机[gold]稀有[/gold]牌。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "随机稀有"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "NegotiateCostKey"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "WATERFALL_OF_OBVIOUS_SECRETS.pages.ENTER.options.NEGOTIATE_LOCKED": {
+    "title": "锁定",
+    "description": "需要[blue]{NegotiateCostKey}[/blue][gold]金币[/gold]。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "WATERLOGGED_SCRIPTORIUM.pages.INITIAL.options.BLOODY_INK": {
+    "title": "血液墨水",
+    "description": "获得[green]6[/green]点最大生命。",
+    "gains": [
+      {
+        "resource": "MAX_HP",
+        "amount": 6
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "WATERLOGGED_SCRIPTORIUM.pages.INITIAL.options.PRICKLY_SPONGE": {
+    "title": "扎手海绵",
+    "description": "支付[red]{PricklySpongeGold}[/red][gold]金币[/gold]。给[blue]{Cards}[/blue]张牌[gold]附魔[/gold]：[purple]稳定[/purple]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": {
+          "variable": "Cards"
+        },
+        "target": "稳定"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "PricklySpongeGold"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "WATERLOGGED_SCRIPTORIUM.pages.INITIAL.options.PRICKLY_SPONGE_LOCKED": {
+    "title": "锁定",
+    "description": "需要[blue]{PricklySpongeGold}[/blue][gold]金币[/gold]。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "WATERLOGGED_SCRIPTORIUM.pages.INITIAL.options.TENTACLE_QUILL": {
+    "title": "触手羽毛笔",
+    "description": "支付[red]{Gold}[/red][gold]金币[/gold]。给一张牌[gold]附魔[/gold]：[purple]稳定[/purple]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": 1,
+        "target": "稳定"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "WATERLOGGED_SCRIPTORIUM.pages.INITIAL.options.TENTACLE_QUILL_LOCKED": {
+    "title": "锁定",
+    "description": "需要[blue]{Gold}[/blue][gold]金币[/gold]。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "WELCOME_TO_WONGOS.pages.INITIAL.options.BARGAIN_BIN": {
+    "title": "旺购的打折货物",
+    "description": "支付[red]{BargainBinCost}[/red][gold]金币[/gold]。获得[blue]1[/blue]件随机[gold]普通遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "随机普通"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "BargainBinCost"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "WELCOME_TO_WONGOS.pages.INITIAL.options.BARGAIN_BIN_LOCKED": {
+    "title": "锁定",
+    "description": "需要[blue]{BargainBinCost}[/blue][gold]金币[/gold]。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "WELCOME_TO_WONGOS.pages.INITIAL.options.FEATURED_ITEM": {
+    "title": "旺购的特选商品",
+    "description": "支付[red]{FeaturedItemCost}[/red][gold]金币[/gold]。获得[gold]{RandomRelic}[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "RandomRelic"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "FeaturedItemCost"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "WELCOME_TO_WONGOS.pages.INITIAL.options.FEATURED_ITEM_LOCKED": {
+    "title": "锁定",
+    "description": "需要[blue]{FeaturedItemCost}[/blue][gold]金币[/gold]。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "WELCOME_TO_WONGOS.pages.INITIAL.options.LEAVE": {
+    "title": "离开",
+    "description": "随机[red]降级[/red]一张牌。",
+    "gains": [],
+    "costs": [
+      {
+        "resource": "DOWNGRADE",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "effects": []
+  },
+  "WELCOME_TO_WONGOS.pages.INITIAL.options.MYSTERY_BOX": {
+    "title": "旺购的神秘盲盒",
+    "description": "支付[red]{MysteryBoxCost}[/red][gold]金币[/gold]。在[blue]{MysteryBoxCombatCount}[/blue]场战斗后获得[blue]{MysteryBoxRelicCount}[/blue]个随机[gold]遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "DELAYED_RELIC",
+        "amount": {
+          "variable": "MysteryBoxRelicCount"
+        },
+        "target": "MysteryBoxCombatCount"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "MysteryBoxCost"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "WELCOME_TO_WONGOS.pages.INITIAL.options.MYSTERY_BOX_LOCKED": {
+    "title": "锁定",
+    "description": "需要[blue]{MysteryBoxCost}[/blue][gold]金币[/gold]。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "WELLSPRING.pages.INITIAL.options.BATHE": {
+    "title": "沐浴",
+    "description": "从你的[gold]牌组[/gold]中移除[blue]1[/blue]张牌。将[blue]{BatheCurses}[/blue]张[red]愧疚[/red]添加到你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "REMOVE",
+        "amount": 1
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": {
+          "variable": "BatheCurses"
+        },
+        "target": "愧疚"
+      }
+    ],
+    "effects": []
+  },
+  "WELLSPRING.pages.INITIAL.options.BOTTLE": {
+    "title": "装瓶",
+    "description": "获得[blue]1[/blue]瓶随机[gold]药水[/gold]。",
+    "gains": [
+      {
+        "resource": "POTION",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "WHISPERING_HOLLOW.pages.INITIAL.options.GOLD": {
+    "title": "交换金币",
+    "description": "失去[red]{Gold}[/red][gold]金币[/gold]。获得[blue]2[/blue]瓶随机[gold]药水[/gold]。",
+    "gains": [
+      {
+        "resource": "POTION",
+        "amount": 2,
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "WHISPERING_HOLLOW.pages.INITIAL.options.HUG": {
+    "title": "拥抱树木",
+    "description": "失去[red]{HpLoss}[/red]点生命。选择一张牌[gold]变化[/gold]。",
+    "gains": [
+      {
+        "resource": "TRANSFORM",
+        "amount": 1
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "HpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "WOOD_CARVINGS.pages.INITIAL.options.BIRD": {
+    "title": "鸟",
+    "description": "选择[blue]1[/blue]张初始牌[gold]变化[/gold]为[gold]{BirdCard}[/gold]。",
+    "gains": [
+      {
+        "resource": "TRANSFORM",
+        "amount": 1,
+        "target": "BirdCard"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "WOOD_CARVINGS.pages.INITIAL.options.SNAKE": {
+    "title": "蛇",
+    "description": "给[blue]1[/blue]张牌[gold]附魔[/gold]：[purple]{SnakeEnchantment}[/purple]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": 1,
+        "target": "SnakeEnchantment"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "WOOD_CARVINGS.pages.INITIAL.options.SNAKE_LOCKED": {
+    "title": "锁定",
+    "description": "你没有任何牌可以添加附魔：[purple]蛇行[/purple]。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "WOOD_CARVINGS.pages.INITIAL.options.TORUS": {
+    "title": "圆环",
+    "description": "选择[blue]1[/blue]张初始牌[gold]变化[/gold]为[gold]{ToricCard}[/gold]。",
+    "gains": [
+      {
+        "resource": "TRANSFORM",
+        "amount": 1,
+        "target": "ToricCard"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "WUPPY_IN_TROUBLE.pages.INITIAL.options.BE_CAUTIOUS": {
+    "title": "谨慎行事",
+    "description": "失去[red]{HpLoss}[/red]点生命。获得拥有[green]{CautiousWuppyHp}[/green]生命的[gold]瓦皮[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "瓦皮"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "HpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "WUPPY_IN_TROUBLE.pages.INITIAL.options.HELP_IMMEDIATELY": {
+    "title": "立即救助",
+    "description": "将一张[red]受伤[/red]加入你的[gold]牌组[/gold]。获得一只拥有[green]{ImmediateWuppyHp}[/green]点生命的[gold]瓦皮[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "瓦皮"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "STATUS",
+        "amount": 1,
+        "target": "受伤"
+      }
+    ],
+    "effects": []
+  },
+  "WUPPY_IN_TROUBLE.pages.INITIAL.options.IGNORE": {
+    "title": "无视",
+    "description": "获得一瓶随机药水。",
+    "gains": [
+      {
+        "resource": "POTION",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "ZEN_WEAVER.pages.INITIAL.options.ARACHNID_ACUPUNCTURE": {
+    "title": "蜘蛛针灸",
+    "description": "支付[red]{ArachnidAcupunctureCost}[/red][gold]金币[/gold]。从你的[gold]牌组[/gold]中移除[blue]2[/blue]张牌。",
+    "gains": [
+      {
+        "resource": "REMOVE",
+        "amount": 2
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "ArachnidAcupunctureCost"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "ZEN_WEAVER.pages.INITIAL.options.BREATHING_TECHNIQUES": {
+    "title": "呼吸技法",
+    "description": "支付[red]{BreathingTechniquesCost}[/red][gold]金币[/gold]。将一张[gold]开悟[/gold]加入到你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "开悟"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "BreathingTechniquesCost"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "ZEN_WEAVER.pages.INITIAL.options.EMOTIONAL_AWARENESS": {
+    "title": "情绪觉察",
+    "description": "支付[red]{EmotionalAwarenessCost}[/red][gold]金币[/gold]。从你的[gold]牌组[/gold]中移除[blue]1[/blue]张牌。",
+    "gains": [
+      {
+        "resource": "REMOVE",
+        "amount": 1
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "EmotionalAwarenessCost"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "ZEN_WEAVER.pages.INITIAL.options.LOCKED": {
+    "title": "锁定",
+    "description": "[gold]金币[/gold]不足。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  },
+  "ALCHEMICAL_COFFER.eventDescription": {
+    "title": "炼金箱",
+    "description": "获得[blue]{PotionSlots}[/blue]个放有随机[gold]药水[/gold]的药水栏位。",
+    "gains": [
+      {
+        "resource": "POTION_SLOT",
+        "amount": {
+          "variable": "PotionSlots"
+        }
+      },
+      {
+        "resource": "POTION",
+        "amount": {
+          "variable": "PotionSlots"
+        },
+        "target": "随机"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "ARCANE_SCROLL.eventDescription": {
+    "title": "奥术卷轴",
+    "description": "获得一张随机[gold]稀有牌[/gold]。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "随机稀有"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "ARCHAIC_TOOTH.eventDescription": {
+    "title": "古老牙齿",
+    "description": "将{StarterCard.StringValue:cond:[gold]{StarterCard}[/gold][gold]变化[/gold]为[gold]{AncientCard}[/gold]|一张初始卡牌[gold]变化[/gold]为先古版本}。",
+    "gains": [
+      {
+        "resource": "TRANSFORM",
+        "amount": 1,
+        "target": "先古版本"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "ASTROLABE.eventDescription": {
+    "title": "星盘",
+    "description": "选择[blue]{Cards}[/blue]张牌进行[gold]变化[/gold]，然后将这些牌[gold]升级[/gold]。",
+    "gains": [
+      {
+        "resource": "TRANSFORM",
+        "amount": {
+          "variable": "Cards"
+        }
+      },
+      {
+        "resource": "UPGRADE",
+        "amount": {
+          "variable": "Cards"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "BEAUTIFUL_BRACELET.eventDescription": {
+    "title": "华美手镯",
+    "description": "为你[gold]牌组[/gold]中的随机[blue]{Cards}[/blue]张牌[gold]附魔[/gold]：[purple]迅捷{Swift}[/purple]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": {
+          "variable": "Cards"
+        },
+        "target": "迅捷"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "BIG_MUSHROOM.eventDescription": {
+    "title": "大蘑菇",
+    "description": "在每场战斗开始时，[red]少抽[/red][blue]2[/blue]张牌。最大生命值提升[green]{MaxHp}[/green]。",
+    "gains": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "MaxHp"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "START_DRAW",
+        "amount": 2
+      }
+    ],
+    "effects": []
+  },
+  "BIIIG_HUG.eventDescription": {
+    "title": "大～抱抱",
+    "description": "从你的[gold]牌组[/gold]中移除[blue]{Cards}[/blue]张牌。每当你的[gold]抽牌堆[/gold]打乱洗牌时，将一张[gold]煤灰[/gold]加入你的[gold]抽牌堆[/gold]。",
+    "gains": [
+      {
+        "resource": "REMOVE",
+        "amount": {
+          "variable": "Cards"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "SHUFFLE_STATUS",
+        "amount": 1,
+        "target": "煤灰"
+      }
+    ],
+    "effects": []
+  },
+  "BLOOD_SOAKED_ROSE.eventDescription": {
+    "title": "血染玫瑰",
+    "description": "将[blue]1[/blue]张[red]执迷[/red]加入你的[gold]牌组[/gold]。在回合开始时获得{Energy:energyIcons()}。",
+    "gains": [
+      {
+        "resource": "ENERGY_PER_TURN",
+        "amount": {
+          "variable": "Energy"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "执迷"
+      }
+    ],
+    "effects": []
+  },
+  "CALLING_BELL.eventDescription": {
+    "title": "召唤铃铛",
+    "description": "获得一个独特的[red]诅咒[/red]和[blue]{Relics}[/blue]件[gold]遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": {
+          "variable": "Relics"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1
+      }
+    ],
+    "effects": []
+  },
+  "CLAWS.eventDescription": {
+    "title": "利爪",
+    "description": "将至多[blue]{Cards}[/blue]张牌[gold]变化[/gold]为[gold]撕咬[/gold]",
+    "gains": [
+      {
+        "resource": "TRANSFORM_UP_TO",
+        "amount": {
+          "variable": "Cards"
+        },
+        "target": "撕咬"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "CURSED_PEARL.eventDescription": {
+    "title": "诅咒珍珠",
+    "description": "获得一张[red]贪婪[/red]，获得[blue]{Gold}[/blue][gold]金币[/gold]。",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "贪婪"
+      }
+    ],
+    "effects": []
+  },
+  "DISTINGUISHED_CAPE.eventDescription": {
+    "title": "卓越斗篷",
+    "description": "将[blue]{Curses}[/blue]张随机[red]诅咒[/red]牌和[blue]{Cards}[/blue]张[gold]灵体[/gold]加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": {
+          "variable": "Cards"
+        },
+        "target": "灵体"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": {
+          "variable": "Curses"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "DOWSING_ROD.eventDescription": {
+    "title": "寻龙尺",
+    "description": "将[blue]1[/blue]张[gold]探寻[/gold]加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "探寻"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "DUSTY_TOME.eventDescription": {
+    "title": "尘封魔典",
+    "description": "获得{AncientCard.StringValue:cond:[gold]{}+[/gold]|一张[gold]先古牌[/gold]}。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "先古牌"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "ELECTRIC_SHRYMP.eventDescription": {
+    "title": "放电异虾",
+    "description": "选择一张技能牌为它[gold]附魔[/gold]：[purple]注能[/purple]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": 1,
+        "target": "注能"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "EMPTY_CAGE.eventDescription": {
+    "title": "空鸟笼",
+    "description": "移除[gold]牌组[/gold]中的[blue]{Cards}[/blue]张牌。",
+    "gains": [
+      {
+        "resource": "REMOVE",
+        "amount": {
+          "variable": "Cards"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "FRAGRANT_MUSHROOM.eventDescription": {
+    "title": "芳香蘑菇",
+    "description": "失去[red]{HpLoss}[/red]点生命，然后随机[gold]升级[/gold][blue]{Cards}[/blue]张牌。",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": {
+          "variable": "Cards"
+        },
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "HpLoss"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "FUR_COAT.eventDescription": {
+    "title": "皮草大衣",
+    "description": "随机标记[blue]{Combats}[/blue]处战斗。这些战斗中的敌人将只有[blue]1[/blue]点生命。",
+    "gains": [
+      {
+        "resource": "WEAKEN_COMBAT",
+        "amount": {
+          "variable": "Combats"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "GOLDEN_COMPASS.eventDescription": {
+    "title": "黄金罗盘",
+    "description": "将第[blue]2[/blue][gold]阶段[/gold]的地图替换为一条特殊的直道。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "REPLACE_MAP",
+        "amount": 1
+      }
+    ]
+  },
+  "HEFTY_TABLET.eventDescription": {
+    "title": "沉重石板",
+    "description": "从[blue]{Cards}[/blue]张稀有牌中选择[blue]1[/blue]张加入你的[gold]牌组[/gold]。将[blue]1[/blue]张[red]受伤[/red]加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "CHOOSE_CARD",
+        "amount": 1,
+        "target": "稀有"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "STATUS",
+        "amount": 1,
+        "target": "受伤"
+      }
+    ],
+    "effects": []
+  },
+  "JEWELED_MASK.eventDescription": {
+    "title": "宝石面具",
+    "description": "在每场战斗开始时，将一张随机能力牌从你的[gold]抽牌堆[/gold]放入你的[gold]手牌[/gold]，这张牌在本场战斗可以免费打出。",
+    "gains": [
+      {
+        "resource": "PASSIVE",
+        "amount": 1,
+        "target": "免费能力牌"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "JEWELRY_BOX.eventDescription": {
+    "title": "珠宝盒",
+    "description": "将[blue]1[/blue]张[gold]神化[/gold]加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "神化"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "KALEIDOSCOPE.eventDescription": {
+    "title": "万花筒",
+    "description": "获得[blue]{Cards}[/blue]次来自其他角色的卡牌奖励。",
+    "gains": [
+      {
+        "resource": "CARD_REWARD",
+        "amount": {
+          "variable": "Cards"
+        },
+        "target": "其他角色"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "LARGE_CAPSULE.eventDescription": {
+    "title": "巨大扭蛋",
+    "description": "获得[blue]{Relics}[/blue]件随机[gold]遗物[/gold]。额外将一对[gold]打击[/gold]和[gold]防御[/gold]，加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": {
+          "variable": "Relics"
+        },
+        "target": "随机"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "ADD_CARD",
+        "amount": 2,
+        "target": "打击与防御"
+      }
+    ],
+    "effects": []
+  },
+  "LEAD_PAPERWEIGHT.eventDescription": {
+    "title": "铅制镇纸",
+    "description": "从[blue]2[/blue]张无色牌中选择[blue]1张[/blue]加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "CHOOSE_CARD",
+        "amount": 1,
+        "target": "无色"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "LEAFY_POULTICE.eventDescription": {
+    "title": "树叶药膏",
+    "description": "[gold]变化[/gold]你的[blue]1[/blue]张[gold]打击[/gold]和[blue]1[/blue]张[gold]防御[/gold]，然后失去[red]{MaxHp}[/red]点最大生命。",
+    "gains": [
+      {
+        "resource": "TRANSFORM",
+        "amount": 2,
+        "target": "打击与防御"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "MaxHp"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "LOOMING_FRUIT.eventDescription": {
+    "title": "布质果实",
+    "description": "获得[blue]{MaxHp}[/blue]点最大生命值。",
+    "gains": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "MaxHp"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "LOST_COFFER.eventDescription": {
+    "title": "失物盒",
+    "description": "获得[blue]1[/blue]次卡牌奖励和[blue]1[/blue]瓶随机[gold]药水[/gold]。",
+    "gains": [
+      {
+        "resource": "CARD_REWARD",
+        "amount": 1
+      },
+      {
+        "resource": "POTION",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "MASSIVE_SCROLL.eventDescription": {
+    "title": "巨大卷轴",
+    "description": "从[blue]3[/blue]张[gold]多人游戏牌[/gold]中选择[blue]1[/blue]张加入你的[gold]牌组[/gold]",
+    "gains": [
+      {
+        "resource": "CHOOSE_CARD",
+        "amount": 1,
+        "target": "多人牌"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "NEOWS_BONES.eventDescription": {
+    "title": "涅奥骨骰",
+    "description": "获得[blue]{Relics}[/blue]件随机[gold]涅奥{Relics:plural:遗物|遗物}[/gold]。将[blue]{Curses}[/blue]张随机[red]{Curses:plural:诅咒|诅咒}[/red]加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": {
+          "variable": "Relics"
+        },
+        "target": "涅奥"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": {
+          "variable": "Curses"
+        },
+        "target": "随机"
+      }
+    ],
+    "effects": []
+  },
+  "NEOWS_SACRIFICE.eventDescription": {
+    "title": "涅奥的牺牲",
+    "description": "获得[blue]1[/blue]瓶[gold]龙涎香[/gold]，并将[blue]1[/blue]张[red]愧疚[/red]加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "POTION",
+        "amount": 1,
+        "target": "龙涎香"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "愧疚"
+      }
+    ],
+    "effects": []
+  },
+  "NEOWS_TALISMAN.eventDescription": {
+    "title": "涅奥的护符",
+    "description": "[gold]升级[/gold]你的[blue]1[/blue]张[gold]打击[/gold]和[blue]1[/blue]张[gold]防御[/gold]。",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": 2,
+        "target": "打击与防御"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "NEOWS_TORMENT.eventDescription": {
+    "title": "涅奥的苦痛",
+    "description": "将[blue]1[/blue]张[gold]涅奥之怒[/gold]加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "涅奥之怒"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "NEW_LEAF.eventDescription": {
+    "title": "新叶",
+    "description": "[gold]变化[/gold][blue]{Cards}[/blue]张牌。",
+    "gains": [
+      {
+        "resource": "TRANSFORM",
+        "amount": {
+          "variable": "Cards"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "NUTRITIOUS_OYSTER.eventDescription": {
+    "title": "营养牡蛎",
+    "description": "获得[blue]{MaxHp}[/blue]点最大生命值。",
+    "gains": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "MaxHp"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "NUTRITIOUS_SOUP.eventDescription": {
+    "title": "营养汤",
+    "description": "为你[gold]牌组[/gold]中的所有“[gold]打击[/gold]”[gold]附魔[/gold]：[purple]特兹卡塔拉的余烬[/purple]",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": "ALL",
+        "target": "特兹卡塔拉的余烬"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "PAELS_CLAW.eventDescription": {
+    "title": "佩尔之爪",
+    "description": "为所有的“[gold]防御[/gold]”[gold]附魔[/gold]：[purple]{EnchantmentName}[/purple]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": "ALL",
+        "target": "防御"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "PAELS_GROWTH.eventDescription": {
+    "title": "佩尔的增生组织",
+    "description": "从[gold]牌组[/gold]中选择一张牌，为其[gold]附魔[/gold]：[purple]{EnchantmentName}[/purple]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": 1,
+        "target": "EnchantmentName"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "PAELS_HORN.eventDescription": {
+    "title": "佩尔之角",
+    "description": "将[blue]2[/blue]张[gold]放松[/gold]加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 2,
+        "target": "放松"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "PAELS_TOOTH.eventDescription": {
+    "title": "佩尔之牙",
+    "description": "从你的[gold]牌组[/gold]中选择[blue]{Cards}[/blue]张牌移除。在每场战斗结束时，将其中随机[blue]1[/blue]牌[gold]升级[/gold]然后返还。{CardTitles.StringValue:cond:\n\n被吞噬的牌：\n{}|}",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "TEMPORARY_REMOVE",
+        "amount": {
+          "variable": "Cards"
+        }
+      },
+      {
+        "resource": "UPGRADE_AND_RETURN",
+        "amount": 1
+      }
+    ]
+  },
+  "PHIAL_HOLSTER.eventDescription": {
+    "title": "药瓶皮套",
+    "description": "获得[blue]{PotionSlots}[/blue]个药水栏位并获得[blue]{Potions}[/blue]瓶随机[gold]药水[/gold]。",
+    "gains": [
+      {
+        "resource": "POTION_SLOT",
+        "amount": {
+          "variable": "PotionSlots"
+        }
+      },
+      {
+        "resource": "POTION",
+        "amount": {
+          "variable": "Potions"
+        },
+        "target": "随机"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "POMANDER.eventDescription": {
+    "title": "橙型香盒",
+    "description": "[gold]升级[/gold]一张牌。",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": 1
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "PRECARIOUS_SHEARS.eventDescription": {
+    "title": "松动羊毛剪",
+    "description": "从你的[gold]牌组[/gold]中移除[blue]{Cards}[/blue]张牌，然后失去[red]{Damage}[/red]点生命。",
+    "gains": [
+      {
+        "resource": "REMOVE",
+        "amount": {
+          "variable": "Cards"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "HP",
+        "amount": {
+          "variable": "Damage"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "PRECISE_SCISSORS.eventDescription": {
+    "title": "精准剪刀",
+    "description": "从你的[gold]牌组[/gold]中移除[blue]{Cards}[/blue]张牌。",
+    "gains": [
+      {
+        "resource": "REMOVE",
+        "amount": {
+          "variable": "Cards"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "PRESERVED_FOG.eventDescription": {
+    "title": "腌制活雾",
+    "description": "从你的[gold]牌组[/gold]中移除[blue]{Cards}[/blue]张牌。将一张[red]愚行[/red]加入你的牌组。",
+    "gains": [
+      {
+        "resource": "REMOVE",
+        "amount": {
+          "variable": "Cards"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CURSE",
+        "amount": 1,
+        "target": "愚行"
+      }
+    ],
+    "effects": []
+  },
+  "SCROLL_BOXES.eventDescription": {
+    "title": "卷轴箱",
+    "description": "从[blue]2[/blue]个卡牌包中选择[blue]1[/blue]包加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "CHOOSE_PACK",
+        "amount": 1
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SERE_TALON.eventDescription": {
+    "title": "原初之爪",
+    "description": "失去[blue]9[/blue]点最大生命值，将[blue]{Wishes}[/blue]张[purple]许愿[/purple]加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": {
+          "variable": "Wishes"
+        },
+        "target": "许愿"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "MAX_HP",
+        "amount": 9
+      }
+    ],
+    "effects": []
+  },
+  "SILKEN_TRESS.eventDescription": {
+    "title": "华美发束",
+    "description": "[red]失去[/red]所有金币。为第一次卡牌奖励中的所有牌[gold]附魔[/gold]：[purple]华彩[/purple]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": "ALL",
+        "target": "首次卡牌奖励"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD",
+        "amount": "ALL"
+      }
+    ],
+    "effects": []
+  },
+  "SMALL_CAPSULE.eventDescription": {
+    "title": "小型扭蛋",
+    "description": "获得一件随机[gold]遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "随机"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "STORYBOOK.eventDescription": {
+    "title": "故事书",
+    "description": "将[blue]1[/blue]张[gold]至亮之焰[/gold]添加到你的[gold]牌组[/gold]中。",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "至亮之焰"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "TANXS_WHISTLE.eventDescription": {
+    "title": "坦克斯的哨子",
+    "description": "将[blue]1[/blue]张[gold]吹哨[/gold]加入你的[gold]牌组[/gold]",
+    "gains": [
+      {
+        "resource": "CARD",
+        "amount": 1,
+        "target": "吹哨"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "TOUCH_OF_OROBAS.eventDescription": {
+    "title": "欧洛巴斯之触",
+    "description": "将{StarterRelic.StringValue:cond:[gold]{StarterRelic}[/gold]替换为[gold]{UpgradedRelic}[/gold]|你的初始[gold]遗物[/gold]替换为[gold]先古[/gold]版本}。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "先古版本"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "初始"
+      }
+    ],
+    "effects": []
+  },
+  "TOY_BOX.eventDescription": {
+    "title": "玩具盒",
+    "description": "获得[blue]{Relics}[/blue]件[gold]蜡制遗物[/gold]。每经过[blue]{Combats}[/blue]场战斗，你最左侧的[gold]蜡制遗物[/gold]将会融化。",
+    "gains": [
+      {
+        "resource": "TEMPORARY_RELIC",
+        "amount": {
+          "variable": "Relics"
+        },
+        "target": "Combats"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "WUPPY.eventDescription": {
+    "title": "瓦皮",
+    "description": "[gold]瓦皮[/gold]会在战斗中陪伴你并吸收所有攻击伤害。",
+    "gains": [
+      {
+        "resource": "PASSIVE",
+        "amount": 1,
+        "target": "吸收伤害"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "YUMMY_COOKIE.eventDescription": {
+    "title": "美味饼干",
+    "description": "[gold]升级[/gold][blue]{Cards}[/blue]张牌。",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": {
+          "variable": "Cards"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "TRI_BOOMERANG.description": {
+    "title": "三刃回旋镖",
+    "description": "从你的[gold]牌组[/gold]中选择[blue]{Cards}[/blue]张攻击牌。为这些牌[gold]附魔[/gold]：[purple]本能[/purple]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": {
+          "variable": "Cards"
+        },
+        "target": "本能"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "GLITTER.description": {
+    "title": "亮片",
+    "description": "为之后的所有卡牌奖励[gold]附魔[/gold]：[purple]华彩[/purple]。",
+    "gains": [
+      {
+        "resource": "ENCHANT",
+        "amount": "ALL",
+        "target": "后续卡牌奖励"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "WHISPERING_EARRING.description": {
+    "title": "低语耳环",
+    "description": "在每个回合开始时，获得{Energy:energyIcons()}。[red]瓦库将接管你的第一回合。[/red]",
+    "gains": [
+      {
+        "resource": "ENERGY_PER_TURN",
+        "amount": {
+          "variable": "Energy"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "FIRST_TURN_CONTROL",
+        "amount": 1
+      }
+    ],
+    "effects": []
+  },
+  "PAELS_TEARS.description": {
+    "title": "佩尔之泪",
+    "description": "如果你在拥有未花费的{energyPrefix:energyIcons(1)}情况下结束回合，则下个回合额外获得{Energy:energyIcons()}。",
+    "gains": [
+      {
+        "resource": "ENERGY",
+        "amount": {
+          "variable": "Energy"
+        },
+        "trigger": "上回合剩余能量"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "PAELS_EYE.description": {
+    "title": "佩尔之眼",
+    "description": "你在每场战斗中第一次没有打出任何牌就结束回合时，[gold]消耗[/gold]所有[gold]手牌[/gold]然后进行一个额外回合。",
+    "gains": [
+      {
+        "resource": "EXTRA_TURN",
+        "amount": 1,
+        "trigger": "每场首次空过"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "EXHAUST_HAND",
+        "amount": "ALL",
+        "trigger": "每场首次空过"
+      }
+    ],
+    "effects": []
+  },
+  "PAELS_WING.description": {
+    "title": "佩尔之翼",
+    "description": "你可以将你的卡牌奖励献祭给佩尔。每献祭[blue]{Sacrifices}[/blue]次，就能获得一件[gold]遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "trigger": "献祭奖励",
+        "interval": "Sacrifices"
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CARD_REWARD",
+        "amount": {
+          "variable": "Sacrifices"
+        },
+        "trigger": "可选献祭"
+      }
+    ],
+    "effects": []
+  },
+  "PAELS_FLESH.description": {
+    "title": "佩尔之肉",
+    "description": "从你的第[blue]3[/blue]回合开始，在回合开始时额外获得{Energy:energyIcons()}。",
+    "gains": [
+      {
+        "resource": "ENERGY",
+        "amount": {
+          "variable": "Energy"
+        },
+        "trigger": "第3回合起"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "PAELS_BLOOD.description": {
+    "title": "佩尔之血",
+    "description": "在你的回合开始时，额外抽[blue]{Cards}[/blue]张牌",
+    "gains": [
+      {
+        "resource": "DRAW_PER_TURN",
+        "amount": {
+          "variable": "Cards"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "PAELS_LEGION.description": {
+    "title": "佩尔的士兵",
+    "description": "将你从一张卡牌中获得的[gold]格挡[/gold]翻倍，然后此遗物会休眠[blue]{Turns}[/blue]回合。",
+    "gains": [
+      {
+        "resource": "DOUBLE_BLOCK",
+        "amount": 1,
+        "trigger": "冷却结束后的单张牌",
+        "interval": "Turns"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "MEAT_CLEAVER.description": {
+    "title": "切肉刀",
+    "description": "你可以在休息处进行[gold]烹饪[/gold]。",
+    "gains": [
+      {
+        "resource": "COOK",
+        "amount": 1,
+        "trigger": "火堆"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "CROSSBOW.description": {
+    "title": "十字弓",
+    "description": "在你的回合开始时，将一张随机[gold]攻击牌[/gold]加入你的[gold]手牌[/gold]。这张牌在本回合可以免费打出。",
+    "gains": [
+      {
+        "resource": "FREE_ATTACK",
+        "amount": 1,
+        "trigger": "每回合"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "PUMPKIN_CANDLE.description": {
+    "title": "南瓜蜡烛",
+    "description": "在每个回合开始时获得{Energy:energyIcons()}。这件遗物会在[blue]{CombatCount}[/blue]场战斗后熄灭。可以在[gold]休息处[/gold]为其[gold]添火[/gold]。",
+    "gains": [
+      {
+        "resource": "ENERGY",
+        "amount": {
+          "variable": "Energy"
+        },
+        "trigger": "点燃期间每回合",
+        "interval": "CombatCount"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "RADIANT_PEARL.description": {
+    "title": "发光珍珠",
+    "description": "在每场战斗开始时，将[blue]{Cards}[/blue]张[gold]冷光[/gold]加入你的[gold]手牌[/gold]。",
+    "gains": [
+      {
+        "resource": "ADD_TO_HAND",
+        "amount": {
+          "variable": "Cards"
+        },
+        "trigger": "战斗开始"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SIGNET_RING.description": {
+    "title": "图章戒指",
+    "description": "拾起时，获得[blue]{Gold}[/blue][gold]金币[/gold]。",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "VELVET_CHOKER.description": {
+    "title": "天鹅绒颈圈",
+    "description": "在每回合开始时获得{Energy:energyIcons()}。你每回合不能打出超过[blue]{Cards}[/blue]张牌。",
+    "gains": [
+      {
+        "resource": "ENERGY_PER_TURN",
+        "amount": {
+          "variable": "Energy"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "PLAY_LIMIT",
+        "amount": {
+          "variable": "Cards"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "DELICATE_FROND.description": {
+    "title": "娇嫩蕨草",
+    "description": "在每场战斗开始时，用随机[gold]药水[/gold]将你的空药水栏位填满。",
+    "gains": [
+      {
+        "resource": "FILL_POTIONS",
+        "amount": "ALL",
+        "trigger": "战斗开始"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "FIDDLE.description": {
+    "title": "小提琴",
+    "description": "在每个回合开始时，额外抽[blue]{Cards}[/blue]张牌。你在回合进行中不再能抽任何牌。",
+    "gains": [
+      {
+        "resource": "DRAW_PER_TURN",
+        "amount": {
+          "variable": "Cards"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "NO_MIDTURN_DRAW",
+        "amount": 1
+      }
+    ],
+    "effects": []
+  },
+  "SPIKED_GAUNTLETS.description": {
+    "title": "带刺手甲",
+    "description": "在每回合开始时获得{Energy:energyIcons()}。能力牌的耗能增加[blue]1[/blue]{energyPrefix:energyIcons(1)}。",
+    "gains": [
+      {
+        "resource": "ENERGY_PER_TURN",
+        "amount": {
+          "variable": "Energy"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "POWER_COST",
+        "amount": 1
+      }
+    ],
+    "effects": []
+  },
+  "SNECKO_EYE.description": {
+    "title": "异蛇之眼",
+    "description": "每回合多抽[blue]{Cards}[/blue]张牌。每场战斗开始时获得[red]混乱[/red]效果。",
+    "gains": [
+      {
+        "resource": "DRAW_PER_TURN",
+        "amount": {
+          "variable": "Cards"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "CONFUSION",
+        "amount": 1
+      }
+    ],
+    "effects": []
+  },
+  "WAR_HAMMER.description": {
+    "title": "战锤",
+    "description": "每当你击败一名[gold]精英[/gold]敌人的时候，随机[gold]升级[/gold][blue]{Cards}[/blue]张牌。",
+    "gains": [
+      {
+        "resource": "RANDOM_UPGRADE",
+        "amount": {
+          "variable": "Cards"
+        },
+        "trigger": "击败精英"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "THROWING_AXE.description": {
+    "title": "投斧",
+    "description": "你在每场战斗中打出的第一张牌会多打出一次。",
+    "gains": [
+      {
+        "resource": "REPLAY",
+        "amount": 1,
+        "trigger": "每场第一张牌"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "PRISMATIC_GEM.description": {
+    "title": "棱彩宝石",
+    "description": "在每个回合开始时获得{Energy:energyIcons()}。卡牌奖励现在会包含其他颜色的卡牌。",
+    "gains": [
+      {
+        "resource": "ENERGY_PER_TURN",
+        "amount": {
+          "variable": "Energy"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "OTHER_COLORS",
+        "amount": 1
+      }
+    ]
+  },
+  "SAND_CASTLE.description": {
+    "title": "沙堡",
+    "description": "拾起时，随机[gold]升级[/gold][blue]{Cards}[/blue]张牌。",
+    "gains": [
+      {
+        "resource": "UPGRADE",
+        "amount": {
+          "variable": "Cards"
+        },
+        "target": "随机"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "DRIFTWOOD.description": {
+    "title": "浮木",
+    "description": "你可以在每一个卡牌奖励中重掷一次。",
+    "gains": [
+      {
+        "resource": "REROLL",
+        "amount": 1,
+        "trigger": "每次卡牌奖励"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SEA_GLASS.description": {
+    "title": "海玻璃",
+    "description": "查看[blue]{Cards}[/blue]张来自{Character.StringValue:cond:[gold]{}[/gold]|其他角色}的牌。从中选择任意数量的卡牌加入你的[gold]牌组[/gold]。",
+    "gains": [
+      {
+        "resource": "DRAFT_POOL",
+        "amount": {
+          "variable": "Cards"
+        },
+        "trigger": "拾取时任选"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SOZU.description": {
+    "title": "添水",
+    "description": "在每回合开始时获得{Energy:energyIcons()}。你无法再获得[gold]药水[/gold]。",
+    "gains": [
+      {
+        "resource": "ENERGY_PER_TURN",
+        "amount": {
+          "variable": "Energy"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "NO_POTIONS",
+        "amount": 1
+      }
+    ],
+    "effects": []
+  },
+  "PANDORAS_BOX.description": {
+    "title": "潘多拉魔盒",
+    "description": "[gold]变化[/gold]所有“[gold]打击[/gold]”和“[gold]防御[/gold]”。",
+    "gains": [
+      {
+        "resource": "TRANSFORM",
+        "amount": "ALL",
+        "target": "打击与防御"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "ECTOPLASM.description": {
+    "title": "灵体外质",
+    "description": "你不能再获得任何[gold]金币[/gold]。在回合开始时获得{Energy:energyIcons()}",
+    "gains": [
+      {
+        "resource": "ENERGY_PER_TURN",
+        "amount": {
+          "variable": "Energy"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "NO_GOLD",
+        "amount": 1
+      }
+    ],
+    "effects": []
+  },
+  "TOASTY_MITTENS.description": {
+    "title": "烘焙手套",
+    "description": "在你的回合开始时，[gold]消耗[/gold]你[gold]手牌[/gold]中的[blue]1[/blue]张牌并获得[blue]{StrengthPower}[/blue]点[gold]力量[/gold]。",
+    "gains": [
+      {
+        "resource": "STRENGTH_PER_TURN",
+        "amount": {
+          "variable": "StrengthPower"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "EXHAUST_PER_TURN",
+        "amount": 1
+      }
+    ],
+    "effects": []
+  },
+  "VERY_HOT_COCOA.description": {
+    "title": "烫嘴可可",
+    "description": "在每场战斗的第一回合额外获得[blue]{Energy:energyIcons()}[/blue]。",
+    "gains": [
+      {
+        "resource": "ENERGY",
+        "amount": {
+          "variable": "Energy"
+        },
+        "trigger": "首回合"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "LAVA_ROCK.description": {
+    "title": "熔岩石",
+    "description": "[blue]第一[/blue][gold]阶段[/gold]的Boss敌人额外掉落[blue]{Relics}[/blue]件[gold]遗物[/gold]。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": {
+          "variable": "Relics"
+        },
+        "trigger": "第一阶段Boss"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "GLASS_EYE.description": {
+    "title": "玻璃眼珠",
+    "description": "拾起时，获得[blue]2[/blue]组[gold]普通[/gold]、[blue]2[/blue]组[gold]罕见[/gold]、和[blue]1[/blue]组[gold]稀有[/gold]卡牌奖励。",
+    "gains": [
+      {
+        "resource": "CARD_REWARD",
+        "amount": 5
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SILVER_CRUCIBLE.description": {
+    "title": "白银熔炉",
+    "description": "你遇到的前[blue]{Cards}[/blue]次卡牌奖励将是被[gold]升级[/gold]过的。你打开的第一个宝箱将是[red]空的[/red]",
+    "gains": [
+      {
+        "resource": "UPGRADED_REWARDS",
+        "amount": {
+          "variable": "Cards"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "FIRST_CHEST",
+        "amount": 1
+      }
+    ],
+    "effects": []
+  },
+  "STONE_HUMIDIFIER.description": {
+    "title": "石炉加湿器",
+    "description": "每当你在[gold]休息处[/gold][gold]休息[/gold]时，将你的最大生命值提升[blue]{MaxHp}[/blue]点。",
+    "gains": [
+      {
+        "resource": "MAX_HP",
+        "amount": {
+          "variable": "MaxHp"
+        },
+        "trigger": "火堆休息"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "RUNIC_PYRAMID.description": {
+    "title": "符文金字塔",
+    "description": "你在回合结束时不再自动丢弃所有[gold]手牌[/gold]。",
+    "gains": [
+      {
+        "resource": "RETAIN_HAND",
+        "amount": "ALL",
+        "trigger": "回合结束"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "WINGED_BOOTS.description": {
+    "title": "羽翼之靴",
+    "description": "你在选择下一层的房间时有[blue]{Rooms}[/blue]次机会可以无视当前的路线。",
+    "gains": [
+      {
+        "resource": "FREE_ROUTE",
+        "amount": {
+          "variable": "Rooms"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "BRILLIANT_SCARF.description": {
+    "title": "艳丽围巾",
+    "description": "你每回合从你的手牌打出的第[blue]6[/blue]张牌可以被免费打出。",
+    "gains": [
+      {
+        "resource": "FREE_PLAY",
+        "amount": 1,
+        "trigger": "每回合第六张牌"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "PHILOSOPHERS_STONE.description": {
+    "title": "贤者之石",
+    "description": "在每回合开始时获得{Energy:energyIcons()}。所有敌人初始获得[blue]{StrengthPower}[/blue]点[gold]力量[/gold]。",
+    "gains": [
+      {
+        "resource": "ENERGY_PER_TURN",
+        "amount": {
+          "variable": "Energy"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "ENEMY_STRENGTH",
+        "amount": {
+          "variable": "StrengthPower"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "BLESSED_ANTLER.description": {
+    "title": "赐福鹿角",
+    "description": "在每回合开始时获得{Energy:energyIcons()}。在战斗开始时，将[blue]{Cards}[/blue]张[gold]晕眩[/gold]放入你的[gold]抽牌堆[/gold]。",
+    "gains": [
+      {
+        "resource": "ENERGY_PER_TURN",
+        "amount": {
+          "variable": "Energy"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "COMBAT_STATUS",
+        "amount": {
+          "variable": "Cards"
+        },
+        "target": "晕眩"
+      }
+    ],
+    "effects": []
+  },
+  "BOOMING_CONCH.description": {
+    "title": "轰鸣海螺",
+    "description": "在[gold]精英[/gold]战的战斗开始时，额外抽[blue]{Cards}[/blue]张牌并获得{Energy:energyIcons()}。",
+    "gains": [
+      {
+        "resource": "DRAW",
+        "amount": {
+          "variable": "Cards"
+        },
+        "trigger": "精英战开始"
+      },
+      {
+        "resource": "ENERGY",
+        "amount": {
+          "variable": "Energy"
+        },
+        "trigger": "精英战开始"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "CHOICES_PARADOX.description": {
+    "title": "选择悖论",
+    "description": "在每场战斗开始时，从[blue]{Cards}[/blue]张随机牌中选择[blue]1[/blue]张放入你的[gold]手牌[/gold]。被选中的牌获得[gold]保留[/gold]。",
+    "gains": [
+      {
+        "resource": "DRAFT_POOL",
+        "amount": {
+          "variable": "Cards"
+        },
+        "trigger": "战斗开始选一张保留"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "GOLDEN_PEARL.description": {
+    "title": "金色珍珠",
+    "description": "拾起时，获得[blue]{Gold}[/blue][gold]金币[/gold]。",
+    "gains": [
+      {
+        "resource": "GOLD",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "FISHING_ROD.description": {
+    "title": "钓鱼竿",
+    "description": "每[blue]{Combats}[/blue]场普通战斗，随机[gold]升级[/gold]你[gold]牌组[/gold]中的一张牌。",
+    "gains": [
+      {
+        "resource": "RANDOM_UPGRADE",
+        "amount": 1,
+        "trigger": "每若干场普通战斗",
+        "interval": "Combats"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SAI.description": {
+    "title": "钗",
+    "description": "在你的回合开始时，获得[blue]{Block}[/blue]点[gold]格挡[/gold]。",
+    "gains": [
+      {
+        "resource": "BLOCK",
+        "amount": {
+          "variable": "Block"
+        },
+        "trigger": "每回合开始"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "DIAMOND_DIADEM.description": {
+    "title": "钻石头冠",
+    "description": "战斗开始时获得[blue]{Block}[/blue]点[gold]格挡[/gold]。你的[gold]格挡[/gold]不会在你的[blue]第2[/blue]回合开始前被移除。",
+    "gains": [
+      {
+        "resource": "BLOCK",
+        "amount": {
+          "variable": "Block"
+        },
+        "trigger": "战斗开始，保留至第二回合"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "IRON_CLUB.description": {
+    "title": "铁棒",
+    "description": "你每打出[blue]{Cards}[/blue]张牌，就抽[blue]1[/blue]张牌。",
+    "gains": [
+      {
+        "resource": "DRAW",
+        "amount": 1,
+        "trigger": "每打出指定数量牌",
+        "interval": "Cards"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "MUSIC_BOX.description": {
+    "title": "音乐盒",
+    "description": "将你每回合打出的第一张攻击牌的一张[gold]虚无[/gold]复制品加入你的手牌。",
+    "gains": [
+      {
+        "resource": "ETHEREAL_COPY",
+        "amount": 1,
+        "trigger": "每回合首张攻击"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "LORDS_PARASOL.description": {
+    "title": "领主阳伞",
+    "description": "当你遇见[gold]商人[/gold]时，立刻获得他所出售的[red]所有[/red]物品。",
+    "gains": [
+      {
+        "resource": "SHOP_INVENTORY",
+        "amount": "ALL",
+        "trigger": "遇见商人"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "SEAL_OF_GOLD.description": {
+    "title": "黄金印",
+    "description": "在你的回合开始时，花费[blue]{Gold}[/blue][gold]金币[/gold]来获得{Energy:energyIcons()}。",
+    "gains": [
+      {
+        "resource": "ENERGY_PER_TURN",
+        "amount": {
+          "variable": "Energy"
+        }
+      }
+    ],
+    "costs": [
+      {
+        "resource": "GOLD_PER_TURN",
+        "amount": {
+          "variable": "Gold"
+        }
+      }
+    ],
+    "effects": []
+  },
+  "BLACK_STAR.description": {
+    "title": "黑星",
+    "description": "[gold]精英[/gold]敌人在被打败时多掉落一件遗物。",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "trigger": "击败精英"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "ABYSSAL_BATHS.pages.ALL.options.EXIT_BATHS": {
+    "title": "离开浴场",
+    "description": "",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LEAVE",
+        "amount": 1
+      }
+    ]
+  },
+  "DENSE_VEGETATION.pages.REST.options.FIGHT": {
+    "title": "战！",
+    "description": "",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "COMBAT",
+        "amount": 1
+      }
+    ]
+  },
+  "ENDLESS_CONVEYOR.pages.GRAB_SOMETHING_OFF_THE_BELT.options.LEAVE": {
+    "title": "离开",
+    "description": "",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LEAVE",
+        "amount": 1
+      }
+    ]
+  },
+  "HUNGRY_FOR_MUSHROOMS.pages.INITIAL.options.BIG_MUSHROOM": {
+    "title": "大蘑菇",
+    "description": "",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "BIG_MUSHROOM"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "HUNGRY_FOR_MUSHROOMS.pages.INITIAL.options.FRAGRANT_MUSHROOM": {
+    "title": "芳香蘑菇",
+    "description": "",
+    "gains": [
+      {
+        "resource": "RELIC",
+        "amount": 1,
+        "target": "FRAGRANT_MUSHROOM"
+      }
+    ],
+    "costs": [],
+    "effects": []
+  },
+  "MUSEUM_OF_TORTURE.pages.INITIAL.options.CONTINUE": {
+    "title": "继续",
+    "description": "",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "NEXT_PAGE",
+        "amount": 1
+      }
+    ]
+  },
+  "MUSEUM_OF_TORTURE.pages.LOCKED.options.CONTINUE": {
+    "title": "继续",
+    "description": "",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "NEXT_PAGE",
+        "amount": 1
+      }
+    ]
+  },
+  "PUNCH_OFF.pages.I_CAN_TAKE_THEM.options.FIGHT": {
+    "title": "战斗",
+    "description": "",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "COMBAT",
+        "amount": 1
+      }
+    ]
+  },
+  "ROUND_TEA_PARTY.pages.PICK_FIGHT.options.CONTINUE_FIGHT": {
+    "title": "继续",
+    "description": "",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "COMBAT",
+        "amount": 1
+      }
+    ]
+  },
+  "THE_LANTERN_KEY.pages.KEEP_THE_KEY.options.FIGHT": {
+    "title": "战斗",
+    "description": "",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "COMBAT",
+        "amount": 1
+      }
+    ]
+  },
+  "WATERFALL_OF_OBVIOUS_SECRETS.pages.INITIAL.options.ENTER": {
+    "title": "进入瀑布",
+    "description": "",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "NEXT_PAGE",
+        "amount": 1
+      }
+    ]
+  },
+  "OROBAS.pages.INITIAL.options.OPTION_POOL_3_LOCKED": {
+    "title": "锁定",
+    "description": "你没有初始遗物或卡牌。",
+    "gains": [],
+    "costs": [],
+    "effects": [
+      {
+        "resource": "LOCKED",
+        "amount": 1
+      }
+    ]
+  }
+}
